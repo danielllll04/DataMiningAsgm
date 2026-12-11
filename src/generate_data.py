@@ -13,9 +13,15 @@ churn_30d                 1 if the customer does not order in the next 30 days
 
 Usage
 -----
-    python src/generate_data.py
+    python src/generate_data.py          # template messages, fully deterministic
+    python src/generate_data.py --llm    # LLM messages (needs ANTHROPIC_API_KEY)
+
+The simulation fixes every numeric column and the churn label. The message source
+only changes the wording of support_message.
 """
 
+import argparse
+import logging
 from pathlib import Path
 
 import numpy as np
@@ -127,8 +133,21 @@ def calibrate_intercept(linear_part, target_rate):
     return (low + high) / 2
 
 
+def frustration_level(frustration):
+    """Bucket hidden frustration using the thresholds that drive template tone."""
+    if frustration > 0.8:
+        return "high"
+    if frustration < -0.3:
+        return "low"
+    return "moderate"
+
+
 def generate(n=N_CUSTOMERS, seed=SEED):
-    """Simulate n customers with a seeded generator and return them as a DataFrame."""
+    """Simulate n customers with a seeded generator.
+
+    Returns the customer DataFrame (with template messages) and a DataFrame holding
+    the situation behind each message, which the LLM message writer uses as its prompt.
+    """
     rng = np.random.default_rng(seed)
 
     frustration = rng.normal(0, 1, n)
@@ -167,17 +186,28 @@ def generate(n=N_CUSTOMERS, seed=SEED):
     msg_p = sigmoid(-0.6 + 0.55 * frustration + 0.5 * (late > 0) + 0.7 * (refunds > 0))
     has_message = rng.random(n) < msg_p
 
+    customer_ids = [f"C{i + 1:04d}" for i in range(n)]
     messages = []
+    contexts = []
     for i in range(n):
         if has_message[i]:
             category = choose_category(rng, late[i], refunds[i], frustration[i])
             messages.append(build_message(rng, category, frustration[i]))
+            contexts.append(
+                {
+                    "customer_id": customer_ids[i],
+                    "category": category,
+                    "late_deliveries_last_30d": int(late[i]),
+                    "refunds_last_30d": int(refunds[i]),
+                    "frustration_level": frustration_level(frustration[i]),
+                }
+            )
         else:
             messages.append("")
 
-    return pd.DataFrame(
+    df = pd.DataFrame(
         {
-            "customer_id": [f"C{i + 1:04d}" for i in range(n)],
+            "customer_id": customer_ids,
             "orders_last_30d": orders,
             "days_since_last_order": days_since,
             "avg_basket_value": basket,
@@ -187,14 +217,45 @@ def generate(n=N_CUSTOMERS, seed=SEED):
             "churn_30d": churn,
         }
     )
+    return df, pd.DataFrame(contexts)
+
+
+def apply_llm_messages(df, llm_messages):
+    """Replace template messages with LLM messages where one is available."""
+    df = df.copy()
+    df["support_message"] = [
+        llm_messages.get(customer_id, text)
+        for customer_id, text in zip(df["customer_id"], df["support_message"])
+    ]
+    return df
 
 
 def main():
     """Generate the dataset and write it to OUTPUT_PATH."""
-    df = generate()
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument(
+        "--llm",
+        action="store_true",
+        help="write support messages with the LLM (falls back to templates on failure)",
+    )
+    args = parser.parse_args()
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+
+    df, contexts = generate()
+    source = "templates"
+    if args.llm:
+        from genai_messages import generate_llm_messages
+
+        llm_messages = generate_llm_messages(contexts)
+        df = apply_llm_messages(df, llm_messages)
+        if len(llm_messages) == len(contexts):
+            source = "llm"
+        elif llm_messages:
+            source = f"mixed ({len(llm_messages)} of {len(contexts)} messages from the LLM)"
+
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUTPUT_PATH, index=False)
-    print(f"Saved {len(df)} rows to {OUTPUT_PATH}")
+    print(f"Saved {len(df)} rows to {OUTPUT_PATH} (message source: {source})")
 
 
 if __name__ == "__main__":
