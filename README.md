@@ -40,7 +40,9 @@ support messages improve the predictions.
 src/        data generation scripts
 data/       generated datasets and the LLM message cache
 docs/       data dictionary and AI usage notes
-notebooks/  analysis notebooks (added later)
+notebooks/  EDA and Logistic Regression notebook
+figures/    plots saved by the notebook
+results/    metrics, predictions and split ids saved by the notebook
 ```
 
 ### Setup
@@ -103,6 +105,10 @@ Section i compares the model with and without AI features. It is skipped with a 
 - `figures/`: all plots as PNG files, numbered in notebook order (`01_` to `11_`).
 - `results/logreg_metrics.csv`: test metrics with the columns `model`, `accuracy`, `precision`, `recall`, `f1`,
   `roc_auc`. Other models can write a file in the same format and be concatenated with it.
+- `results/test_split_ids.csv`: `customer_id` and `split` (`train` or `test`) for every customer. The 80/20 stratified
+  split (seed 42) is provisional until the team agrees its evaluation protocol.
+- `results/logreg_predictions.csv`: `model`, `customer_id`, `actual`, `predicted`, `probability` for the 300 test
+  customers, so other models can be compared on the same held-out rows.
 
 ### Logistic Regression results
 

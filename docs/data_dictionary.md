@@ -8,6 +8,9 @@ days since the last order and average basket value are all derived from one simu
 order history per customer, so they are consistent with each other (no customer has zero orders,
 and the last order is always inside the window).
 
+**Prediction point:** the prediction is made at the end of the 30-day window, using only information from inside
+that window. Support messages are those sent inside the window, and `churn_30d` describes the 30 days after it.
+
 ## Message source of the committed dataset
 
 **Template messages.** The committed CSV was generated without an API key, so every
@@ -88,6 +91,20 @@ The category and frustration level are not columns in the CSV. Downstream work i
 extract sentiment and complaint category from the text itself. With LLM messages, the same
 category and a frustration level (low, moderate, high, using the thresholds above) form the
 prompt, so the link to the hidden variables is the same.
+
+## AI feature contract
+
+Teammates who extract features from `support_message` should deliver them in this form so the Logistic Regression
+comparison (section i of `notebooks/01_eda_logreg.ipynb`) can pick them up without changes:
+
+| Column | Values |
+| --- | --- |
+| `customer_id` | Join key, as in `data/grocery_churn_data.csv`. One row per customer, all 1,500 customers. |
+| `complaint_category` | One of the 8 categories listed above (`late_delivery`, `missing_or_wrong_items`, `damaged_or_spoiled`, `refund_issue`, `substitution`, `app_or_promo`, `support_response`, `positive_feedback`), or `no_message` for customers without a message. |
+| `sentiment` | `positive`, `neutral` or `negative`. Customers without a message get `neutral`. |
+
+The two columns are joined to the data on `customer_id` and must be derived from the message text only, never from
+`churn_30d` or the numeric columns.
 
 ## Limitations of simulated data
 
