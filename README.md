@@ -75,3 +75,43 @@ and the script still finishes. The numeric columns and `churn_30d` are identical
 under both modes.
 
 See `docs/data_dictionary.md` for every column and `docs/ai_usage.md` for how GenAI was used.
+
+## EDA and Logistic Regression notebook
+
+`notebooks/01_eda_logreg.ipynb` holds the exploratory analysis (sections a to f), the Logistic Regression model
+(g), coefficient interpretation (h), a numeric versus AI features comparison (i) and the metrics export (j).
+
+### Running it
+
+Install the requirements as described above, then run the notebook from the `notebooks/` folder because its paths
+are relative:
+
+```bash
+cd notebooks
+jupyter nbconvert --to notebook --execute --inplace 01_eda_logreg.ipynb
+```
+
+or open it in Jupyter and choose Run All. The notebook reads `data/grocery_churn_data.csv`, so no API key is
+needed. To rebuild the dataset first, use `python src/generate_data.py` (templates) or
+`python src/generate_data.py --llm` with `ANTHROPIC_API_KEY` set, as described above.
+
+Section i compares the model with and without AI features. It is skipped with a printed note until the columns
+`sentiment` and `complaint_category` are added to the data, then it runs on the same train/test split.
+
+### Where outputs are saved
+
+- `figures/`: all plots as PNG files, numbered in notebook order (`01_` to `11_`).
+- `results/logreg_metrics.csv`: test metrics with the columns `model`, `accuracy`, `precision`, `recall`, `f1`,
+  `roc_auc`. Other models can write a file in the same format and be concatenated with it.
+
+### Logistic Regression results
+
+Numeric features plus the `has_message` flag, scaled and L2-regularised with balanced class weights, `C` chosen by
+5-fold cross-validation on the training set (stratified 80/20 split, seed 42). Metrics on the held-out test set
+of 300 customers (88 churners, threshold 0.5):
+
+| Accuracy | Precision | Recall | F1 | ROC-AUC |
+| --- | --- | --- | --- | --- |
+| 0.723 | 0.520 | 0.750 | 0.614 | 0.807 |
+
+The strongest drivers are the number of orders (lowers churn odds), late deliveries and refunds (raise them).
