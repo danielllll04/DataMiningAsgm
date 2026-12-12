@@ -1,1501 +1,1501 @@
 customer_id,orders_last_30d,days_since_last_order,avg_basket_value,late_deliveries_last_30d,refunds_last_30d,support_message,churn_30d
-C0001,6,9,64.33,0,0,How do I change my delivery address?,0
-C0002,2,10,52.08,0,0,I have contacted you three times and got no answer.,0
-C0003,4,12,56.8,1,1,"Substitutions were terrible, I did not ask for these brands.",1
-C0004,2,12,188.96,0,0,,0
-C0005,6,1,56.21,0,0,"Love the fresh produce range, thanks!",0
-C0006,2,6,55.4,0,0,,0
-C0007,0,39,71.01,0,0,Order came 42 minutes after the estimated time.,1
-C0008,6,6,44.75,1,0,Order came 76 minutes after the estimated time. Thanks for sorting it out.,0
-C0009,8,2,72.72,1,0,,0
-C0010,3,11,114.38,0,0,,0
-C0011,1,15,94.66,0,0,,0
-C0012,2,18,74.27,1,0,Support never replied to my earlier message.,0
-C0013,2,21,87.68,0,1,,1
-C0014,2,25,52.54,0,0,"Substitutions were terrible, I did not ask for these brands.",0
-C0015,1,9,64.82,0,0,,0
-C0016,2,6,62.96,0,0,,0
-C0017,1,28,59.58,0,0,Promo code did not apply at checkout.,0
-C0018,5,2,75.1,0,0,,0
-C0019,5,5,59.53,0,0,,0
-C0020,0,35,99.81,0,0,Vegetables arrived wilted and some fruit was spoiled.,1
-C0021,2,5,94.6,0,0,"Love the fresh produce range, thanks!",0
-C0022,0,57,35.73,0,0,,0
-C0023,1,4,50.79,0,0,"Refund took two weeks to appear, very slow.",0
-C0024,0,73,74.21,0,0,Driver was 64 mins late and my frozen items were melted.,1
-C0025,4,8,166.7,0,0,The app crashed while I was paying.,0
-C0026,4,1,64.46,1,0,,0
-C0027,6,1,85.2,1,0,How do I change my delivery address?,0
-C0028,0,32,81.16,0,0,,1
-C0029,1,24,59.94,0,0,,0
-C0030,0,34,73.08,0,0,Vegetables arrived wilted and some fruit was spoiled.,1
-C0031,2,15,124.3,1,0,How do I change my delivery address?,1
-C0032,2,10,96.27,0,0,,0
-C0033,3,1,115.41,0,0,,0
-C0034,1,1,89.01,0,0,"Great service, delivery was early!",0
-C0035,4,8,125.46,0,0,Support never replied to my earlier message.,0
-C0036,1,6,131.62,0,0,,0
-C0037,8,3,133.47,1,0,,0
-C0038,0,32,167.0,0,0,,0
-C0039,0,32,115.06,0,0,"Driver was very friendly, thank you.",0
-C0040,5,5,75.42,1,3,Support never replied to my earlier message.,1
-C0041,2,10,105.53,0,0,,0
-C0042,2,4,109.3,2,1,Order came 49 minutes after the estimated time.,1
-C0043,6,1,158.56,0,1,,0
-C0044,3,2,56.19,0,0,,0
-C0045,3,12,108.16,0,0,How do I change my delivery address?,0
-C0046,2,29,61.14,0,0,,1
-C0047,0,37,81.47,0,0,,1
-C0048,3,18,67.78,1,2,Please stop replacing my items without asking me first.,1
-C0049,2,11,99.03,1,0,Order came 86 minutes after the estimated time.,0
-C0050,6,15,52.0,0,0,,0
-C0051,0,33,93.06,0,0,,1
-C0052,1,17,80.19,0,0,,0
-C0053,2,14,79.72,0,0,,0
-C0054,0,35,155.39,0,0,The app crashed while I was paying.,0
-C0055,1,3,58.97,0,0,,0
-C0056,2,6,85.15,1,0,,1
-C0057,3,6,77.03,0,0,"Love the fresh produce range, thanks!",0
-C0058,7,6,91.91,2,1,,0
-C0059,3,10,180.58,0,1,Asked for a refund last week and I am still waiting.,0
-C0060,1,24,80.64,0,0,,1
-C0061,4,9,62.46,1,0,,0
-C0062,4,2,155.1,0,0,Eggs were cracked and the milk was already near expiry.,0
-C0063,4,25,65.3,1,1,Late again. This is the fourth time this month.,0
-C0064,0,49,36.44,0,0,,1
-C0065,2,10,54.21,0,0,,0
-C0066,2,11,46.64,1,0,Eggs were cracked and the milk was already near expiry.,0
-C0067,0,34,33.3,0,0,,0
-C0068,0,33,71.75,0,0,,1
-C0069,1,10,83.9,0,0,Please stop replacing my items without asking me first.,1
-C0070,4,8,108.23,2,0,,1
-C0071,2,2,99.92,0,1,The app crashed while I was paying.,0
-C0072,1,4,96.38,0,0,,0
-C0073,0,43,61.25,0,0,,1
-C0074,5,4,108.94,2,0,,1
-C0075,2,17,118.56,1,0,I was charged twice and nobody has refunded me yet.,1
-C0076,1,7,81.75,0,0,Promo code did not apply at checkout.,0
-C0077,0,37,92.99,0,0,Asked for a refund last week and I am still waiting.,0
-C0078,4,4,59.62,1,1,The app crashed while I was paying.,1
-C0079,0,90,98.0,0,0,,1
-C0080,3,13,151.97,0,0,,0
-C0081,5,12,99.09,1,0,How do I change my delivery address?,0
-C0082,1,4,63.75,0,0,,0
-C0083,1,6,79.99,0,0,Please stop replacing my items without asking me first.,0
-C0084,2,2,63.43,0,0,,0
-C0085,5,2,69.56,0,0,,0
-C0086,2,4,87.4,0,0,,0
-C0087,0,34,69.47,0,0,"Wrong items again, I ordered something completely different.",1
-C0088,5,8,121.22,1,1,,0
-C0089,1,11,83.21,0,0,,0
-C0090,2,13,55.48,0,0,,0
-C0091,3,11,56.05,0,0,Late again. This is the second time this month.,0
-C0092,3,14,54.42,0,0,,0
-C0093,4,3,73.55,0,0,,0
-C0094,1,2,144.09,1,0,,0
-C0095,4,6,161.6,0,1,,0
-C0096,3,6,110.84,0,0,,1
-C0097,8,2,85.96,0,1,,0
-C0098,3,9,51.58,0,0,,0
-C0099,4,5,99.03,0,0,Packaging was damaged and the items were crushed.,0
-C0100,4,11,52.13,0,0,,0
-C0101,2,6,141.12,0,0,Late again. This is the fourth time this month.,0
-C0102,7,1,54.66,1,0,,0
-C0103,3,1,101.64,0,2,,0
-C0104,1,6,47.54,0,0,,1
-C0105,1,9,77.24,0,0,"Great service, delivery was early!",0
-C0106,9,7,111.87,3,1,,1
-C0107,5,4,118.47,0,1,,0
-C0108,3,6,79.88,1,0,,0
-C0109,3,3,102.68,0,1,How do I change my delivery address?,0
-C0110,4,11,60.37,0,0,"Love the fresh produce range, thanks!",0
-C0111,3,12,89.48,0,0,,0
-C0112,7,16,111.59,1,1,The app crashed while I was paying.,0
-C0113,5,11,89.52,0,0,,0
-C0114,1,42,67.1,0,0,Order came 89 minutes after the estimated time. Thanks for sorting it out.,1
-C0115,2,2,67.13,0,0,Delivery arrived way past the slot I chose.,1
-C0116,7,8,118.41,1,0,"Item missing from my bag, please check. Thanks for sorting it out.",0
-C0117,15,1,77.91,2,0,Promo code did not apply at checkout.,0
-C0118,1,90,43.27,0,0,,1
-C0119,1,10,101.34,0,0,,0
-C0120,1,3,62.52,0,0,"Substitutions were terrible, I did not ask for these brands.",0
-C0121,2,2,52.73,0,0,I was charged twice and nobody has refunded me yet.,0
-C0122,2,27,128.73,0,0,,1
-C0123,3,7,60.54,0,0,How do I change my delivery address?,0
-C0124,4,1,84.01,1,1,Driver was 86 mins late and my frozen items were melted.,0
-C0125,2,16,65.94,0,0,The app crashed while I was paying.,0
-C0126,6,7,81.14,0,1,,0
-C0127,0,44,39.94,0,0,,1
-C0128,15,1,115.45,2,0,"Great service, delivery was early!",0
-C0129,2,3,86.16,2,0,,0
-C0130,5,3,121.5,0,1,,0
-C0131,3,7,54.88,0,0,,0
-C0132,5,20,162.13,1,0,,0
-C0133,3,9,42.24,0,0,,0
-C0134,0,49,45.8,0,0,,1
-C0135,7,5,150.03,0,0,,0
-C0136,2,34,103.11,0,1,Driver was 73 mins late and my frozen items were melted.,0
-C0137,0,35,76.03,0,0,,0
-C0138,2,3,100.83,0,1,I was charged twice and nobody has refunded me yet. I am switching to another app if this keeps happening.,0
-C0139,2,1,97.77,2,1,Eggs were cracked and the milk was already near expiry. Very disappointed.,1
-C0140,3,8,87.22,1,0,Vegetables arrived wilted and some fruit was spoiled.,0
-C0141,0,53,45.28,0,0,Driver was 41 mins late and my frozen items were melted.,0
-C0142,7,21,110.55,2,0,,0
-C0143,3,18,81.5,0,0,,0
-C0144,3,2,137.08,1,0,Vegetables arrived wilted and some fruit was spoiled.,0
-C0145,1,5,136.4,0,1,How do I change my delivery address?,0
-C0146,4,3,90.24,1,0,,0
-C0147,0,42,51.11,0,0,Asked for a refund last week and I am still waiting.,1
-C0148,2,17,158.13,0,0,Packaging was damaged and the items were crushed.,0
-C0149,2,16,54.59,0,0,I have contacted you three times and got no answer.,1
-C0150,2,4,84.49,0,0,,0
-C0151,1,23,69.07,0,0,Driver was 51 mins late and my frozen items were melted.,0
-C0152,3,9,78.99,0,0,,0
-C0153,3,4,108.83,0,0,,0
-C0154,4,5,84.06,0,0,I was charged twice and nobody has refunded me yet.,0
-C0155,1,50,93.85,0,0,,1
-C0156,0,37,47.59,0,0,,1
-C0157,3,15,78.38,0,0,,1
-C0158,0,35,47.03,0,0,I have contacted you three times and got no answer. Thinking of cancelling my account.,1
-C0159,5,6,80.63,0,1,,0
-C0160,4,17,77.77,0,0,,0
-C0161,5,3,171.65,2,1,Delivery arrived way past the slot I chose.,0
-C0162,3,10,64.26,0,1,,0
-C0163,1,4,37.2,0,0,,1
-C0164,5,5,144.75,0,0,,0
-C0165,5,8,103.15,2,1,Promo code did not apply at checkout.,1
-C0166,1,90,70.84,0,0,,1
-C0167,7,4,70.44,1,2,,1
-C0168,6,15,57.45,0,0,,0
-C0169,7,8,159.9,1,0,Late again. This is the second time this month.,0
-C0170,4,8,75.88,2,0,Support never replied to my earlier message.,0
-C0171,5,4,42.83,0,0,"Wrong items again, I ordered something completely different.",0
-C0172,0,43,76.94,0,0,,0
-C0173,3,20,123.1,0,1,,0
-C0174,4,4,88.1,0,0,,0
-C0175,4,6,56.53,0,1,"Driver was very friendly, thank you.",0
-C0176,0,36,43.63,0,0,"Item missing from my bag, please check.",1
-C0177,2,32,65.94,1,0,,1
-C0178,2,8,139.18,2,0,Promo code did not apply at checkout.,1
-C0179,1,17,72.21,1,1,The app crashed while I was paying.,1
-C0180,3,32,42.21,1,0,,0
-C0181,4,15,79.51,0,0,,0
-C0182,3,2,75.84,2,1,,1
-C0183,2,12,64.07,0,0,,0
-C0184,6,14,65.8,1,0,I have contacted you three times and got no answer. Thinking of cancelling my account.,1
-C0185,2,8,50.01,0,0,I have contacted you three times and got no answer.,0
-C0186,1,18,122.14,0,0,How do I change my delivery address?,0
-C0187,1,46,82.93,0,0,,1
-C0188,5,5,96.57,2,0,,0
-C0189,2,18,86.02,0,0,,0
-C0190,0,58,96.71,0,0,,1
-C0191,0,40,63.63,0,0,,0
-C0192,4,2,61.86,1,0,,1
-C0193,0,54,109.22,0,0,,1
-C0194,1,6,127.0,0,0,I have contacted you three times and got no answer. Very disappointed.,1
-C0195,2,3,42.17,0,0,,0
-C0196,6,4,77.66,1,1,,0
-C0197,2,17,103.59,0,0,,0
-C0198,10,8,173.58,2,1,,0
-C0199,1,5,135.36,0,0,,0
-C0200,7,2,62.18,0,0,,0
-C0201,1,90,115.97,0,0,The app crashed while I was paying.,1
-C0202,1,14,77.71,0,0,Support never replied to my earlier message.,0
-C0203,3,5,116.44,1,1,"Item missing from my bag, please check.",0
-C0204,1,5,86.81,1,0,"Wrong items again, I ordered something completely different.",1
-C0205,3,11,53.29,0,0,Please stop replacing my items without asking me first. Thanks for sorting it out.,0
-C0206,8,3,112.2,1,0,,0
-C0207,1,14,110.12,0,0,,0
-C0208,3,1,81.52,0,0,,0
-C0209,5,2,81.59,0,0,,0
-C0210,2,2,44.84,0,0,Promo code did not apply at checkout.,0
-C0211,4,5,96.98,1,0,I have contacted you three times and got no answer.,0
-C0212,2,11,67.86,0,0,,0
-C0213,4,4,63.06,1,0,,1
-C0214,1,5,70.47,0,1,,0
-C0215,3,6,76.34,0,0,,0
-C0216,6,13,66.81,1,1,Asked for a refund last week and I am still waiting.,0
-C0217,2,8,75.41,1,0,,0
-C0218,1,5,39.13,1,0,Order came 41 minutes after the estimated time.,0
-C0219,5,3,133.14,1,1,Asked for a refund last week and I am still waiting.,0
-C0220,2,6,69.74,0,0,The app crashed while I was paying.,0
-C0221,6,1,62.83,1,1,Delivery arrived way past the slot I chose.,0
-C0222,0,40,22.64,0,0,,1
-C0223,1,10,109.39,1,0,Delivery arrived way past the slot I chose.,0
-C0224,5,16,112.64,0,0,,0
-C0225,4,16,95.14,0,0,Order came 51 minutes after the estimated time.,0
-C0226,2,10,109.02,2,0,Late again. This is the fourth time this month.,1
-C0227,2,7,100.61,0,1,,0
-C0228,1,6,81.4,1,0,Delivery arrived way past the slot I chose. I am switching to another app if this keeps happening.,0
-C0229,4,4,73.78,1,1,,0
-C0230,1,2,69.43,0,0,"Refund took two weeks to appear, very slow.",0
-C0231,3,3,91.97,0,0,"Love the fresh produce range, thanks!",0
-C0232,2,10,130.2,0,0,,0
-C0233,2,40,75.45,1,0,,0
-C0234,1,32,122.59,1,0,"Great service, delivery was early!",0
-C0235,1,31,87.03,0,0,,1
-C0236,1,18,98.72,0,0,"Substitutions were terrible, I did not ask for these brands.",1
-C0237,2,42,174.69,0,0,,1
-C0238,2,6,141.14,1,0,,0
-C0239,1,3,137.4,0,0,,0
-C0240,6,2,61.4,1,1,"Substitutions were terrible, I did not ask for these brands.",0
-C0241,2,1,169.2,0,0,"Love the fresh produce range, thanks!",0
-C0242,3,6,89.55,1,0,,0
-C0243,6,8,77.93,0,0,,0
-C0244,1,9,27.08,0,0,,0
-C0245,2,18,95.05,2,1,Asked for a refund last week and I am still waiting. Not ordering again.,1
-C0246,1,13,48.56,1,1,"Great service, delivery was early!",1
-C0247,3,3,87.67,2,0,,0
-C0248,0,41,55.79,0,0,"Driver was very friendly, thank you.",1
-C0249,1,2,146.15,1,0,"Refund took two weeks to appear, very slow. Not ordering again.",1
-C0250,9,2,104.18,0,0,,0
-C0251,3,16,171.48,0,1,,0
-C0252,1,26,50.97,0,0,,1
-C0253,2,25,132.33,1,0,,1
-C0254,2,13,38.04,0,0,,0
-C0255,4,2,94.84,0,0,,0
-C0256,5,21,69.16,0,0,"Substitutions were terrible, I did not ask for these brands.",0
-C0257,9,1,82.07,1,2,How do I change my delivery address?,1
-C0258,9,3,84.91,2,1,Order came 46 minutes after the estimated time.,1
-C0259,0,60,49.84,0,0,Support never replied to my earlier message.,1
-C0260,4,5,52.04,0,0,,1
-C0261,1,3,59.11,0,0,Support never replied to my earlier message.,0
-C0262,2,4,77.09,0,1,,0
-C0263,3,13,115.18,0,0,,0
-C0264,1,6,80.26,0,0,Eggs were cracked and the milk was already near expiry.,1
-C0265,2,1,111.92,1,0,Packaging was damaged and the items were crushed.,1
-C0266,1,19,46.53,0,1,"Item missing from my bag, please check.",1
-C0267,4,4,59.02,0,1,,0
-C0268,4,3,109.34,1,0,,0
-C0269,4,5,82.87,0,0,"Substitutions were terrible, I did not ask for these brands.",1
-C0270,15,2,81.66,1,2,,0
-C0271,6,8,107.32,0,1,"Great service, delivery was early!",0
-C0272,0,49,67.0,0,0,Delivery arrived way past the slot I chose.,1
-C0273,4,4,50.58,0,1,,0
-C0274,1,3,108.51,0,1,"Substitutions were terrible, I did not ask for these brands. Not ordering again.",1
-C0275,2,4,89.13,1,0,The app crashed while I was paying.,0
-C0276,0,55,69.0,0,0,Asked for a refund last week and I am still waiting.,0
-C0277,2,16,55.06,1,0,,0
-C0278,4,9,56.7,0,0,,0
-C0279,0,48,60.68,0,0,,1
-C0280,3,14,129.27,1,1,"Great service, delivery was early!",0
-C0281,5,3,93.62,0,0,,0
-C0282,1,2,112.66,0,0,,0
-C0283,1,25,76.35,0,0,Support never replied to my earlier message.,1
-C0284,3,12,56.7,1,0,Order came 84 minutes after the estimated time.,0
-C0285,9,2,50.42,0,1,Order came 46 minutes after the estimated time.,0
-C0286,4,3,67.54,1,0,,0
-C0287,4,18,72.12,1,0,,1
-C0288,1,23,48.82,0,0,Packaging was damaged and the items were crushed.,0
-C0289,2,4,115.19,0,0,"Great service, delivery was early!",1
-C0290,3,3,120.49,0,0,,0
-C0291,3,23,160.23,1,0,,1
-C0292,0,31,61.17,0,0,Asked for a refund last week and I am still waiting.,1
-C0293,1,3,142.12,0,0,Asked for a refund last week and I am still waiting.,0
-C0294,4,2,137.22,0,0,,0
-C0295,0,34,58.94,0,0,,0
-C0296,1,21,91.82,0,0,,0
-C0297,3,7,120.89,0,2,,0
-C0298,1,9,77.18,0,0,,0
-C0299,3,14,71.76,0,0,,0
-C0300,3,8,60.69,0,0,How do I change my delivery address?,1
-C0301,2,15,34.71,0,0,Support never replied to my earlier message.,0
-C0302,7,1,85.54,0,0,,0
-C0303,2,15,59.97,1,0,"Love the fresh produce range, thanks!",0
-C0304,1,29,51.63,0,0,I was charged twice and nobody has refunded me yet.,1
-C0305,2,27,93.48,0,0,Packaging was damaged and the items were crushed.,1
-C0306,0,37,32.77,0,0,,0
-C0307,3,14,109.89,0,0,,0
-C0308,0,32,94.75,0,0,Support never replied to my earlier message.,1
-C0309,5,9,69.86,1,0,Packaging was damaged and the items were crushed.,0
-C0310,6,1,85.93,3,2,I was charged twice and nobody has refunded me yet. Very disappointed.,1
-C0311,2,24,37.12,0,1,Please stop replacing my items without asking me first. Very disappointed.,1
-C0312,1,25,88.24,0,0,,1
-C0313,0,58,87.61,0,0,Support never replied to my earlier message. I am switching to another app if this keeps happening.,1
-C0314,3,3,87.62,1,0,,1
-C0315,0,90,96.72,0,0,"Wrong items again, I ordered something completely different.",1
-C0316,2,13,60.19,0,0,,0
-C0317,5,13,52.32,0,0,Promo code did not apply at checkout.,0
-C0318,1,17,119.3,0,0,Packaging was damaged and the items were crushed.,0
-C0319,1,6,105.68,1,0,,1
-C0320,5,4,64.24,0,1,,0
-C0321,1,45,75.45,0,0,,0
-C0322,2,22,130.41,0,0,,0
-C0323,2,17,128.95,0,0,,0
-C0324,6,8,70.81,2,1,,1
-C0325,4,42,40.47,2,2,"Love the fresh produce range, thanks!",1
-C0326,3,4,55.84,0,1,,0
-C0327,6,8,78.62,1,0,,0
-C0328,4,2,145.94,0,2,The app crashed while I was paying.,0
-C0329,0,57,54.99,0,0,,1
-C0330,0,33,63.12,0,0,Vegetables arrived wilted and some fruit was spoiled. Thanks for sorting it out.,0
-C0331,2,3,70.44,0,1,I was charged twice and nobody has refunded me yet.,1
-C0332,1,14,66.87,0,0,How do I change my delivery address?,0
-C0333,3,10,70.75,0,0,,0
-C0334,4,9,54.43,0,0,,0
-C0335,3,14,121.56,2,1,"Wrong items again, I ordered something completely different.",1
-C0336,5,5,76.75,0,0,How do I change my delivery address?,0
-C0337,4,6,192.27,0,0,,0
-C0338,1,5,50.98,0,0,Eggs were cracked and the milk was already near expiry.,1
-C0339,2,28,151.38,0,1,"Item missing from my bag, please check. Not ordering again.",1
-C0340,1,8,122.98,0,0,Order came 45 minutes after the estimated time.,0
-C0341,3,2,64.57,0,0,,0
-C0342,1,10,69.76,0,0,,1
-C0343,3,8,64.98,1,0,Order came 64 minutes after the estimated time.,0
-C0344,2,30,46.2,0,0,Please stop replacing my items without asking me first.,0
-C0345,0,53,69.5,0,0,Late again. This is the second time this month. Very disappointed.,1
-C0346,2,11,64.28,0,0,,0
-C0347,4,5,45.92,1,0,,0
-C0348,0,44,169.58,0,0,,1
-C0349,5,4,69.98,0,1,,0
-C0350,2,2,87.15,1,0,Received someone else's groceries in my delivery.,0
-C0351,3,11,59.12,1,0,How do I change my delivery address?,0
-C0352,1,3,74.71,0,0,,0
-C0353,2,8,68.19,0,0,,0
-C0354,2,7,85.29,2,0,I have contacted you three times and got no answer.,1
-C0355,0,36,83.39,0,0,,0
-C0356,2,8,100.5,0,0,Promo code did not apply at checkout.,0
-C0357,2,4,85.27,0,0,,0
-C0358,2,12,110.71,2,0,"Driver was very friendly, thank you.",0
-C0359,1,3,82.87,0,0,,0
-C0360,3,5,75.57,0,0,"Wrong items again, I ordered something completely different.",0
-C0361,4,3,78.77,0,1,,0
-C0362,1,90,104.97,0,0,,1
-C0363,4,2,100.86,1,1,Asked for a refund last week and I am still waiting.,1
-C0364,3,24,83.89,0,0,,0
-C0365,6,2,77.23,2,0,"Driver was very friendly, thank you.",0
-C0366,1,8,78.26,0,0,,0
-C0367,3,3,79.18,0,0,Late again. This is the second time this month. Thanks for sorting it out.,0
-C0368,3,11,83.87,1,2,,1
-C0369,4,11,62.82,1,3,Promo code did not apply at checkout.,1
-C0370,1,5,106.44,0,0,,0
-C0371,6,6,113.87,0,0,,0
-C0372,2,13,144.87,1,1,,1
-C0373,2,7,59.83,1,1,Driver was 51 mins late and my frozen items were melted. I am switching to another app if this keeps happening.,1
-C0374,0,90,91.46,0,0,Late again. This is the fourth time this month.,1
-C0375,1,11,32.49,0,0,,1
-C0376,1,35,92.3,0,0,I have contacted you three times and got no answer.,1
-C0377,3,3,53.89,1,0,Vegetables arrived wilted and some fruit was spoiled.,1
-C0378,10,1,71.16,0,2,,0
-C0379,2,13,101.27,1,0,,1
-C0380,2,8,51.35,1,0,,1
-C0381,2,14,67.15,1,0,,0
-C0382,4,2,78.89,1,0,Order came 64 minutes after the estimated time.,0
-C0383,2,8,99.62,0,0,The app crashed while I was paying.,0
-C0384,4,1,58.53,0,0,,0
-C0385,0,38,62.43,0,0,,1
-C0386,7,3,72.2,0,1,,0
-C0387,2,7,98.08,0,0,,0
-C0388,3,10,109.24,1,0,Please stop replacing my items without asking me first.,0
-C0389,2,1,29.59,0,0,Support never replied to my earlier message.,0
-C0390,2,44,119.67,0,0,,0
-C0391,8,4,72.8,0,0,,0
-C0392,1,41,80.63,0,0,,0
-C0393,2,5,48.5,0,0,,0
-C0394,2,3,73.85,0,0,"Great service, delivery was early!",0
-C0395,3,3,193.26,0,0,,0
-C0396,1,23,78.99,0,0,,0
-C0397,2,3,55.7,2,0,,1
-C0398,4,10,77.38,1,1,"Substitutions were terrible, I did not ask for these brands.",0
-C0399,2,1,44.24,0,0,,0
-C0400,1,18,124.24,0,0,,0
-C0401,1,3,84.82,0,0,Support never replied to my earlier message.,0
-C0402,10,4,63.99,1,2,,0
-C0403,3,2,60.88,2,0,,1
-C0404,3,2,79.39,0,1,,0
-C0405,6,7,115.81,0,1,,0
-C0406,2,19,44.19,0,0,,0
-C0407,5,5,118.38,0,0,,0
-C0408,1,11,78.65,0,0,,0
-C0409,4,6,54.01,0,0,,0
-C0410,6,6,71.4,0,0,,0
-C0411,2,5,141.28,0,0,,0
-C0412,4,3,53.29,0,0,,0
-C0413,3,18,66.34,1,0,,0
-C0414,0,48,88.32,0,0,,1
-C0415,2,5,95.82,0,0,The app crashed while I was paying.,1
-C0416,2,3,36.27,0,0,Received someone else's groceries in my delivery.,1
-C0417,1,19,107.21,0,0,,1
-C0418,3,15,122.22,1,0,,1
-C0419,3,10,87.3,1,0,,1
-C0420,1,20,52.84,0,0,Support never replied to my earlier message.,1
-C0421,3,7,59.39,0,0,Order came 69 minutes after the estimated time.,0
-C0422,6,1,96.6,1,0,,0
-C0423,1,2,35.17,0,0,,1
-C0424,4,2,136.36,0,0,,0
-C0425,3,3,144.61,0,0,,0
-C0426,4,10,64.12,2,0,,0
-C0427,3,2,85.95,1,0,,0
-C0428,0,61,113.02,0,0,Packaging was damaged and the items were crushed. I am switching to another app if this keeps happening.,1
-C0429,10,2,165.54,0,0,,0
-C0430,2,3,143.82,1,0,,0
-C0431,0,49,29.83,0,0,,0
-C0432,1,2,68.41,0,0,,0
-C0433,2,6,88.42,0,1,,0
-C0434,8,9,77.64,0,1,"Refund took two weeks to appear, very slow.",0
-C0435,1,17,138.5,0,0,Received someone else's groceries in my delivery.,1
-C0436,6,15,154.33,0,0,,0
-C0437,3,11,59.86,1,0,,0
-C0438,3,3,66.28,0,0,,0
-C0439,1,24,56.12,0,0,Received someone else's groceries in my delivery.,0
-C0440,1,25,68.31,0,0,,0
-C0441,2,12,63.73,0,0,Packaging was damaged and the items were crushed.,0
-C0442,0,35,112.48,0,0,"Item missing from my bag, please check.",1
-C0443,2,29,48.8,0,1,"Substitutions were terrible, I did not ask for these brands.",1
-C0444,0,35,15.0,0,0,"Item missing from my bag, please check.",1
-C0445,2,2,42.59,0,0,,0
-C0446,3,5,41.4,0,0,I have contacted you three times and got no answer.,0
-C0447,1,3,57.58,0,0,Vegetables arrived wilted and some fruit was spoiled. Thinking of cancelling my account.,0
-C0448,4,26,78.14,2,0,,1
-C0449,1,3,47.85,1,1,How do I change my delivery address?,0
-C0450,6,2,68.37,0,1,Support never replied to my earlier message.,0
-C0451,1,16,58.24,0,0,,1
-C0452,1,23,56.1,0,0,,1
-C0453,0,64,51.68,0,0,,1
-C0454,0,47,59.68,0,0,Please stop replacing my items without asking me first.,0
-C0455,7,2,103.54,3,1,,1
-C0456,1,10,48.39,0,0,,0
-C0457,2,25,77.85,0,0,,0
-C0458,2,8,56.49,0,0,,0
-C0459,1,1,103.89,0,0,How do I change my delivery address?,0
-C0460,4,6,71.11,0,0,How do I change my delivery address?,0
-C0461,0,46,116.87,0,0,"Driver was very friendly, thank you.",0
-C0462,4,6,48.32,0,0,,0
-C0463,6,19,76.46,0,1,,0
-C0464,0,52,63.51,0,0,,1
-C0465,2,10,46.21,0,0,,1
-C0466,5,8,82.01,0,0,,0
-C0467,2,4,148.63,0,0,,0
-C0468,3,2,58.64,3,1,"Item missing from my bag, please check. Not ordering again.",1
-C0469,2,11,73.07,0,0,,1
-C0470,2,5,56.91,0,0,,0
-C0471,1,14,46.12,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
-C0472,3,4,58.28,0,0,,0
-C0473,2,25,69.18,1,0,Driver was 72 mins late and my frozen items were melted.,0
-C0474,6,5,82.99,0,0,,1
-C0475,0,60,63.19,0,0,Delivery arrived way past the slot I chose.,1
-C0476,3,2,51.09,3,1,,0
-C0477,0,46,49.12,0,0,Received someone else's groceries in my delivery. Thinking of cancelling my account.,1
-C0478,5,7,97.1,0,0,,0
-C0479,5,4,62.33,1,0,Late again. This is the third time this month.,0
-C0480,3,3,74.56,1,1,,1
-C0481,2,14,90.0,0,0,Promo code did not apply at checkout.,0
-C0482,1,45,56.36,0,0,,1
-C0483,5,2,90.41,2,1,,1
-C0484,3,11,44.96,1,0,,0
-C0485,1,1,102.89,0,0,Received someone else's groceries in my delivery.,0
-C0486,3,2,88.61,1,0,,1
-C0487,5,8,83.16,1,1,,0
-C0488,4,1,112.46,1,0,,0
-C0489,2,2,64.84,0,0,,0
-C0490,1,7,53.56,0,0,,0
-C0491,6,7,132.46,0,0,,0
-C0492,2,1,156.73,0,0,,0
-C0493,3,12,64.61,2,0,Late again. This is the second time this month.,1
-C0494,6,15,84.6,0,1,Please stop replacing my items without asking me first.,0
-C0495,2,6,116.03,0,0,,0
-C0496,3,10,80.98,1,1,,0
-C0497,6,14,100.94,0,0,,0
-C0498,4,1,104.39,0,0,Promo code did not apply at checkout.,0
-C0499,4,10,61.46,0,0,,0
-C0500,9,1,110.36,0,1,,0
-C0501,0,51,76.21,0,0,,0
-C0502,0,48,46.93,0,0,,1
-C0503,3,2,60.05,0,0,"Love the fresh produce range, thanks!",0
-C0504,2,3,65.68,0,0,,0
-C0505,2,21,99.48,0,0,The app crashed while I was paying.,0
-C0506,6,2,120.98,0,0,,0
-C0507,2,13,103.26,1,1,I have contacted you three times and got no answer.,1
-C0508,1,3,84.44,0,0,"Item missing from my bag, please check.",1
-C0509,5,9,101.95,0,0,,0
-C0510,0,35,93.17,0,0,,0
-C0511,4,9,82.15,0,0,,0
-C0512,7,3,108.7,0,0,,0
-C0513,1,3,54.2,1,0,Driver was 56 mins late and my frozen items were melted.,0
-C0514,4,15,60.59,1,1,,0
-C0515,4,1,68.53,0,0,,0
-C0516,3,18,119.14,0,0,,0
-C0517,6,5,142.51,0,1,I was charged twice and nobody has refunded me yet.,0
-C0518,2,8,32.16,1,0,"Wrong items again, I ordered something completely different.",0
-C0519,0,36,142.99,0,0,Order came 51 minutes after the estimated time. Very disappointed.,0
-C0520,1,17,86.28,0,0,,0
-C0521,4,26,114.15,0,0,,0
-C0522,3,18,89.2,0,0,"Substitutions were terrible, I did not ask for these brands. Thanks for sorting it out.",0
-C0523,1,21,133.48,0,0,,0
-C0524,2,10,85.54,0,0,,0
-C0525,1,34,38.97,0,0,Late again. This is the third time this month. Not ordering again.,1
-C0526,2,6,65.32,0,0,,0
-C0527,1,2,100.34,1,0,Please stop replacing my items without asking me first.,1
-C0528,1,3,53.36,0,0,Vegetables arrived wilted and some fruit was spoiled.,1
-C0529,3,15,102.35,0,0,,0
-C0530,0,55,74.36,0,0,Support never replied to my earlier message.,1
-C0531,4,7,75.41,0,1,,0
-C0532,2,3,50.76,1,0,,0
-C0533,4,4,75.02,0,0,,0
-C0534,2,33,82.76,1,1,,1
-C0535,3,7,41.21,0,0,"Great service, delivery was early!",0
-C0536,2,5,66.78,1,2,I was charged twice and nobody has refunded me yet.,1
-C0537,5,1,36.07,0,0,,0
-C0538,3,4,72.43,1,0,Driver was 44 mins late and my frozen items were melted. Not ordering again.,0
-C0539,7,5,113.69,0,0,,0
-C0540,0,38,55.18,0,0,,1
-C0541,7,3,109.7,2,0,"Great service, delivery was early!",0
-C0542,7,9,222.11,2,1,"Love the fresh produce range, thanks!",0
-C0543,6,4,148.39,1,0,,0
-C0544,1,4,77.72,0,0,,0
-C0545,3,4,97.0,0,0,,0
-C0546,1,24,41.58,0,0,,1
-C0547,2,2,51.41,0,1,,0
-C0548,1,37,84.79,0,0,,1
-C0549,4,5,92.8,1,0,,0
-C0550,2,14,108.36,0,1,The app crashed while I was paying.,1
-C0551,4,33,71.69,2,0,,1
-C0552,1,15,75.8,0,0,Order came 85 minutes after the estimated time.,0
-C0553,1,9,93.85,0,0,,1
-C0554,7,1,99.26,1,1,Packaging was damaged and the items were crushed.,0
-C0555,4,4,80.93,0,1,,0
-C0556,4,5,63.98,0,0,,0
-C0557,1,7,84.29,0,0,,1
-C0558,0,41,71.17,0,0,,1
-C0559,0,89,63.76,0,0,,1
-C0560,3,16,92.25,0,1,"Great service, delivery was early!",0
-C0561,0,36,103.06,0,0,,1
-C0562,3,5,115.18,0,0,,0
-C0563,5,3,57.73,1,1,Driver was 55 mins late and my frozen items were melted.,0
-C0564,7,5,85.88,1,0,Driver was 35 mins late and my frozen items were melted.,0
-C0565,1,17,55.68,0,0,,1
-C0566,1,2,81.37,0,0,Support never replied to my earlier message.,0
-C0567,1,19,65.95,0,0,,0
-C0568,2,2,124.83,0,0,,0
-C0569,4,4,109.48,1,0,,0
-C0570,2,5,118.2,0,0,Promo code did not apply at checkout.,0
-C0571,2,8,112.86,0,0,,0
-C0572,1,19,61.52,0,0,,0
-C0573,0,62,53.11,0,0,"Refund took two weeks to appear, very slow.",0
-C0574,2,2,145.08,0,0,,0
-C0575,0,50,75.96,0,0,"Refund took two weeks to appear, very slow.",1
-C0576,1,25,39.51,0,0,,0
-C0577,3,8,113.55,1,2,Asked for a refund last week and I am still waiting.,1
-C0578,2,3,84.56,0,0,Please stop replacing my items without asking me first. Thinking of cancelling my account.,0
-C0579,0,72,118.27,0,0,,1
-C0580,2,29,79.78,1,0,,1
-C0581,6,2,82.7,0,0,,0
-C0582,3,8,139.58,0,0,,0
-C0583,2,29,37.46,0,1,Packaging was damaged and the items were crushed.,0
-C0584,4,3,66.45,0,1,The app crashed while I was paying.,1
-C0585,4,2,66.82,0,0,,0
-C0586,0,56,43.32,0,0,"Love the fresh produce range, thanks!",1
-C0587,8,7,107.83,0,0,,0
-C0588,3,17,62.08,0,0,"Great service, delivery was early!",0
-C0589,4,4,104.79,0,0,,0
-C0590,1,12,95.41,0,0,The app crashed while I was paying.,1
-C0591,5,14,100.5,1,0,"Love the fresh produce range, thanks!",0
-C0592,6,2,73.25,2,1,Eggs were cracked and the milk was already near expiry.,0
-C0593,0,33,62.28,0,0,,1
-C0594,4,9,89.1,1,0,,0
-C0595,4,19,111.12,0,0,,0
-C0596,4,16,84.88,0,0,,1
-C0597,3,7,69.54,1,0,Driver was 26 mins late and my frozen items were melted.,0
-C0598,1,8,46.15,0,1,"Item missing from my bag, please check. Not ordering again.",0
-C0599,2,13,71.46,1,1,Promo code did not apply at checkout.,1
-C0600,9,1,78.25,0,0,,0
-C0601,5,26,80.07,2,0,,0
-C0602,1,6,59.87,0,0,Order came 34 minutes after the estimated time.,0
-C0603,2,9,62.76,0,0,,0
-C0604,4,1,94.84,0,0,The app crashed while I was paying.,0
-C0605,8,3,94.9,0,0,,0
-C0606,2,8,155.06,0,0,,0
-C0607,7,3,115.51,2,2,,1
-C0608,0,32,131.37,0,0,"Item missing from my bag, please check.",0
-C0609,1,3,53.69,0,0,Support never replied to my earlier message. Thanks for sorting it out.,0
-C0610,3,7,47.37,0,0,,0
-C0611,6,9,82.72,0,1,"Driver was very friendly, thank you.",0
-C0612,2,4,111.99,0,0,,0
-C0613,8,9,109.54,0,1,,0
-C0614,2,5,123.83,0,0,"Refund took two weeks to appear, very slow.",0
-C0615,2,5,36.84,1,0,,0
-C0616,2,8,121.96,0,1,"Driver was very friendly, thank you.",0
-C0617,2,7,90.47,0,1,,0
-C0618,2,9,47.46,2,1,,1
-C0619,4,13,104.78,0,1,,0
-C0620,0,64,91.07,0,0,,1
-C0621,3,3,95.86,1,0,,0
-C0622,2,6,113.84,0,0,"Item missing from my bag, please check.",0
-C0623,6,10,86.53,1,0,How do I change my delivery address?,0
-C0624,4,1,48.32,0,1,How do I change my delivery address?,1
-C0625,3,2,75.87,0,0,,0
-C0626,5,1,46.96,0,0,,0
-C0627,5,3,118.06,0,1,,0
-C0628,1,8,126.3,0,1,I was charged twice and nobody has refunded me yet.,1
-C0629,4,1,55.18,0,1,,0
-C0630,5,7,71.79,0,0,"Driver was very friendly, thank you.",0
-C0631,2,25,59.53,0,0,"Substitutions were terrible, I did not ask for these brands.",0
-C0632,3,5,86.95,2,3,,1
-C0633,3,2,89.4,1,0,Received someone else's groceries in my delivery. Thanks for sorting it out.,0
-C0634,4,14,71.1,0,0,,0
-C0635,0,86,94.14,0,0,Order came 43 minutes after the estimated time.,1
-C0636,5,5,113.34,1,2,,0
-C0637,4,1,119.63,1,1,I was charged twice and nobody has refunded me yet.,0
-C0638,5,5,60.86,0,0,,0
-C0639,1,10,132.5,0,0,I have contacted you three times and got no answer.,0
-C0640,4,8,143.71,2,0,Late again. This is the fourth time this month.,0
-C0641,4,16,136.99,0,1,,0
-C0642,2,11,73.04,1,0,,0
-C0643,3,16,83.12,3,0,Late again. This is the second time this month. Very disappointed.,1
-C0644,2,22,59.84,0,0,I was charged twice and nobody has refunded me yet.,0
-C0645,1,19,48.65,0,0,,0
-C0646,3,8,74.77,0,1,,0
-C0647,0,47,100.1,0,0,,1
-C0648,11,3,133.88,0,0,"Great service, delivery was early!",0
-C0649,4,2,64.58,1,0,Support never replied to my earlier message.,1
-C0650,5,3,79.94,1,0,Promo code did not apply at checkout.,1
-C0651,0,54,76.63,0,0,,1
-C0652,4,12,69.9,1,0,,1
-C0653,1,1,96.72,0,0,"Great service, delivery was early!",0
-C0654,2,10,82.23,0,0,Driver was 67 mins late and my frozen items were melted.,0
-C0655,1,1,85.87,0,0,Please stop replacing my items without asking me first.,1
-C0656,3,18,95.5,1,0,Promo code did not apply at checkout.,1
-C0657,3,34,101.89,0,0,,1
-C0658,2,6,92.41,1,0,Order came 38 minutes after the estimated time.,0
-C0659,4,22,65.07,1,0,Promo code did not apply at checkout.,1
-C0660,2,1,103.53,0,0,,0
-C0661,6,7,83.31,0,0,"Great service, delivery was early!",0
-C0662,3,11,61.16,0,0,,0
-C0663,7,10,97.24,0,3,"Great service, delivery was early!",1
-C0664,4,2,95.32,1,0,,0
-C0665,3,1,121.66,1,1,,0
-C0666,8,8,65.45,0,0,,0
-C0667,14,2,149.7,1,1,,0
-C0668,2,34,66.98,1,0,,1
-C0669,3,19,61.11,1,0,,0
-C0670,3,3,61.37,0,0,"Great service, delivery was early!",0
-C0671,0,45,49.54,0,0,,1
-C0672,0,55,34.88,0,0,I was charged twice and nobody has refunded me yet.,1
-C0673,3,3,99.01,0,0,,0
-C0674,4,23,150.29,1,0,,0
-C0675,3,11,48.1,0,1,,0
-C0676,2,26,57.78,0,0,Asked for a refund last week and I am still waiting.,0
-C0677,2,5,107.92,1,1,"Refund took two weeks to appear, very slow. Not ordering again.",1
-C0678,3,7,82.79,0,1,Promo code did not apply at checkout.,0
-C0679,3,9,111.96,1,0,Order came 67 minutes after the estimated time.,0
-C0680,1,15,74.21,0,0,Promo code did not apply at checkout.,0
-C0681,9,6,82.26,3,3,,1
-C0682,3,5,75.8,2,1,"Refund took two weeks to appear, very slow.",0
-C0683,1,39,19.85,1,0,,1
-C0684,2,5,45.59,1,0,,0
-C0685,1,9,97.56,0,0,,0
-C0686,0,73,121.55,0,0,,1
-C0687,0,90,129.89,0,0,"Love the fresh produce range, thanks!",1
-C0688,0,54,89.6,0,0,,1
-C0689,8,4,52.41,0,0,Promo code did not apply at checkout.,0
-C0690,4,3,68.45,2,1,Delivery arrived way past the slot I chose.,0
-C0691,2,2,133.0,1,0,The app crashed while I was paying.,0
-C0692,3,10,133.74,0,1,,0
-C0693,4,6,120.9,1,1,,1
-C0694,4,9,73.95,0,0,,0
-C0695,2,2,52.02,0,1,,0
-C0696,0,37,64.02,0,0,"Driver was very friendly, thank you.",0
-C0697,7,2,78.97,0,0,"Love the fresh produce range, thanks!",0
-C0698,7,3,138.49,0,0,"Love the fresh produce range, thanks!",0
-C0699,6,2,84.92,0,0,,0
-C0700,4,2,73.96,0,0,,0
-C0701,3,1,77.77,0,0,Support never replied to my earlier message. Very disappointed.,0
-C0702,2,4,90.6,1,0,Order came 47 minutes after the estimated time.,1
-C0703,1,31,100.34,0,0,,0
-C0704,4,2,66.92,0,1,,0
-C0705,3,8,63.9,0,1,Eggs were cracked and the milk was already near expiry. I am switching to another app if this keeps happening.,0
-C0706,5,14,126.89,1,0,,0
-C0707,0,90,41.4,0,0,,1
-C0708,3,3,145.42,1,1,Driver was 51 mins late and my frozen items were melted.,0
-C0709,9,2,45.88,0,0,"Wrong items again, I ordered something completely different.",0
-C0710,2,2,61.72,0,1,,1
-C0711,5,9,118.74,0,0,,0
-C0712,5,11,87.85,0,2,Late again. This is the second time this month.,0
-C0713,6,7,60.8,1,0,,0
-C0714,7,3,107.1,0,0,,0
-C0715,3,3,74.97,0,2,,0
-C0716,3,22,74.28,0,0,,0
-C0717,6,2,64.4,0,1,"Great service, delivery was early!",0
-C0718,0,62,78.25,0,0,,1
-C0719,3,1,60.06,0,1,Asked for a refund last week and I am still waiting.,1
-C0720,1,15,175.68,0,0,,0
-C0721,5,33,74.3,0,0,,0
-C0722,0,90,64.04,0,0,The app crashed while I was paying.,1
-C0723,4,8,66.87,0,0,,0
-C0724,0,43,142.65,0,0,,0
-C0725,4,4,36.28,0,1,,0
-C0726,1,9,92.6,1,1,I was charged twice and nobody has refunded me yet.,1
-C0727,5,5,74.78,0,0,Please stop replacing my items without asking me first.,0
-C0728,1,29,53.24,0,0,Promo code did not apply at checkout.,0
-C0729,7,2,77.55,0,0,,0
-C0730,3,2,91.6,0,0,,0
-C0731,3,21,63.0,2,1,Driver was 61 mins late and my frozen items were melted.,0
-C0732,1,7,78.99,0,0,,0
-C0733,1,3,136.23,0,0,,0
-C0734,6,5,97.58,1,0,Order came 83 minutes after the estimated time.,0
-C0735,2,20,40.71,0,0,,0
-C0736,1,9,51.13,1,0,,1
-C0737,1,27,72.08,1,0,,0
-C0738,4,1,70.0,0,1,,1
-C0739,2,2,77.15,0,0,,0
-C0740,5,4,86.8,0,0,,0
-C0741,3,5,156.44,0,1,Received someone else's groceries in my delivery. I am switching to another app if this keeps happening.,0
-C0742,1,19,73.45,1,0,,1
-C0743,1,29,42.3,0,0,,1
-C0744,7,5,127.34,0,1,,0
-C0745,2,5,128.41,2,0,I have contacted you three times and got no answer.,0
-C0746,3,2,81.82,1,0,,1
-C0747,1,5,60.73,0,0,Asked for a refund last week and I am still waiting.,1
-C0748,1,32,93.52,0,0,,0
-C0749,1,6,73.87,0,0,,0
-C0750,6,14,48.29,0,0,,1
-C0751,2,10,89.15,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
-C0752,1,25,108.65,0,0,,1
-C0753,1,7,137.88,1,0,,0
-C0754,0,43,42.9,0,0,I have contacted you three times and got no answer.,1
-C0755,3,1,94.86,1,0,Order came 46 minutes after the estimated time.,0
-C0756,1,17,77.79,0,0,,0
-C0757,3,2,85.08,2,1,"Wrong items again, I ordered something completely different.",1
-C0758,5,2,85.25,0,0,Promo code did not apply at checkout.,0
-C0759,5,11,89.72,0,1,The app crashed while I was paying.,1
-C0760,2,3,90.56,0,0,,0
-C0761,0,32,84.66,0,0,Packaging was damaged and the items were crushed.,1
-C0762,2,5,116.35,0,1,I was charged twice and nobody has refunded me yet.,0
-C0763,5,3,62.5,0,0,,0
-C0764,4,2,73.76,1,0,,0
-C0765,2,8,72.82,0,0,,0
-C0766,7,8,71.95,0,0,,0
-C0767,2,42,50.31,0,0,,1
-C0768,6,5,78.97,1,1,I was charged twice and nobody has refunded me yet.,0
-C0769,3,11,79.84,0,0,,0
-C0770,0,41,72.13,0,0,,0
-C0771,2,2,83.08,1,0,,0
-C0772,1,11,83.89,1,0,,1
-C0773,0,89,136.14,0,0,Received someone else's groceries in my delivery.,1
-C0774,4,12,76.34,1,0,,0
-C0775,2,4,54.1,1,2,,1
-C0776,2,4,53.0,1,0,Delivery arrived way past the slot I chose.,0
-C0777,2,7,144.44,0,0,,0
-C0778,6,4,68.38,3,2,,1
-C0779,0,49,96.07,0,0,,1
-C0780,0,34,104.1,0,0,,1
-C0781,6,5,44.84,2,1,"Substitutions were terrible, I did not ask for these brands.",0
-C0782,3,18,92.46,0,0,,0
-C0783,1,7,107.65,0,0,"Driver was very friendly, thank you.",0
-C0784,1,5,75.07,0,0,,0
-C0785,0,90,67.47,0,0,,1
-C0786,3,9,67.96,0,0,,0
-C0787,1,3,76.89,0,0,,0
-C0788,4,3,90.19,0,1,,0
-C0789,4,8,75.14,0,0,,0
-C0790,1,29,58.27,0,0,,0
-C0791,4,20,124.94,1,0,"Driver was very friendly, thank you.",0
-C0792,4,6,61.43,0,0,,0
-C0793,6,2,53.0,2,2,I have contacted you three times and got no answer.,0
-C0794,2,4,118.63,0,0,,0
-C0795,8,4,84.12,0,0,,0
-C0796,2,12,77.26,0,0,,1
-C0797,4,3,97.53,0,1,"Refund took two weeks to appear, very slow.",1
-C0798,1,14,80.08,0,0,,0
-C0799,1,40,62.53,0,0,,1
-C0800,2,4,93.05,0,0,,1
-C0801,2,9,53.2,0,0,,0
-C0802,1,9,64.86,0,0,"Great service, delivery was early!",1
-C0803,0,64,15.0,0,0,The app crashed while I was paying.,1
-C0804,1,11,117.1,0,0,,0
-C0805,4,6,78.17,1,1,Order came 70 minutes after the estimated time. Not ordering again.,1
-C0806,4,2,97.2,2,0,Late again. This is the fourth time this month. I am switching to another app if this keeps happening.,0
-C0807,4,5,110.0,0,0,Promo code did not apply at checkout.,0
-C0808,0,44,97.08,0,0,,1
-C0809,9,2,90.11,0,1,I was charged twice and nobody has refunded me yet. Thanks for sorting it out.,0
-C0810,4,2,93.73,1,0,Vegetables arrived wilted and some fruit was spoiled.,0
-C0811,6,15,63.76,1,0,,1
-C0812,6,2,55.33,1,0,,0
-C0813,4,3,88.17,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
-C0814,1,3,63.51,0,0,Received someone else's groceries in my delivery.,1
-C0815,5,3,135.72,1,1,Order came 34 minutes after the estimated time.,0
-C0816,3,3,94.16,0,0,"Substitutions were terrible, I did not ask for these brands.",0
-C0817,3,21,59.95,0,0,,0
-C0818,1,3,75.99,0,0,,0
-C0819,7,5,101.69,0,2,I was charged twice and nobody has refunded me yet.,1
-C0820,3,10,75.96,0,0,,0
-C0821,2,13,91.34,0,0,,0
-C0822,3,7,92.01,2,0,Support never replied to my earlier message. I am switching to another app if this keeps happening.,1
-C0823,5,13,58.29,0,0,,0
-C0824,6,4,37.78,0,0,,0
-C0825,1,12,51.13,0,0,,0
-C0826,4,7,101.47,0,0,,0
-C0827,1,7,52.71,0,0,The app crashed while I was paying.,1
-C0828,7,6,135.08,1,2,,0
-C0829,2,18,80.05,0,1,I was charged twice and nobody has refunded me yet. I am switching to another app if this keeps happening.,0
-C0830,6,9,136.64,0,1,,0
-C0831,1,16,112.51,0,0,,0
-C0832,1,14,103.16,0,1,Asked for a refund last week and I am still waiting. Very disappointed.,0
-C0833,2,67,54.59,0,0,"Item missing from my bag, please check. Thanks for sorting it out.",0
-C0834,2,15,80.21,0,0,"Substitutions were terrible, I did not ask for these brands.",0
-C0835,3,26,118.8,0,0,,0
-C0836,10,5,88.68,1,0,"Love the fresh produce range, thanks!",0
-C0837,12,7,119.27,0,1,Asked for a refund last week and I am still waiting. Thanks for sorting it out.,0
-C0838,3,8,55.89,2,0,Order came 78 minutes after the estimated time. Very disappointed.,1
-C0839,2,5,164.98,1,0,Order came 26 minutes after the estimated time. I am switching to another app if this keeps happening.,1
-C0840,7,1,67.4,0,1,,0
-C0841,6,4,51.64,2,0,"Item missing from my bag, please check. Thinking of cancelling my account.",1
-C0842,2,2,69.23,1,0,,0
-C0843,1,32,17.53,0,0,,1
-C0844,3,5,53.21,0,0,Received someone else's groceries in my delivery.,0
-C0845,6,8,202.37,1,0,,0
-C0846,1,8,62.28,0,0,"Substitutions were terrible, I did not ask for these brands.",1
-C0847,4,10,47.12,1,1,Late again. This is the second time this month. Very disappointed.,1
-C0848,1,35,75.18,0,0,,1
-C0849,12,5,70.44,0,0,,0
-C0850,4,3,114.26,0,0,"Great service, delivery was early!",0
-C0851,4,10,63.81,0,1,,0
-C0852,5,6,92.92,1,1,,0
-C0853,1,7,53.25,1,0,Vegetables arrived wilted and some fruit was spoiled. Not ordering again.,0
-C0854,5,3,200.26,2,0,Delivery arrived way past the slot I chose.,0
-C0855,1,5,85.94,0,0,Delivery arrived way past the slot I chose.,0
-C0856,1,21,58.54,0,0,The app crashed while I was paying.,0
-C0857,2,19,73.4,0,0,I was charged twice and nobody has refunded me yet.,1
-C0858,2,11,68.5,0,1,,0
-C0859,8,11,70.97,1,1,,0
-C0860,0,33,73.28,0,0,"Substitutions were terrible, I did not ask for these brands.",1
-C0861,7,4,156.51,0,0,,0
-C0862,4,1,57.95,0,0,,0
-C0863,1,23,35.15,0,0,,1
-C0864,6,5,57.04,1,1,,0
-C0865,9,7,130.94,0,1,,0
-C0866,3,8,85.08,1,0,,0
-C0867,11,4,85.29,1,1,"Driver was very friendly, thank you.",0
-C0868,2,19,117.38,1,0,Late again. This is the second time this month.,1
-C0869,3,5,53.88,0,1,,0
-C0870,6,5,106.13,0,0,I was charged twice and nobody has refunded me yet.,0
-C0871,1,25,54.52,0,0,"Love the fresh produce range, thanks!",0
-C0872,5,3,95.96,1,0,Driver was 48 mins late and my frozen items were melted.,0
-C0873,6,3,68.85,3,1,Asked for a refund last week and I am still waiting.,0
-C0874,2,4,86.26,0,1,Asked for a refund last week and I am still waiting.,1
-C0875,4,4,103.76,0,0,,0
-C0876,4,2,84.43,0,0,,0
-C0877,1,8,79.54,0,0,,0
-C0878,4,2,62.23,0,0,,0
-C0879,1,6,140.35,0,0,,0
-C0880,3,7,97.63,1,0,"Item missing from my bag, please check.",0
-C0881,5,3,67.57,0,0,"Substitutions were terrible, I did not ask for these brands.",0
-C0882,1,17,69.98,0,1,,0
-C0883,3,8,102.26,0,0,,0
-C0884,2,9,79.16,0,0,,0
-C0885,6,1,81.02,1,0,,0
-C0886,0,32,78.37,0,0,,1
-C0887,0,36,77.17,0,0,"Great service, delivery was early!",1
-C0888,3,8,83.78,0,0,,0
-C0889,6,8,130.9,0,0,,0
-C0890,2,4,123.95,0,0,,0
-C0891,3,2,80.68,0,0,"Love the fresh produce range, thanks!",0
-C0892,4,1,135.08,0,0,Support never replied to my earlier message. Thanks for sorting it out.,0
-C0893,2,21,66.96,0,0,,0
-C0894,3,3,104.33,0,0,"Wrong items again, I ordered something completely different.",0
-C0895,1,64,106.6,0,0,How do I change my delivery address?,1
-C0896,1,7,105.01,0,0,,0
-C0897,3,11,106.7,0,0,,0
-C0898,3,1,98.31,0,0,"Love the fresh produce range, thanks!",0
-C0899,3,11,153.55,2,0,,1
-C0900,12,1,70.94,0,1,"Driver was very friendly, thank you.",0
-C0901,1,2,72.2,0,0,I have contacted you three times and got no answer.,0
-C0902,1,3,82.06,0,0,,0
-C0903,5,7,72.58,1,0,,0
-C0904,3,2,34.3,0,0,Packaging was damaged and the items were crushed. Not ordering again.,1
-C0905,1,7,122.51,1,0,,1
-C0906,0,39,42.68,0,0,,1
-C0907,0,42,87.22,0,0,,1
-C0908,1,1,45.8,0,0,,0
-C0909,0,41,80.43,0,0,Promo code did not apply at checkout.,0
-C0910,3,3,56.49,1,0,The app crashed while I was paying.,0
-C0911,0,39,46.55,0,0,,0
-C0912,2,34,98.24,0,0,,0
-C0913,1,11,48.98,0,0,Asked for a refund last week and I am still waiting.,0
-C0914,1,14,53.91,0,0,The app crashed while I was paying.,0
-C0915,3,6,93.84,0,0,Please stop replacing my items without asking me first.,0
-C0916,2,3,116.7,1,0,"Driver was very friendly, thank you.",0
-C0917,1,10,54.11,1,0,Late again. This is the fourth time this month. I am switching to another app if this keeps happening.,1
-C0918,3,55,51.49,0,1,,0
-C0919,2,10,85.59,0,0,"Substitutions were terrible, I did not ask for these brands. Very disappointed.",0
-C0920,3,14,78.0,0,0,,0
-C0921,0,65,118.6,0,0,Promo code did not apply at checkout.,0
-C0922,3,29,52.74,0,0,,1
-C0923,4,2,83.97,1,0,,0
-C0924,0,81,117.24,0,0,"Driver was very friendly, thank you.",1
-C0925,0,32,160.4,0,0,The app crashed while I was paying.,0
-C0926,6,2,65.58,2,2,"Item missing from my bag, please check. Thinking of cancelling my account.",1
-C0927,9,2,78.63,0,0,I have contacted you three times and got no answer.,0
-C0928,3,14,86.8,1,0,I was charged twice and nobody has refunded me yet.,0
-C0929,3,12,65.22,1,0,,1
-C0930,5,4,75.91,1,0,How do I change my delivery address?,1
-C0931,3,2,74.97,0,0,,0
-C0932,6,1,145.82,2,1,Promo code did not apply at checkout.,1
-C0933,1,18,42.44,0,0,"Substitutions were terrible, I did not ask for these brands. I am switching to another app if this keeps happening.",0
-C0934,3,2,135.98,1,1,"Refund took two weeks to appear, very slow.",1
-C0935,1,28,63.48,0,0,,1
-C0936,2,15,82.63,1,2,The app crashed while I was paying.,1
-C0937,2,22,131.74,0,0,,1
-C0938,2,10,91.86,1,1,,1
-C0939,3,4,80.05,1,1,I was charged twice and nobody has refunded me yet. Thinking of cancelling my account.,1
-C0940,3,5,101.82,1,0,"Item missing from my bag, please check. I am switching to another app if this keeps happening.",0
-C0941,5,4,75.86,1,0,,0
-C0942,2,31,100.58,1,1,I was charged twice and nobody has refunded me yet. Thinking of cancelling my account.,1
-C0943,1,13,66.7,0,0,Asked for a refund last week and I am still waiting.,0
-C0944,0,46,114.06,0,0,,1
-C0945,7,3,55.66,0,0,,0
-C0946,7,1,76.94,1,1,,0
-C0947,0,61,45.85,0,0,,1
-C0948,1,16,74.77,0,0,"Love the fresh produce range, thanks!",0
-C0949,4,4,52.99,1,0,Driver was 74 mins late and my frozen items were melted.,0
-C0950,9,2,69.35,0,0,,0
-C0951,6,13,50.01,0,0,,0
-C0952,2,22,131.05,1,0,,0
-C0953,5,3,60.89,0,0,"Substitutions were terrible, I did not ask for these brands.",0
-C0954,3,6,44.37,1,0,,0
-C0955,2,14,83.98,0,0,,0
-C0956,3,3,145.09,1,0,,1
-C0957,9,2,84.78,2,0,Support never replied to my earlier message. Thanks for sorting it out.,0
-C0958,1,20,74.09,0,0,,0
-C0959,1,39,110.95,0,0,How do I change my delivery address?,0
-C0960,1,18,93.46,0,0,,0
-C0961,3,43,82.77,1,0,Asked for a refund last week and I am still waiting.,1
-C0962,2,4,54.74,0,0,,0
-C0963,2,29,92.61,0,0,"Driver was very friendly, thank you.",0
-C0964,1,28,40.18,1,0,Late again. This is the second time this month.,1
-C0965,1,5,58.69,0,0,"Wrong items again, I ordered something completely different.",0
-C0966,4,4,125.84,0,0,,0
-C0967,0,33,122.66,0,0,,1
-C0968,4,21,103.82,0,0,,0
-C0969,5,2,46.02,0,1,,0
-C0970,1,45,52.54,0,0,,1
-C0971,7,3,59.38,3,0,"Substitutions were terrible, I did not ask for these brands.",1
-C0972,0,43,71.87,0,0,"Item missing from my bag, please check.",0
-C0973,2,6,54.27,0,0,,0
-C0974,5,3,78.07,0,0,,0
-C0975,1,5,141.24,0,0,,0
-C0976,2,9,92.34,0,0,,0
-C0977,0,56,70.11,0,0,,1
-C0978,2,47,57.72,0,0,,0
-C0979,3,11,51.17,0,0,,1
-C0980,4,4,49.81,1,0,,0
-C0981,3,5,58.98,0,0,,0
-C0982,2,10,75.08,0,1,,1
-C0983,1,11,93.24,0,0,,0
-C0984,5,5,56.78,0,0,Eggs were cracked and the milk was already near expiry.,0
-C0985,3,9,83.45,0,0,,1
-C0986,0,42,132.86,0,0,,1
-C0987,2,27,159.59,0,0,,0
-C0988,1,4,111.54,0,0,,0
-C0989,11,1,86.27,3,1,,0
-C0990,7,1,103.56,0,0,"Great service, delivery was early!",0
-C0991,4,3,134.92,1,0,Delivery arrived way past the slot I chose.,0
-C0992,1,34,34.01,0,0,,1
-C0993,1,3,140.52,0,0,,0
-C0994,3,8,60.02,0,0,,0
-C0995,7,2,75.07,2,2,Late again. This is the second time this month.,0
-C0996,13,4,88.34,1,1,Delivery arrived way past the slot I chose.,0
-C0997,3,2,88.51,1,2,,1
-C0998,1,1,36.68,0,1,,0
-C0999,2,4,68.03,0,0,,0
-C1000,3,1,106.0,3,0,Driver was 32 mins late and my frozen items were melted.,0
-C1001,4,3,90.78,1,1,,0
-C1002,4,12,93.4,0,0,,1
-C1003,8,1,79.49,1,0,,0
-C1004,2,18,105.86,0,0,,0
-C1005,0,43,125.53,0,0,Please stop replacing my items without asking me first.,1
-C1006,1,39,120.74,0,0,,0
-C1007,10,7,105.09,1,2,Support never replied to my earlier message.,0
-C1008,5,3,113.99,0,0,Eggs were cracked and the milk was already near expiry.,0
-C1009,0,80,115.76,0,0,,1
-C1010,1,35,201.68,0,0,Promo code did not apply at checkout.,0
-C1011,1,20,117.72,0,0,,0
-C1012,4,1,91.21,1,1,Late again. This is the second time this month.,1
-C1013,0,90,59.87,0,0,"Substitutions were terrible, I did not ask for these brands. Thanks for sorting it out.",1
-C1014,8,2,79.45,0,0,,0
-C1015,2,24,72.22,1,1,How do I change my delivery address?,0
-C1016,1,1,90.99,0,1,,0
-C1017,1,4,62.7,0,0,,0
-C1018,7,8,132.91,0,1,,1
-C1019,5,6,53.63,1,0,,0
-C1020,0,51,31.49,0,0,,1
-C1021,2,11,74.58,0,0,,0
-C1022,4,9,73.83,1,1,Asked for a refund last week and I am still waiting.,1
-C1023,2,23,49.79,1,0,,0
-C1024,0,62,49.61,0,0,I have contacted you three times and got no answer.,1
-C1025,8,1,76.43,0,0,"Driver was very friendly, thank you.",0
-C1026,7,3,85.74,3,0,,0
-C1027,6,6,63.82,0,0,,0
-C1028,5,5,63.27,1,0,Late again. This is the second time this month.,0
-C1029,4,11,88.52,0,0,,0
-C1030,3,42,109.76,1,0,Promo code did not apply at checkout.,1
-C1031,3,45,143.05,2,0,,1
-C1032,1,17,88.58,0,0,,1
-C1033,3,11,88.53,0,0,,1
-C1034,1,38,76.2,0,0,,1
-C1035,3,1,93.28,0,0,,0
-C1036,8,2,100.07,3,0,,0
-C1037,2,3,120.32,1,0,,1
-C1038,4,11,28.33,0,0,,0
-C1039,4,21,78.61,2,1,I was charged twice and nobody has refunded me yet. Not ordering again.,1
-C1040,2,7,95.13,1,0,,0
-C1041,4,2,83.11,1,0,,0
-C1042,3,10,60.85,0,0,Vegetables arrived wilted and some fruit was spoiled. Very disappointed.,0
-C1043,4,2,48.2,0,0,Driver was 43 mins late and my frozen items were melted.,1
-C1044,9,3,112.38,1,2,Delivery arrived way past the slot I chose.,1
-C1045,3,2,61.02,0,1,,0
-C1046,4,5,39.39,0,0,,0
-C1047,1,12,105.47,0,1,,1
-C1048,5,6,110.11,0,0,Delivery arrived way past the slot I chose.,0
-C1049,0,90,62.94,0,0,,1
-C1050,4,4,62.08,0,0,,0
-C1051,2,25,63.45,0,0,"Driver was very friendly, thank you.",0
-C1052,2,2,121.56,0,0,,0
-C1053,1,2,41.99,0,0,"Substitutions were terrible, I did not ask for these brands.",0
-C1054,0,72,29.6,0,0,,1
-C1055,5,1,67.33,0,0,,0
-C1056,3,2,76.22,1,0,,0
-C1057,0,90,50.45,0,0,,1
-C1058,0,37,106.9,0,0,,1
-C1059,4,11,128.59,1,0,"Substitutions were terrible, I did not ask for these brands.",0
-C1060,7,2,100.12,0,1,"Refund took two weeks to appear, very slow.",0
-C1061,3,24,100.21,0,0,,1
-C1062,1,15,88.36,0,0,The app crashed while I was paying.,0
-C1063,4,15,90.89,0,0,"Item missing from my bag, please check. Thanks for sorting it out.",0
-C1064,4,7,64.33,1,1,,1
-C1065,6,4,64.89,2,0,,0
-C1066,2,9,42.33,0,0,,0
-C1067,8,2,77.56,0,0,"Love the fresh produce range, thanks!",0
-C1068,4,5,90.29,1,0,"Substitutions were terrible, I did not ask for these brands.",0
-C1069,1,3,33.7,0,1,,1
-C1070,2,9,85.81,0,0,How do I change my delivery address?,0
-C1071,4,9,77.08,0,0,How do I change my delivery address?,0
-C1072,6,6,60.15,1,0,"Great service, delivery was early!",0
-C1073,8,2,76.06,0,0,,0
-C1074,5,2,55.51,0,0,,0
-C1075,3,10,98.34,0,0,,0
-C1076,5,12,78.48,0,0,Driver was 58 mins late and my frozen items were melted.,0
-C1077,3,2,99.89,1,2,How do I change my delivery address?,1
-C1078,2,4,60.79,2,0,,1
-C1079,3,6,79.54,0,0,,0
-C1080,3,14,165.1,0,1,"Substitutions were terrible, I did not ask for these brands. Very disappointed.",1
-C1081,1,11,37.4,1,0,,0
-C1082,5,6,133.15,0,1,"Refund took two weeks to appear, very slow.",0
-C1083,0,90,142.06,0,0,,1
-C1084,5,2,107.31,0,0,"Wrong items again, I ordered something completely different.",0
-C1085,2,16,74.94,1,0,Order came 39 minutes after the estimated time.,0
-C1086,7,7,139.78,0,1,,0
-C1087,4,3,72.14,1,0,,0
-C1088,6,12,73.77,0,0,"Driver was very friendly, thank you.",0
-C1089,3,1,72.31,1,0,Driver was 88 mins late and my frozen items were melted.,1
-C1090,3,3,70.52,1,1,,0
-C1091,5,2,50.77,1,0,,0
-C1092,9,2,135.25,0,0,I have contacted you three times and got no answer.,0
-C1093,1,2,64.79,1,0,Please stop replacing my items without asking me first.,0
-C1094,4,10,84.88,2,2,"Substitutions were terrible, I did not ask for these brands.",0
-C1095,1,18,35.4,0,0,,0
-C1096,0,47,74.29,0,0,Late again. This is the second time this month.,1
-C1097,3,8,63.28,1,0,Driver was 68 mins late and my frozen items were melted. I am switching to another app if this keeps happening.,1
-C1098,1,10,55.22,0,0,,1
-C1099,0,63,61.69,0,0,,1
-C1100,5,2,124.12,1,0,Support never replied to my earlier message. Not ordering again.,0
-C1101,3,1,88.98,0,0,Support never replied to my earlier message. Not ordering again.,0
-C1102,3,19,106.89,0,0,Support never replied to my earlier message.,1
-C1103,3,5,75.74,1,0,,0
-C1104,2,31,72.77,0,0,,1
-C1105,7,17,114.95,0,0,"Love the fresh produce range, thanks!",0
-C1106,0,64,58.51,0,0,,1
-C1107,3,8,99.19,0,0,,0
-C1108,6,1,121.73,1,0,,0
-C1109,1,77,66.21,0,0,,1
-C1110,1,13,52.09,1,0,,1
-C1111,0,72,52.75,0,0,How do I change my delivery address?,1
-C1112,6,6,54.46,1,1,Support never replied to my earlier message.,0
-C1113,4,3,63.06,0,0,,0
-C1114,1,6,123.02,0,0,,0
-C1115,1,23,40.63,0,0,I was charged twice and nobody has refunded me yet.,1
-C1116,4,2,121.78,0,0,,0
-C1117,3,9,68.68,1,1,Promo code did not apply at checkout.,0
-C1118,2,9,175.1,0,0,,0
-C1119,1,17,56.85,0,0,,0
-C1120,9,5,89.33,0,1,Promo code did not apply at checkout.,0
-C1121,4,3,52.7,1,1,,0
-C1122,3,14,57.42,2,0,,0
-C1123,2,16,140.09,1,0,,0
-C1124,6,2,96.15,0,2,,0
-C1125,2,28,110.26,1,0,,0
-C1126,3,21,49.24,0,0,How do I change my delivery address?,0
-C1127,7,16,111.43,3,0,"Great service, delivery was early!",1
-C1128,6,4,68.67,2,0,,0
-C1129,0,37,43.56,0,0,,0
-C1130,2,17,86.63,0,0,,0
-C1131,2,19,87.38,1,0,,0
-C1132,3,3,73.62,0,0,Support never replied to my earlier message.,0
-C1133,1,9,102.39,0,0,,0
-C1134,1,3,108.65,0,0,,0
-C1135,5,3,142.93,2,0,"Substitutions were terrible, I did not ask for these brands.",0
-C1136,6,7,62.4,1,0,I was charged twice and nobody has refunded me yet. Very disappointed.,1
-C1137,0,31,132.7,0,0,Eggs were cracked and the milk was already near expiry.,1
-C1138,1,5,152.89,0,0,,0
-C1139,6,11,75.69,0,1,Asked for a refund last week and I am still waiting.,0
-C1140,4,5,39.93,1,0,I have contacted you three times and got no answer.,0
-C1141,1,27,54.0,0,1,Packaging was damaged and the items were crushed.,0
-C1142,3,4,67.36,0,0,,0
-C1143,4,2,154.14,0,0,Support never replied to my earlier message.,0
-C1144,1,24,72.82,0,0,Eggs were cracked and the milk was already near expiry.,1
-C1145,3,2,76.03,0,1,,0
-C1146,1,11,61.69,0,1,I was charged twice and nobody has refunded me yet.,1
-C1147,5,1,63.48,0,1,"Substitutions were terrible, I did not ask for these brands.",0
-C1148,4,3,104.54,2,0,,0
-C1149,5,10,79.79,1,1,Asked for a refund last week and I am still waiting.,1
-C1150,10,2,185.97,3,0,"Substitutions were terrible, I did not ask for these brands. Not ordering again.",1
-C1151,4,11,91.21,1,0,Asked for a refund last week and I am still waiting.,0
-C1152,1,25,91.78,1,0,Order came 33 minutes after the estimated time. Not ordering again.,1
-C1153,6,8,83.79,0,1,Packaging was damaged and the items were crushed.,1
-C1154,1,19,47.99,0,0,,0
-C1155,0,34,58.76,0,0,Support never replied to my earlier message.,1
-C1156,2,9,44.85,0,0,,0
-C1157,5,7,112.17,0,1,,0
-C1158,0,76,62.31,0,0,The app crashed while I was paying.,1
-C1159,4,10,110.21,0,0,,0
-C1160,5,9,87.5,0,0,,0
-C1161,2,15,64.14,0,0,,0
-C1162,2,3,47.53,0,0,,0
-C1163,0,49,86.13,0,0,Asked for a refund last week and I am still waiting.,0
-C1164,3,6,62.68,0,0,,0
-C1165,2,8,106.32,1,0,,1
-C1166,6,4,63.23,0,0,,0
-C1167,3,3,96.06,1,0,"Love the fresh produce range, thanks!",0
-C1168,2,19,139.9,2,1,"Refund took two weeks to appear, very slow.",0
-C1169,7,3,87.85,1,1,Order came 81 minutes after the estimated time. Thanks for sorting it out.,0
-C1170,1,6,100.06,1,0,,0
-C1171,5,3,103.26,1,0,,0
-C1172,7,5,166.94,0,0,,0
-C1173,1,17,87.4,0,0,The app crashed while I was paying.,0
-C1174,5,4,106.09,0,0,,0
-C1175,3,11,77.07,1,0,Please stop replacing my items without asking me first.,0
-C1176,4,4,63.93,1,0,"Great service, delivery was early!",0
-C1177,7,9,64.94,0,0,,0
-C1178,3,27,128.71,0,0,,0
-C1179,1,6,42.02,0,0,,0
-C1180,3,10,107.5,0,1,"Refund took two weeks to appear, very slow.",0
-C1181,7,9,102.4,1,2,"Great service, delivery was early!",0
-C1182,5,4,108.53,0,0,,0
-C1183,8,6,74.78,0,0,,0
-C1184,0,44,55.14,0,0,,1
-C1185,1,11,79.44,1,0,,1
-C1186,4,2,73.35,0,0,Promo code did not apply at checkout.,0
-C1187,0,36,37.94,0,0,"Refund took two weeks to appear, very slow.",1
-C1188,4,6,155.75,0,0,,0
-C1189,1,2,70.94,0,0,,0
-C1190,2,4,41.22,0,1,,0
-C1191,0,58,63.26,0,0,I have contacted you three times and got no answer.,1
-C1192,1,28,115.77,0,0,,0
-C1193,4,1,36.97,0,0,Received someone else's groceries in my delivery.,0
-C1194,4,1,117.55,0,0,,0
-C1195,3,22,69.34,0,1,Received someone else's groceries in my delivery. Not ordering again.,1
-C1196,3,8,95.4,1,0,Asked for a refund last week and I am still waiting.,0
-C1197,5,4,67.11,0,1,I was charged twice and nobody has refunded me yet.,0
-C1198,4,4,161.81,1,0,Support never replied to my earlier message. Thanks for sorting it out.,0
-C1199,1,7,86.71,0,0,Vegetables arrived wilted and some fruit was spoiled. Thinking of cancelling my account.,1
-C1200,1,4,55.54,0,0,,0
-C1201,8,7,78.86,1,1,,0
-C1202,2,28,73.65,0,0,,0
-C1203,3,8,91.82,0,0,,0
-C1204,5,13,102.77,1,0,,0
-C1205,4,5,81.65,0,0,,0
-C1206,3,2,47.99,0,0,Delivery arrived way past the slot I chose.,0
-C1207,2,19,74.22,0,0,,0
-C1208,1,2,76.03,0,0,,0
-C1209,1,19,65.7,0,0,I have contacted you three times and got no answer. I am switching to another app if this keeps happening.,1
-C1210,4,6,100.33,0,1,The app crashed while I was paying.,1
-C1211,2,4,80.49,0,0,Received someone else's groceries in my delivery. I am switching to another app if this keeps happening.,0
-C1212,4,5,79.78,1,1,Delivery arrived way past the slot I chose. Thanks for sorting it out.,0
-C1213,3,31,120.91,0,0,,1
-C1214,1,17,34.42,0,0,,0
-C1215,2,21,62.03,0,0,,0
-C1216,2,3,123.69,1,0,,0
-C1217,6,6,152.72,0,0,,0
-C1218,3,7,179.36,0,0,,0
-C1219,6,2,89.74,0,1,"Love the fresh produce range, thanks!",0
-C1220,0,35,85.22,0,0,,1
-C1221,3,24,107.9,1,1,I was charged twice and nobody has refunded me yet.,0
-C1222,7,4,135.32,2,0,Eggs were cracked and the milk was already near expiry.,0
-C1223,2,17,75.39,1,0,Promo code did not apply at checkout.,1
-C1224,2,3,112.07,0,0,"Wrong items again, I ordered something completely different.",0
-C1225,5,9,89.28,0,0,,0
-C1226,3,8,93.08,0,0,,0
-C1227,3,17,50.77,0,0,,0
-C1228,2,5,69.94,0,0,,0
-C1229,4,5,81.35,1,0,Driver was 69 mins late and my frozen items were melted.,0
-C1230,1,31,42.65,0,0,Received someone else's groceries in my delivery.,0
-C1231,1,19,35.52,0,1,,0
-C1232,1,9,58.56,0,0,"Refund took two weeks to appear, very slow.",0
-C1233,9,1,86.76,0,0,,0
-C1234,3,2,79.3,0,0,Support never replied to my earlier message.,0
-C1235,3,33,96.97,0,0,,0
-C1236,2,7,82.22,0,0,,0
-C1237,2,7,65.57,1,0,,0
-C1238,2,8,56.19,1,1,The app crashed while I was paying.,1
-C1239,4,30,128.41,1,0,,0
-C1240,1,6,88.34,1,0,Order came 32 minutes after the estimated time.,1
-C1241,5,5,61.91,0,0,,0
-C1242,12,1,80.13,1,2,,0
-C1243,1,6,55.25,0,0,I have contacted you three times and got no answer. Very disappointed.,1
-C1244,1,2,52.23,0,0,,0
-C1245,5,3,73.86,0,3,I was charged twice and nobody has refunded me yet.,0
-C1246,3,6,81.63,0,0,I was charged twice and nobody has refunded me yet.,0
-C1247,7,2,109.01,1,0,,0
-C1248,4,7,88.49,0,0,,0
-C1249,1,1,136.13,0,0,,0
-C1250,9,2,128.26,0,2,,0
-C1251,2,2,161.79,1,0,,0
-C1252,2,4,94.14,1,0,Late again. This is the third time this month. Not ordering again.,0
-C1253,0,47,83.8,0,0,,1
-C1254,2,6,68.36,0,0,,0
-C1255,11,4,115.45,0,0,,0
-C1256,3,5,54.0,0,0,,0
-C1257,5,2,52.93,0,1,Promo code did not apply at checkout.,0
-C1258,2,16,139.14,0,0,,0
-C1259,1,17,57.67,0,1,,1
-C1260,7,5,100.26,0,1,,0
-C1261,3,1,53.23,0,0,,0
-C1262,1,16,105.74,0,0,,0
-C1263,1,9,120.2,1,0,Promo code did not apply at checkout.,1
-C1264,4,8,103.39,0,0,,0
-C1265,1,43,119.41,0,0,,1
-C1266,2,12,74.65,0,0,,0
-C1267,1,7,160.29,0,0,,1
-C1268,5,2,117.9,2,1,Please stop replacing my items without asking me first.,0
-C1269,2,7,64.98,0,0,,0
-C1270,4,2,88.13,1,0,,0
-C1271,3,6,83.58,1,0,,0
-C1272,3,3,77.9,2,0,"Wrong items again, I ordered something completely different.",1
-C1273,4,2,42.84,1,1,"Refund took two weeks to appear, very slow.",0
-C1274,3,2,90.29,1,1,"Refund took two weeks to appear, very slow.",0
-C1275,6,8,45.83,0,1,,0
-C1276,7,7,54.13,1,0,Delivery arrived way past the slot I chose.,0
-C1277,4,5,75.37,1,0,,0
-C1278,1,13,57.69,0,0,,0
-C1279,7,15,62.9,1,0,,0
-C1280,1,30,18.92,0,0,The app crashed while I was paying.,0
-C1281,3,18,71.43,0,0,How do I change my delivery address?,0
-C1282,5,6,69.99,0,0,,0
-C1283,8,1,68.08,0,0,,0
-C1284,4,9,100.14,1,1,I was charged twice and nobody has refunded me yet.,0
-C1285,4,4,133.33,0,0,,0
-C1286,3,2,96.6,0,1,,0
-C1287,6,3,114.67,0,0,,0
-C1288,0,31,117.49,0,0,,1
-C1289,1,5,51.39,0,0,,0
-C1290,2,2,89.69,1,0,Promo code did not apply at checkout.,1
-C1291,8,1,125.17,0,0,,0
-C1292,1,2,67.81,0,0,How do I change my delivery address?,0
-C1293,3,17,54.38,0,1,,0
-C1294,4,10,92.19,0,0,,0
-C1295,5,16,56.43,1,1,Packaging was damaged and the items were crushed.,0
-C1296,5,8,60.07,1,2,Delivery arrived way past the slot I chose. Thinking of cancelling my account.,1
-C1297,5,7,67.83,0,0,,0
-C1298,2,6,91.6,0,0,,1
-C1299,2,6,90.96,0,0,,0
-C1300,1,13,109.67,0,0,,0
-C1301,3,11,55.86,0,0,,0
-C1302,11,2,64.62,0,0,,0
-C1303,3,9,103.09,0,0,Support never replied to my earlier message.,0
-C1304,2,5,52.64,0,0,Eggs were cracked and the milk was already near expiry.,0
-C1305,2,19,57.92,0,0,Eggs were cracked and the milk was already near expiry.,1
-C1306,6,3,42.64,0,0,,0
-C1307,8,3,102.38,0,2,"Driver was very friendly, thank you.",1
-C1308,1,18,121.88,1,0,Asked for a refund last week and I am still waiting. Thinking of cancelling my account.,0
-C1309,2,10,58.03,0,0,,0
-C1310,2,11,103.38,1,0,,1
-C1311,3,2,73.28,0,0,,0
-C1312,4,6,40.21,0,0,,0
-C1313,1,2,55.13,0,0,Vegetables arrived wilted and some fruit was spoiled. Thanks for sorting it out.,0
-C1314,1,5,52.97,0,0,,0
-C1315,4,3,71.67,0,0,,0
-C1316,0,40,88.37,0,0,"Driver was very friendly, thank you.",1
-C1317,1,2,141.1,0,0,,0
-C1318,6,3,54.72,0,1,Asked for a refund last week and I am still waiting.,0
-C1319,4,5,73.54,0,0,,0
-C1320,3,14,65.21,1,0,"Substitutions were terrible, I did not ask for these brands. Thinking of cancelling my account.",1
-C1321,1,27,39.0,0,0,Eggs were cracked and the milk was already near expiry. Thanks for sorting it out.,0
-C1322,6,12,85.11,0,2,,0
-C1323,0,39,85.45,0,0,"Item missing from my bag, please check.",0
-C1324,0,34,34.15,0,0,,1
-C1325,4,23,80.58,0,1,I was charged twice and nobody has refunded me yet.,1
-C1326,2,4,51.53,1,0,,0
-C1327,6,3,95.07,2,0,,0
-C1328,9,1,140.15,2,0,Driver was 78 mins late and my frozen items were melted.,0
-C1329,3,1,80.76,1,0,"Love the fresh produce range, thanks!",0
-C1330,5,1,105.08,0,0,,1
-C1331,4,2,59.16,0,1,"Great service, delivery was early!",1
-C1332,5,19,89.74,0,0,,0
-C1333,5,5,105.2,2,0,,0
-C1334,4,3,86.15,0,0,,0
-C1335,6,3,81.22,1,0,,0
-C1336,0,60,85.46,0,0,,1
-C1337,4,4,54.9,2,0,,1
-C1338,4,4,63.71,2,1,,1
-C1339,4,14,112.05,4,0,I was charged twice and nobody has refunded me yet. I am switching to another app if this keeps happening.,1
-C1340,0,59,108.02,0,0,,1
-C1341,0,89,81.32,0,0,,1
-C1342,8,6,143.01,0,1,Asked for a refund last week and I am still waiting.,0
-C1343,2,10,100.21,0,0,,0
-C1344,2,12,79.59,0,0,,0
-C1345,2,6,46.88,0,1,,0
-C1346,1,29,124.01,0,0,The app crashed while I was paying.,0
-C1347,2,17,100.21,0,0,Driver was 33 mins late and my frozen items were melted.,0
-C1348,0,72,145.15,0,0,,1
-C1349,9,3,177.08,3,2,,1
-C1350,6,2,58.8,0,0,,0
-C1351,0,69,49.79,0,0,,1
-C1352,4,3,40.82,1,0,,0
-C1353,5,1,121.28,1,0,,0
-C1354,2,6,102.61,0,0,,1
-C1355,2,10,76.21,0,0,The app crashed while I was paying.,1
-C1356,8,6,64.69,0,0,How do I change my delivery address?,0
-C1357,0,31,77.06,0,0,,1
-C1358,4,5,86.35,0,0,Please stop replacing my items without asking me first. Thanks for sorting it out.,0
-C1359,4,17,102.5,1,1,I have contacted you three times and got no answer. Thanks for sorting it out.,0
-C1360,3,4,80.9,0,0,Promo code did not apply at checkout.,0
-C1361,2,2,89.17,0,0,Support never replied to my earlier message.,0
-C1362,2,15,81.66,2,0,,0
-C1363,3,5,114.7,0,0,,0
-C1364,10,4,124.27,3,1,,0
-C1365,0,38,44.12,0,0,"Refund took two weeks to appear, very slow.",0
-C1366,1,12,120.03,0,0,,1
-C1367,2,30,126.93,1,0,,1
-C1368,6,3,106.39,1,1,,1
-C1369,5,8,88.78,0,1,Asked for a refund last week and I am still waiting. Thinking of cancelling my account.,0
-C1370,3,8,147.53,2,1,Driver was 83 mins late and my frozen items were melted. I am switching to another app if this keeps happening.,1
-C1371,2,17,30.42,0,0,,0
-C1372,2,17,118.11,0,0,,0
-C1373,2,10,59.13,0,1,"Refund took two weeks to appear, very slow.",0
-C1374,5,14,102.21,0,0,,0
-C1375,2,1,84.38,0,0,,0
-C1376,0,90,33.84,0,0,,1
-C1377,1,2,56.66,1,0,,0
-C1378,2,10,110.09,0,0,,1
-C1379,0,41,67.68,0,0,,1
-C1380,2,8,67.53,0,0,,0
-C1381,3,8,66.66,1,0,Packaging was damaged and the items were crushed. Not ordering again.,1
-C1382,7,4,107.31,0,0,,0
-C1383,2,6,153.65,0,0,,0
-C1384,6,4,46.94,1,1,I was charged twice and nobody has refunded me yet.,0
-C1385,3,9,213.19,1,0,,0
-C1386,1,31,88.34,0,0,"Refund took two weeks to appear, very slow.",1
-C1387,3,2,102.11,1,2,,0
-C1388,5,10,69.8,0,0,,1
-C1389,0,55,76.72,0,0,Support never replied to my earlier message.,1
-C1390,4,2,82.92,0,0,,0
-C1391,1,9,48.87,0,0,,0
-C1392,1,10,63.72,0,0,"Substitutions were terrible, I did not ask for these brands. Very disappointed.",0
-C1393,2,8,120.35,0,0,How do I change my delivery address?,0
-C1394,1,12,41.16,0,0,,0
-C1395,2,27,88.06,0,0,"Driver was very friendly, thank you.",0
-C1396,0,57,60.59,0,0,,1
-C1397,3,7,64.99,0,0,,0
-C1398,5,2,160.15,0,0,,0
-C1399,1,11,50.38,0,0,,0
-C1400,5,11,60.33,0,0,,0
-C1401,2,9,70.45,2,0,Order came 42 minutes after the estimated time. Very disappointed.,1
-C1402,2,5,49.88,0,0,How do I change my delivery address?,0
-C1403,5,2,88.35,1,0,Delivery arrived way past the slot I chose.,0
-C1404,2,4,80.17,0,0,,0
-C1405,3,4,83.58,0,0,,0
-C1406,4,2,76.93,2,0,,1
-C1407,2,39,71.71,0,0,,0
-C1408,3,4,100.37,1,0,,1
-C1409,0,73,67.34,0,0,How do I change my delivery address?,1
-C1410,3,4,71.61,0,2,How do I change my delivery address?,0
-C1411,1,4,130.41,0,0,,0
-C1412,3,13,91.78,1,0,,1
-C1413,3,5,117.23,0,0,,0
-C1414,0,42,105.03,0,0,,1
-C1415,2,7,128.41,0,0,,0
-C1416,3,9,117.45,0,0,,1
-C1417,1,1,92.59,0,0,Support never replied to my earlier message.,0
-C1418,4,4,92.87,1,1,Packaging was damaged and the items were crushed. Not ordering again.,1
-C1419,4,7,65.29,2,2,Delivery arrived way past the slot I chose. Not ordering again.,1
-C1420,2,2,44.77,0,0,Packaging was damaged and the items were crushed.,0
-C1421,2,4,97.11,1,0,Please stop replacing my items without asking me first.,0
-C1422,3,8,88.94,0,0,,0
-C1423,2,38,96.62,0,0,"Refund took two weeks to appear, very slow.",0
-C1424,1,6,71.63,0,0,"Substitutions were terrible, I did not ask for these brands. Very disappointed.",1
-C1425,3,18,95.55,1,1,Order came 32 minutes after the estimated time.,1
-C1426,8,8,56.59,1,0,"Substitutions were terrible, I did not ask for these brands.",0
-C1427,2,7,59.54,1,0,Eggs were cracked and the milk was already near expiry. Not ordering again.,1
-C1428,2,7,35.84,0,0,Support never replied to my earlier message. I am switching to another app if this keeps happening.,0
-C1429,0,90,65.52,0,0,Promo code did not apply at checkout.,1
-C1430,2,3,58.55,1,1,,1
-C1431,3,2,52.35,1,0,I have contacted you three times and got no answer.,0
-C1432,5,21,96.9,2,0,"Love the fresh produce range, thanks!",0
-C1433,7,6,78.36,0,0,,0
-C1434,11,2,56.9,2,0,"Love the fresh produce range, thanks!",0
-C1435,2,5,188.9,0,1,,0
-C1436,0,32,57.05,0,0,,1
-C1437,0,79,40.62,0,0,,1
-C1438,8,4,74.65,0,1,,0
-C1439,3,4,72.09,0,0,,0
-C1440,8,5,69.23,2,2,"Refund took two weeks to appear, very slow.",0
-C1441,14,2,139.33,1,0,,0
-C1442,3,24,87.93,1,0,Received someone else's groceries in my delivery.,0
-C1443,3,5,153.34,0,0,,0
-C1444,1,3,66.42,0,0,"Refund took two weeks to appear, very slow. I am switching to another app if this keeps happening.",0
-C1445,1,11,91.82,0,0,,1
-C1446,7,5,116.22,2,1,"Great service, delivery was early!",0
-C1447,1,11,134.35,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
-C1448,2,6,130.0,1,0,Driver was 49 mins late and my frozen items were melted. Not ordering again.,0
-C1449,4,4,78.54,0,0,,0
-C1450,5,4,89.2,1,1,,0
-C1451,1,20,24.23,0,0,,1
-C1452,3,1,80.73,1,0,"Great service, delivery was early!",1
-C1453,1,20,114.85,0,0,"Wrong items again, I ordered something completely different.",0
-C1454,0,37,89.37,0,0,,1
-C1455,2,2,60.59,1,1,Driver was 72 mins late and my frozen items were melted. I am switching to another app if this keeps happening.,1
-C1456,4,1,136.85,0,0,,0
-C1457,1,13,74.19,1,1,How do I change my delivery address?,1
-C1458,0,57,63.17,0,0,,1
-C1459,2,2,69.38,0,0,,0
-C1460,6,5,69.62,0,0,"Substitutions were terrible, I did not ask for these brands.",0
-C1461,1,44,89.32,1,0,"Item missing from my bag, please check.",1
-C1462,1,27,88.28,0,0,,0
-C1463,6,3,101.48,0,0,Packaging was damaged and the items were crushed.,0
-C1464,1,25,63.31,1,0,,1
-C1465,2,3,78.62,0,0,Eggs were cracked and the milk was already near expiry. Very disappointed.,0
-C1466,1,45,24.52,0,0,The app crashed while I was paying.,0
-C1467,7,1,102.54,0,0,,0
-C1468,3,6,77.36,0,0,,0
-C1469,10,2,70.68,1,0,"Item missing from my bag, please check.",0
-C1470,3,7,76.86,0,0,,0
-C1471,4,1,81.32,1,1,"Great service, delivery was early!",0
-C1472,2,5,147.92,0,1,,1
-C1473,2,13,54.94,0,0,,1
-C1474,5,1,85.17,0,0,,0
-C1475,3,41,55.57,0,0,,0
-C1476,2,9,68.35,0,1,Please stop replacing my items without asking me first.,0
-C1477,1,2,81.86,0,0,,0
-C1478,5,3,73.3,1,0,"Love the fresh produce range, thanks!",0
-C1479,1,24,74.95,0,0,I was charged twice and nobody has refunded me yet.,0
-C1480,5,1,108.28,1,0,Late again. This is the fourth time this month. Thinking of cancelling my account.,0
-C1481,4,9,66.59,1,0,,0
-C1482,4,7,121.38,1,0,"Love the fresh produce range, thanks!",0
-C1483,1,3,70.32,0,0,,0
-C1484,7,8,79.39,0,1,I was charged twice and nobody has refunded me yet.,0
-C1485,1,30,80.21,0,0,,0
-C1486,0,48,83.04,0,0,,1
-C1487,1,15,101.92,1,0,"Item missing from my bag, please check.",0
-C1488,10,4,102.07,1,1,,0
-C1489,6,3,96.05,1,0,Packaging was damaged and the items were crushed.,0
-C1490,3,2,82.46,1,1,Asked for a refund last week and I am still waiting.,0
-C1491,3,7,60.16,0,0,,0
-C1492,6,4,61.56,0,1,,0
-C1493,1,11,44.11,0,0,,0
-C1494,9,2,167.38,2,1,,1
-C1495,1,1,32.99,0,0,,0
-C1496,3,13,115.36,1,0,,0
-C1497,0,35,50.34,0,0,Late again. This is the third time this month.,0
-C1498,15,3,139.83,0,1,,0
-C1499,1,11,43.56,0,0,,1
-C1500,6,4,71.01,0,0,,0
+C0001,6,3,61.83,1,1,Promo code did not apply at checkout.,0
+C0002,3,6,105.29,0,0,,0
+C0003,2,6,63.23,1,1,I have contacted you three times and got no answer.,1
+C0004,4,15,76.54,2,0,Support never replied to my earlier message.,1
+C0005,5,8,91.64,0,0,,0
+C0006,5,1,98.38,1,0,,1
+C0007,1,26,39.3,0,0,"Great service, delivery was early!",0
+C0008,2,15,58.16,2,0,,1
+C0009,8,6,114.69,0,0,,0
+C0010,4,2,79.74,0,0,,0
+C0011,3,11,74.18,1,0,,0
+C0012,3,14,99.8,0,1,Promo code did not apply at checkout.,0
+C0013,4,4,94.17,1,0,Order came 48 minutes after the estimated time.,0
+C0014,1,30,67.49,0,0,Promo code did not apply at checkout.,1
+C0015,1,20,63.94,0,0,,1
+C0016,3,8,68.43,1,0,Driver was 86 mins late and my frozen items were melted. Thanks for sorting it out.,0
+C0017,2,22,112.03,0,0,,0
+C0018,6,2,108.31,0,1,,0
+C0019,4,7,64.38,1,0,,0
+C0020,2,4,75.61,1,0,"Refund took two weeks to appear, very slow.",1
+C0021,2,2,54.08,1,1,,0
+C0022,2,9,75.05,0,0,,0
+C0023,5,3,96.72,2,1,Support never replied to my earlier message.,1
+C0024,2,3,75.78,0,0,,0
+C0025,3,19,111.96,1,0,"Wrong items again, I ordered something completely different. Thanks for sorting it out.",0
+C0026,3,5,97.47,0,0,,0
+C0027,3,15,86.74,0,0,,0
+C0028,3,4,84.82,0,1,,1
+C0029,2,9,83.68,0,0,"Driver was very friendly, thank you.",0
+C0030,2,1,63.97,0,0,I have contacted you three times and got no answer.,0
+C0031,1,25,72.04,0,0,Received someone else's groceries in my delivery. Thinking of cancelling my account.,1
+C0032,2,1,99.31,0,0,,0
+C0033,6,3,75.21,0,0,Received someone else's groceries in my delivery.,0
+C0034,3,5,62.59,0,0,,0
+C0035,5,2,111.16,0,0,,0
+C0036,1,9,68.24,1,0,Packaging was damaged and the items were crushed. Very disappointed.,0
+C0037,4,3,100.75,1,0,,0
+C0038,1,4,92.84,0,0,,0
+C0039,2,9,59.91,1,0,"Wrong items again, I ordered something completely different.",0
+C0040,6,1,89.75,1,2,Promo code did not apply at checkout.,1
+C0041,1,7,65.6,0,0,,0
+C0042,8,5,77.34,2,1,,0
+C0043,2,11,69.16,1,0,"Great service, delivery was early!",0
+C0044,1,11,93.24,0,0,Asked for a refund last week and I am still waiting.,0
+C0045,5,12,115.33,1,1,I was charged twice and nobody has refunded me yet.,0
+C0046,3,18,74.63,0,1,Packaging was damaged and the items were crushed.,0
+C0047,1,21,77.72,1,0,I have contacted you three times and got no answer. I am switching to another app if this keeps happening.,0
+C0048,2,26,59.56,0,0,,1
+C0049,4,18,79.11,2,0,,0
+C0050,4,3,82.88,1,1,"Love the fresh produce range, thanks!",0
+C0051,2,18,63.42,0,1,,1
+C0052,1,20,76.79,0,0,,0
+C0053,2,1,79.29,1,0,,0
+C0054,2,12,75.28,0,0,,0
+C0055,2,5,50.31,0,0,,0
+C0056,2,11,72.52,0,0,,0
+C0057,4,3,80.1,0,0,"Item missing from my bag, please check.",0
+C0058,1,5,128.08,0,0,,1
+C0059,8,8,109.61,0,0,"Love the fresh produce range, thanks!",0
+C0060,2,12,65.14,0,0,"Great service, delivery was early!",1
+C0061,3,3,71.26,0,0,,0
+C0062,2,2,80.98,0,0,,1
+C0063,1,29,84.86,0,0,Promo code did not apply at checkout.,0
+C0064,2,20,69.09,1,0,Delivery arrived way past the slot I chose.,1
+C0065,2,19,69.24,0,0,,0
+C0066,1,25,65.8,0,0,,0
+C0067,1,17,59.51,0,0,,1
+C0068,5,7,77.8,0,0,,0
+C0069,6,5,86.11,1,0,,0
+C0070,1,22,63.59,0,0,Received someone else's groceries in my delivery.,0
+C0071,3,1,105.8,1,1,,0
+C0072,2,3,95.52,0,0,,0
+C0073,4,1,81.22,0,0,,0
+C0074,1,24,106.09,0,0,,0
+C0075,2,19,49.4,0,1,"Item missing from my bag, please check.",0
+C0076,3,6,46.28,0,0,,0
+C0077,5,7,81.36,1,0,Eggs were cracked and the milk was already near expiry.,0
+C0078,1,25,96.82,0,0,,0
+C0079,2,18,61.13,0,1,Driver was 83 mins late and my frozen items were melted.,1
+C0080,4,5,87.22,0,0,,0
+C0081,2,6,77.87,0,0,,0
+C0082,2,1,108.08,0,1,"Refund took two weeks to appear, very slow.",0
+C0083,6,2,88.78,1,1,,0
+C0084,2,5,61.17,1,0,"Item missing from my bag, please check.",0
+C0085,2,3,98.71,0,1,,0
+C0086,1,7,51.7,0,0,,0
+C0087,1,28,57.78,0,0,I have contacted you three times and got no answer. Thanks for sorting it out.,0
+C0088,8,2,103.41,0,2,I was charged twice and nobody has refunded me yet.,0
+C0089,2,1,86.56,1,0,Delivery arrived way past the slot I chose.,0
+C0090,1,3,54.8,0,0,,1
+C0091,1,12,67.81,1,0,,0
+C0092,2,8,91.49,1,1,How do I change my delivery address?,1
+C0093,4,4,93.05,0,1,"Refund took two weeks to appear, very slow.",0
+C0094,3,8,79.27,1,1,,1
+C0095,5,2,80.75,0,0,,0
+C0096,3,3,98.22,0,0,,0
+C0097,2,3,120.16,0,0,,0
+C0098,4,1,99.67,0,0,"Love the fresh produce range, thanks!",0
+C0099,6,2,122.07,2,0,,0
+C0100,2,1,51.96,0,0,Delivery arrived way past the slot I chose. Thanks for sorting it out.,0
+C0101,4,1,67.93,1,0,,0
+C0102,3,3,77.09,2,1,Support never replied to my earlier message. I am switching to another app if this keeps happening.,1
+C0103,5,4,111.08,2,0,Delivery arrived way past the slot I chose.,1
+C0104,4,13,83.49,0,0,Promo code did not apply at checkout.,1
+C0105,4,10,89.36,0,0,,0
+C0106,6,4,102.19,1,3,Delivery arrived way past the slot I chose.,1
+C0107,3,10,73.94,0,0,"Great service, delivery was early!",0
+C0108,3,20,62.04,0,0,,1
+C0109,1,26,43.38,0,0,Promo code did not apply at checkout.,0
+C0110,3,3,82.82,0,0,"Driver was very friendly, thank you.",0
+C0111,7,9,74.72,1,0,Late again. This is the fourth time this month.,0
+C0112,2,6,76.28,1,0,,0
+C0113,2,6,81.51,0,0,Vegetables arrived wilted and some fruit was spoiled. Thanks for sorting it out.,0
+C0114,2,20,96.73,1,0,"Love the fresh produce range, thanks!",0
+C0115,2,18,58.71,0,0,,0
+C0116,3,8,78.31,0,0,,0
+C0117,8,2,116.32,0,0,Promo code did not apply at checkout.,0
+C0118,4,5,81.42,0,0,,0
+C0119,3,17,83.97,1,0,Driver was 84 mins late and my frozen items were melted. Not ordering again.,1
+C0120,1,16,68.4,0,0,,0
+C0121,4,5,65.25,1,0,"Great service, delivery was early!",0
+C0122,3,3,92.57,0,0,,0
+C0123,1,27,83.92,0,0,,1
+C0124,4,2,118.13,1,0,Received someone else's groceries in my delivery.,1
+C0125,4,2,75.2,1,1,"Refund took two weeks to appear, very slow.",1
+C0126,2,23,133.23,0,0,Please stop replacing my items without asking me first.,1
+C0127,1,17,42.71,0,0,,1
+C0128,9,4,88.88,0,1,,0
+C0129,5,6,92.03,0,1,,0
+C0130,7,3,100.44,0,0,,0
+C0131,5,2,84.92,1,0,,0
+C0132,5,7,69.65,0,1,,0
+C0133,4,6,84.64,0,1,,0
+C0134,3,12,91.17,0,1,I was charged twice and nobody has refunded me yet.,0
+C0135,6,1,64.34,0,0,,0
+C0136,5,1,103.1,1,1,"Driver was very friendly, thank you.",0
+C0137,3,21,90.38,1,0,The app crashed while I was paying.,0
+C0138,6,1,102.48,2,0,Order came 66 minutes after the estimated time.,0
+C0139,6,16,84.76,2,2,"Refund took two weeks to appear, very slow. I am switching to another app if this keeps happening.",0
+C0140,3,8,82.23,2,1,Driver was 28 mins late and my frozen items were melted. Very disappointed.,1
+C0141,2,10,62.82,0,0,Packaging was damaged and the items were crushed.,1
+C0142,4,1,68.15,0,0,Vegetables arrived wilted and some fruit was spoiled. Thanks for sorting it out.,0
+C0143,1,30,73.58,0,0,,0
+C0144,3,3,117.77,0,0,,0
+C0145,1,17,33.27,0,0,"Driver was very friendly, thank you.",0
+C0146,2,1,104.43,0,0,Asked for a refund last week and I am still waiting.,0
+C0147,4,5,71.46,0,0,"Refund took two weeks to appear, very slow. Thanks for sorting it out.",0
+C0148,4,7,105.13,0,1,,1
+C0149,2,14,83.31,1,0,Eggs were cracked and the milk was already near expiry.,0
+C0150,2,1,67.74,1,0,,1
+C0151,3,13,65.32,0,0,How do I change my delivery address?,0
+C0152,10,5,105.24,0,0,,0
+C0153,9,3,92.86,0,0,"Love the fresh produce range, thanks!",0
+C0154,4,1,69.14,0,0,,0
+C0155,2,7,64.39,0,0,,0
+C0156,1,26,93.84,0,0,"Driver was very friendly, thank you.",1
+C0157,3,4,59.63,2,1,,1
+C0158,2,18,82.57,1,0,,0
+C0159,8,3,79.31,1,1,Late again. This is the fourth time this month.,0
+C0160,5,11,73.16,1,0,,0
+C0161,8,5,88.45,1,0,Please stop replacing my items without asking me first.,0
+C0162,1,12,31.72,1,0,,1
+C0163,2,3,91.48,0,0,"Driver was very friendly, thank you.",0
+C0164,3,6,88.65,2,0,Packaging was damaged and the items were crushed.,0
+C0165,2,1,166.48,0,0,Support never replied to my earlier message. Thinking of cancelling my account.,1
+C0166,3,4,72.93,0,1,The app crashed while I was paying.,0
+C0167,5,3,94.16,3,5,,1
+C0168,2,11,75.85,0,0,Support never replied to my earlier message.,1
+C0169,4,1,124.01,0,1,I was charged twice and nobody has refunded me yet.,0
+C0170,5,8,77.97,0,1,,0
+C0171,3,10,69.08,0,0,How do I change my delivery address?,0
+C0172,3,6,87.04,0,1,I was charged twice and nobody has refunded me yet.,1
+C0173,2,2,102.1,0,0,,0
+C0174,5,1,78.22,0,0,"Driver was very friendly, thank you.",0
+C0175,1,2,107.47,0,0,,0
+C0176,2,13,53.76,0,0,,0
+C0177,1,28,71.95,1,1,Asked for a refund last week and I am still waiting. Very disappointed.,1
+C0178,4,3,76.25,1,0,Late again. This is the second time this month.,0
+C0179,3,8,74.96,1,0,Late again. This is the third time this month.,1
+C0180,2,12,89.64,1,0,,0
+C0181,1,21,67.88,1,0,"Refund took two weeks to appear, very slow. Not ordering again.",1
+C0182,1,18,82.84,0,0,,1
+C0183,1,28,79.51,0,0,,0
+C0184,3,5,80.89,2,0,,1
+C0185,1,22,96.3,0,0,Please stop replacing my items without asking me first.,0
+C0186,4,4,85.71,0,1,,0
+C0187,2,14,71.48,0,0,Packaging was damaged and the items were crushed.,0
+C0188,3,1,85.9,0,0,,0
+C0189,4,1,62.56,0,0,,0
+C0190,5,15,86.14,2,2,"Great service, delivery was early!",1
+C0191,1,27,71.84,1,0,"Substitutions were terrible, I did not ask for these brands. Thinking of cancelling my account.",1
+C0192,2,21,75.67,0,0,,0
+C0193,2,3,80.05,0,1,,1
+C0194,1,22,105.8,0,0,,1
+C0195,1,30,64.66,0,0,,1
+C0196,5,4,93.98,0,0,,0
+C0197,2,1,88.79,1,1,Asked for a refund last week and I am still waiting.,0
+C0198,6,6,98.97,0,1,,0
+C0199,3,4,48.08,1,0,Delivery arrived way past the slot I chose.,0
+C0200,3,8,68.89,1,0,,0
+C0201,1,23,65.13,0,0,,0
+C0202,2,4,63.64,1,0,"Love the fresh produce range, thanks!",0
+C0203,9,5,79.35,0,0,,0
+C0204,3,10,84.19,1,0,Received someone else's groceries in my delivery.,0
+C0205,8,2,99.21,0,0,,0
+C0206,9,1,99.76,1,0,I have contacted you three times and got no answer.,0
+C0207,4,6,83.86,0,0,,1
+C0208,4,2,88.98,0,0,,0
+C0209,5,4,71.62,1,0,,0
+C0210,1,24,59.72,0,0,,0
+C0211,2,28,70.81,0,1,Late again. This is the second time this month.,1
+C0212,3,3,59.48,0,0,,0
+C0213,4,3,87.14,0,1,,0
+C0214,3,10,65.76,0,1,Asked for a refund last week and I am still waiting.,0
+C0215,2,3,104.47,1,0,,0
+C0216,3,12,72.33,2,2,,1
+C0217,6,1,67.25,3,0,Eggs were cracked and the milk was already near expiry.,0
+C0218,3,4,90.46,0,0,"Love the fresh produce range, thanks!",0
+C0219,4,3,76.05,0,1,,0
+C0220,3,3,46.1,0,0,,0
+C0221,5,7,95.11,1,0,,1
+C0222,2,20,100.53,0,0,,0
+C0223,2,11,79.31,1,0,Promo code did not apply at checkout.,1
+C0224,8,4,104.61,0,0,,0
+C0225,3,6,65.26,0,0,,0
+C0226,1,22,127.39,1,1,Late again. This is the fourth time this month.,1
+C0227,1,19,53.34,0,0,Received someone else's groceries in my delivery. I am switching to another app if this keeps happening.,1
+C0228,4,13,73.22,2,2,"Refund took two weeks to appear, very slow.",1
+C0229,3,4,77.65,0,0,,0
+C0230,1,14,63.95,0,0,,0
+C0231,4,4,71.51,1,1,,1
+C0232,6,2,72.66,1,0,The app crashed while I was paying.,0
+C0233,3,10,102.64,1,0,,0
+C0234,1,22,102.58,0,0,"Substitutions were terrible, I did not ask for these brands. Thinking of cancelling my account.",1
+C0235,5,1,94.09,0,0,,0
+C0236,5,2,86.43,1,0,,0
+C0237,4,1,65.99,0,1,,0
+C0238,6,12,74.39,0,0,"Wrong items again, I ordered something completely different.",0
+C0239,2,1,77.63,0,0,Received someone else's groceries in my delivery. Thanks for sorting it out.,0
+C0240,3,10,109.19,0,0,"Refund took two weeks to appear, very slow.",1
+C0241,3,7,82.59,0,0,,0
+C0242,5,1,86.87,1,0,How do I change my delivery address?,0
+C0243,3,15,88.8,0,0,,0
+C0244,3,1,44.67,0,0,,0
+C0245,2,6,93.19,0,1,"Driver was very friendly, thank you.",1
+C0246,3,6,65.54,0,0,,0
+C0247,1,18,101.48,0,0,Please stop replacing my items without asking me first. Thanks for sorting it out.,0
+C0248,1,18,50.37,0,0,Promo code did not apply at checkout.,1
+C0249,2,24,99.24,1,1,I was charged twice and nobody has refunded me yet.,1
+C0250,1,3,76.07,0,0,,0
+C0251,2,20,65.65,0,0,,0
+C0252,4,7,59.17,1,1,"Substitutions were terrible, I did not ask for these brands.",0
+C0253,3,3,58.72,1,0,"Item missing from my bag, please check. Very disappointed.",1
+C0254,5,1,73.13,1,1,,1
+C0255,7,2,93.16,1,2,Order came 58 minutes after the estimated time.,0
+C0256,2,17,93.93,0,0,"Refund took two weeks to appear, very slow.",1
+C0257,5,7,113.21,1,0,How do I change my delivery address?,0
+C0258,12,1,112.59,2,1,Delivery arrived way past the slot I chose.,1
+C0259,3,1,69.88,0,0,Promo code did not apply at checkout.,1
+C0260,5,4,102.12,0,0,,0
+C0261,3,7,72.63,1,0,How do I change my delivery address?,0
+C0262,1,17,73.15,0,0,,0
+C0263,4,1,83.09,2,2,,1
+C0264,1,6,51.3,0,1,"Refund took two weeks to appear, very slow. Thanks for sorting it out.",1
+C0265,2,17,138.56,1,0,,1
+C0266,3,13,82.07,2,2,I have contacted you three times and got no answer. Very disappointed.,1
+C0267,1,27,71.34,1,0,How do I change my delivery address?,1
+C0268,2,11,71.51,0,0,,0
+C0269,1,27,104.2,0,0,,1
+C0270,7,2,127.08,0,1,"Refund took two weeks to appear, very slow.",0
+C0271,5,5,82.82,0,0,,0
+C0272,4,1,82.47,1,0,,0
+C0273,2,14,84.34,0,0,,0
+C0274,3,9,84.35,2,2,"Refund took two weeks to appear, very slow. Very disappointed.",1
+C0275,2,17,77.13,0,0,,1
+C0276,2,4,86.51,0,0,,0
+C0277,2,3,67.22,0,0,,0
+C0278,4,1,98.29,0,0,,0
+C0279,1,27,120.44,0,0,,1
+C0280,2,10,81.46,0,0,I have contacted you three times and got no answer.,0
+C0281,3,6,60.04,2,0,"Great service, delivery was early!",1
+C0282,3,10,93.22,0,1,,0
+C0283,1,7,67.42,0,0,"Wrong items again, I ordered something completely different.",0
+C0284,2,7,43.1,0,0,Support never replied to my earlier message.,0
+C0285,7,1,87.57,0,1,,0
+C0286,3,4,86.85,0,1,,0
+C0287,3,4,69.21,0,0,"Love the fresh produce range, thanks!",0
+C0288,1,16,89.24,0,1,Asked for a refund last week and I am still waiting.,0
+C0289,4,1,71.27,1,0,,0
+C0290,4,1,74.21,0,0,,1
+C0291,1,11,169.97,1,0,,0
+C0292,3,16,82.06,0,0,,0
+C0293,2,17,63.13,0,1,Packaging was damaged and the items were crushed. Thinking of cancelling my account.,1
+C0294,5,2,73.94,0,0,,0
+C0295,2,15,57.52,1,0,Driver was 48 mins late and my frozen items were melted.,0
+C0296,2,21,78.54,0,1,,1
+C0297,6,4,71.72,1,1,Driver was 55 mins late and my frozen items were melted.,0
+C0298,4,23,87.55,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
+C0299,2,7,49.24,0,0,,0
+C0300,2,11,72.65,0,1,,1
+C0301,4,15,81.11,2,1,The app crashed while I was paying.,1
+C0302,5,1,86.41,0,1,,0
+C0303,2,9,62.81,1,0,,0
+C0304,5,1,75.49,1,0,Support never replied to my earlier message. Thanks for sorting it out.,0
+C0305,4,2,111.38,0,1,,0
+C0306,3,3,77.18,1,0,,0
+C0307,5,3,84.36,0,0,"Wrong items again, I ordered something completely different.",0
+C0308,3,5,69.0,3,0,Driver was 33 mins late and my frozen items were melted. Thinking of cancelling my account.,1
+C0309,3,2,96.07,0,1,"Item missing from my bag, please check.",0
+C0310,3,12,120.18,0,1,,0
+C0311,1,19,65.95,0,0,Please stop replacing my items without asking me first.,0
+C0312,1,29,79.9,0,0,Eggs were cracked and the milk was already near expiry.,1
+C0313,3,24,82.19,1,0,,1
+C0314,3,17,64.85,1,0,,1
+C0315,3,1,65.29,1,0,Please stop replacing my items without asking me first.,1
+C0316,4,1,94.01,0,0,,0
+C0317,2,22,61.11,0,0,,0
+C0318,5,2,85.56,1,0,Order came 26 minutes after the estimated time. Thanks for sorting it out.,1
+C0319,5,1,90.71,2,1,I was charged twice and nobody has refunded me yet. Thinking of cancelling my account.,0
+C0320,5,7,82.38,0,0,,0
+C0321,3,3,74.85,2,0,Promo code did not apply at checkout.,1
+C0322,6,7,113.51,0,0,,0
+C0323,4,18,87.69,1,0,Order came 53 minutes after the estimated time.,0
+C0324,7,3,81.22,2,1,"Love the fresh produce range, thanks!",1
+C0325,2,23,112.66,1,1,I was charged twice and nobody has refunded me yet.,0
+C0326,6,2,99.73,0,1,How do I change my delivery address?,0
+C0327,3,4,89.58,0,0,"Driver was very friendly, thank you.",0
+C0328,6,6,123.07,0,1,,0
+C0329,3,7,55.06,0,0,,0
+C0330,1,11,52.14,0,0,,0
+C0331,3,16,71.39,1,1,Delivery arrived way past the slot I chose. Not ordering again.,0
+C0332,2,19,86.26,0,0,Support never replied to my earlier message.,1
+C0333,2,13,58.47,0,0,"Item missing from my bag, please check.",1
+C0334,2,5,53.38,1,0,,0
+C0335,2,14,125.48,1,0,,0
+C0336,3,1,65.22,0,0,I was charged twice and nobody has refunded me yet.,0
+C0337,4,1,92.91,0,1,,0
+C0338,2,11,122.24,0,0,,0
+C0339,7,7,97.78,2,2,,1
+C0340,3,8,62.27,0,1,,1
+C0341,5,1,73.29,0,0,,0
+C0342,5,7,72.78,0,1,Received someone else's groceries in my delivery.,0
+C0343,2,9,136.64,0,0,,0
+C0344,2,8,67.71,0,0,How do I change my delivery address?,0
+C0345,2,15,61.34,0,1,,1
+C0346,2,10,43.45,0,0,,0
+C0347,2,2,104.12,0,0,,0
+C0348,2,8,55.93,1,0,Promo code did not apply at checkout.,0
+C0349,2,3,72.04,0,0,"Love the fresh produce range, thanks!",0
+C0350,2,24,122.11,1,0,,1
+C0351,4,7,64.62,0,0,"Great service, delivery was early!",1
+C0352,1,25,123.98,0,0,Please stop replacing my items without asking me first.,1
+C0353,2,2,94.66,0,0,,1
+C0354,4,3,86.17,1,2,"Great service, delivery was early!",1
+C0355,2,4,63.08,0,1,"Refund took two weeks to appear, very slow.",1
+C0356,2,9,75.69,0,0,Packaging was damaged and the items were crushed.,0
+C0357,3,12,85.5,0,0,,0
+C0358,1,12,112.96,0,0,,0
+C0359,3,4,76.88,0,0,,0
+C0360,3,1,67.33,0,0,,0
+C0361,4,2,94.7,0,0,Promo code did not apply at checkout.,0
+C0362,3,15,76.49,1,1,,0
+C0363,4,4,108.28,1,0,Driver was 63 mins late and my frozen items were melted.,1
+C0364,9,4,81.94,2,1,,0
+C0365,3,3,89.38,0,1,,0
+C0366,1,27,91.68,0,0,The app crashed while I was paying.,0
+C0367,3,4,91.46,0,0,"Love the fresh produce range, thanks!",0
+C0368,2,13,74.82,0,0,,0
+C0369,3,21,81.47,0,1,Received someone else's groceries in my delivery.,0
+C0370,5,16,78.19,3,0,,1
+C0371,8,3,83.34,3,0,"Love the fresh produce range, thanks!",0
+C0372,2,10,97.42,0,1,I was charged twice and nobody has refunded me yet. Thinking of cancelling my account.,0
+C0373,1,15,84.82,0,0,,0
+C0374,2,23,97.97,1,1,"Great service, delivery was early!",1
+C0375,1,16,78.1,1,0,,1
+C0376,2,22,42.99,1,0,The app crashed while I was paying.,0
+C0377,3,2,66.02,0,1,Asked for a refund last week and I am still waiting.,0
+C0378,8,2,89.63,0,0,"Love the fresh produce range, thanks!",0
+C0379,2,19,116.47,0,0,Vegetables arrived wilted and some fruit was spoiled. Very disappointed.,1
+C0380,3,7,84.22,0,0,,0
+C0381,7,5,76.02,1,1,"Substitutions were terrible, I did not ask for these brands.",0
+C0382,1,30,131.9,0,0,The app crashed while I was paying.,1
+C0383,2,10,83.15,0,0,,0
+C0384,6,11,79.95,0,0,"Great service, delivery was early!",0
+C0385,2,2,76.14,0,0,,0
+C0386,8,4,108.15,0,2,,0
+C0387,1,11,69.82,0,1,,1
+C0388,2,1,105.41,0,0,The app crashed while I was paying.,0
+C0389,1,10,59.56,1,1,,0
+C0390,6,4,93.17,0,0,,0
+C0391,4,6,86.56,0,0,"Driver was very friendly, thank you.",0
+C0392,1,16,139.37,0,0,"Substitutions were terrible, I did not ask for these brands.",1
+C0393,3,5,70.61,1,0,,0
+C0394,1,7,68.19,0,0,Order came 44 minutes after the estimated time.,0
+C0395,2,17,82.82,0,1,,1
+C0396,6,6,85.88,0,0,Promo code did not apply at checkout.,0
+C0397,1,12,78.6,0,0,Asked for a refund last week and I am still waiting.,0
+C0398,1,19,71.03,0,1,,1
+C0399,2,12,81.85,0,0,,0
+C0400,4,7,74.36,1,0,"Great service, delivery was early!",0
+C0401,3,5,77.51,1,0,"Item missing from my bag, please check.",1
+C0402,5,6,92.43,1,0,,0
+C0403,3,10,71.62,2,0,Late again. This is the second time this month. Very disappointed.,1
+C0404,3,2,60.34,0,0,,1
+C0405,2,13,110.48,0,0,How do I change my delivery address?,0
+C0406,2,8,60.0,0,0,,1
+C0407,4,13,86.92,0,0,How do I change my delivery address?,0
+C0408,3,4,65.48,1,0,"Great service, delivery was early!",0
+C0409,5,4,79.03,0,0,,0
+C0410,6,6,90.32,0,0,Delivery arrived way past the slot I chose.,0
+C0411,3,1,65.91,0,0,,0
+C0412,6,2,93.16,0,0,,0
+C0413,5,6,102.39,0,0,,0
+C0414,2,23,54.54,1,0,Delivery arrived way past the slot I chose.,0
+C0415,2,1,86.93,0,0,Order came 33 minutes after the estimated time.,0
+C0416,2,13,52.55,0,0,,0
+C0417,1,24,69.55,0,0,,1
+C0418,3,25,119.39,1,3,How do I change my delivery address?,1
+C0419,1,28,52.7,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
+C0420,2,18,63.76,0,0,,1
+C0421,1,17,62.62,0,0,,1
+C0422,5,5,86.69,1,0,,1
+C0423,1,21,64.58,0,0,,0
+C0424,3,3,121.13,0,0,"Wrong items again, I ordered something completely different. Thanks for sorting it out.",0
+C0425,6,11,98.7,0,0,,0
+C0426,1,10,73.53,0,0,How do I change my delivery address?,1
+C0427,2,29,59.47,0,0,Support never replied to my earlier message.,1
+C0428,1,21,97.38,0,0,Promo code did not apply at checkout.,1
+C0429,6,3,96.19,0,2,"Great service, delivery was early!",0
+C0430,3,14,109.05,1,1,"Item missing from my bag, please check.",1
+C0431,5,4,44.67,0,0,"Love the fresh produce range, thanks!",0
+C0432,2,20,94.51,2,2,,1
+C0433,2,6,50.37,0,0,,0
+C0434,7,1,73.67,0,0,,0
+C0435,1,27,58.75,0,0,"Substitutions were terrible, I did not ask for these brands. Not ordering again.",1
+C0436,7,4,100.32,1,1,"Wrong items again, I ordered something completely different.",0
+C0437,4,10,77.86,1,0,,1
+C0438,5,11,72.12,0,1,,0
+C0439,3,12,65.76,0,0,,0
+C0440,2,13,60.87,1,0,The app crashed while I was paying.,0
+C0441,2,7,65.3,1,0,Late again. This is the third time this month.,0
+C0442,4,3,74.05,3,1,Driver was 55 mins late and my frozen items were melted.,0
+C0443,1,15,59.87,0,0,,1
+C0444,1,16,122.93,0,0,,0
+C0445,5,2,97.0,0,0,,0
+C0446,3,4,71.25,0,0,,0
+C0447,1,28,56.23,0,0,I have contacted you three times and got no answer. Not ordering again.,1
+C0448,2,7,65.42,0,0,,0
+C0449,1,27,83.25,0,0,"Love the fresh produce range, thanks!",1
+C0450,6,4,125.23,0,0,,0
+C0451,2,12,76.81,0,0,,0
+C0452,3,6,78.85,0,0,Delivery arrived way past the slot I chose.,0
+C0453,1,29,54.57,1,0,I have contacted you three times and got no answer. Very disappointed.,1
+C0454,1,25,138.62,0,0,Packaging was damaged and the items were crushed. Very disappointed.,1
+C0455,6,3,71.19,1,0,,0
+C0456,2,27,56.71,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
+C0457,5,2,81.9,1,0,Promo code did not apply at checkout.,0
+C0458,2,4,84.81,0,0,"Love the fresh produce range, thanks!",0
+C0459,3,2,78.75,1,0,,0
+C0460,2,8,76.12,0,0,,1
+C0461,1,19,83.12,0,0,,0
+C0462,4,2,93.26,0,2,,0
+C0463,4,9,77.51,0,0,"Great service, delivery was early!",0
+C0464,3,1,76.72,0,0,"Love the fresh produce range, thanks!",0
+C0465,3,3,56.04,0,1,,1
+C0466,3,1,97.1,0,0,,0
+C0467,4,4,77.87,0,1,,0
+C0468,2,6,96.69,0,0,Vegetables arrived wilted and some fruit was spoiled.,1
+C0469,3,15,61.84,0,0,,0
+C0470,5,2,91.48,0,1,Vegetables arrived wilted and some fruit was spoiled.,0
+C0471,3,19,77.78,1,0,,1
+C0472,2,4,73.99,0,1,,0
+C0473,2,13,141.09,0,0,,0
+C0474,12,2,93.6,0,1,,0
+C0475,2,6,68.49,1,0,,0
+C0476,4,3,101.87,0,0,,0
+C0477,1,29,56.38,1,0,,0
+C0478,7,4,82.02,0,1,,0
+C0479,6,1,100.41,0,0,,0
+C0480,3,2,85.17,1,2,Late again. This is the third time this month.,0
+C0481,2,11,145.54,0,0,,1
+C0482,2,15,60.74,0,0,,1
+C0483,2,19,80.18,0,0,,0
+C0484,4,2,109.56,0,0,Late again. This is the second time this month.,0
+C0485,3,6,84.99,1,0,Order came 30 minutes after the estimated time.,0
+C0486,2,13,68.23,0,1,,1
+C0487,3,1,81.37,0,1,"Refund took two weeks to appear, very slow. Thanks for sorting it out.",1
+C0488,2,4,107.06,0,0,Asked for a refund last week and I am still waiting.,1
+C0489,1,26,61.22,0,0,"Driver was very friendly, thank you.",0
+C0490,1,21,83.24,0,0,,0
+C0491,2,8,92.78,2,0,Driver was 88 mins late and my frozen items were melted. Not ordering again.,1
+C0492,2,6,74.73,0,0,,0
+C0493,1,2,66.74,0,0,I was charged twice and nobody has refunded me yet.,1
+C0494,2,11,66.69,1,0,Support never replied to my earlier message.,0
+C0495,4,6,75.08,0,0,"Item missing from my bag, please check.",0
+C0496,3,8,58.82,0,2,Promo code did not apply at checkout.,1
+C0497,3,15,95.55,0,0,,0
+C0498,4,5,66.23,1,1,,0
+C0499,3,2,65.83,0,0,,0
+C0500,10,2,97.13,1,0,,0
+C0501,2,26,94.4,1,0,Support never replied to my earlier message. Very disappointed.,1
+C0502,1,11,57.61,0,1,,1
+C0503,3,1,83.45,0,0,,0
+C0504,2,22,50.77,0,0,,0
+C0505,3,1,62.72,0,0,,0
+C0506,8,8,94.22,2,0,Please stop replacing my items without asking me first.,0
+C0507,2,11,65.15,0,0,I have contacted you three times and got no answer. Very disappointed.,1
+C0508,3,5,75.29,1,0,Vegetables arrived wilted and some fruit was spoiled.,1
+C0509,8,1,72.41,1,1,Please stop replacing my items without asking me first. Thanks for sorting it out.,0
+C0510,2,11,71.58,1,2,Delivery arrived way past the slot I chose.,1
+C0511,2,6,49.15,0,0,,0
+C0512,5,4,118.87,1,0,Delivery arrived way past the slot I chose.,0
+C0513,4,1,94.57,1,1,Order came 65 minutes after the estimated time.,0
+C0514,3,2,63.57,1,0,,0
+C0515,4,3,130.78,1,1,Vegetables arrived wilted and some fruit was spoiled.,1
+C0516,2,10,75.24,1,0,"Substitutions were terrible, I did not ask for these brands.",1
+C0517,3,5,108.3,0,0,Late again. This is the third time this month.,0
+C0518,3,16,75.1,0,0,,0
+C0519,3,7,94.32,0,0,"Driver was very friendly, thank you.",1
+C0520,4,15,75.69,2,0,The app crashed while I was paying.,1
+C0521,3,5,68.12,0,1,I was charged twice and nobody has refunded me yet. Thanks for sorting it out.,0
+C0522,3,9,86.97,0,0,,0
+C0523,1,10,86.49,1,0,,1
+C0524,1,7,84.41,1,0,Driver was 28 mins late and my frozen items were melted.,0
+C0525,2,18,65.91,1,1,How do I change my delivery address?,1
+C0526,2,13,66.42,0,0,,0
+C0527,2,7,57.4,0,0,"Driver was very friendly, thank you.",0
+C0528,1,4,57.93,0,0,"Great service, delivery was early!",0
+C0529,4,1,81.9,1,0,Late again. This is the third time this month.,0
+C0530,2,8,70.77,1,0,Delivery arrived way past the slot I chose.,0
+C0531,7,7,73.54,0,0,,0
+C0532,3,3,60.43,0,0,,0
+C0533,4,2,73.86,1,1,"Great service, delivery was early!",0
+C0534,2,12,96.47,0,1,"Refund took two weeks to appear, very slow.",1
+C0535,2,4,86.0,0,1,,0
+C0536,2,6,64.29,0,1,Received someone else's groceries in my delivery.,0
+C0537,5,8,74.78,1,0,Late again. This is the fourth time this month.,0
+C0538,5,1,87.67,1,0,Eggs were cracked and the milk was already near expiry. Thinking of cancelling my account.,0
+C0539,3,20,57.2,0,0,,0
+C0540,4,5,75.68,1,0,,0
+C0541,6,8,105.96,0,2,,0
+C0542,2,12,53.3,0,0,,1
+C0543,9,4,102.55,3,1,Delivery arrived way past the slot I chose.,0
+C0544,3,4,48.08,0,0,,1
+C0545,1,21,52.9,0,0,,1
+C0546,3,9,73.57,0,0,,0
+C0547,5,4,75.79,1,1,"Refund took two weeks to appear, very slow.",0
+C0548,3,7,100.16,0,0,Received someone else's groceries in my delivery.,0
+C0549,4,3,91.99,1,1,,0
+C0550,3,13,68.89,1,1,"Substitutions were terrible, I did not ask for these brands.",1
+C0551,2,12,89.87,0,0,"Refund took two weeks to appear, very slow.",0
+C0552,1,18,104.83,0,0,Asked for a refund last week and I am still waiting.,0
+C0553,2,21,89.31,1,0,Driver was 76 mins late and my frozen items were melted.,1
+C0554,6,12,131.33,3,1,Eggs were cracked and the milk was already near expiry.,1
+C0555,3,9,97.57,2,1,"Refund took two weeks to appear, very slow.",0
+C0556,5,6,128.41,1,0,I was charged twice and nobody has refunded me yet. Thanks for sorting it out.,0
+C0557,1,20,84.05,0,0,Promo code did not apply at checkout.,0
+C0558,3,1,83.1,0,0,,0
+C0559,1,16,86.9,0,0,,0
+C0560,2,7,81.92,0,0,,0
+C0561,2,4,95.47,0,0,"Item missing from my bag, please check.",0
+C0562,5,9,104.28,2,1,,0
+C0563,4,14,83.66,2,1,,1
+C0564,5,6,129.71,0,0,,0
+C0565,3,14,71.41,0,0,,1
+C0566,1,21,105.37,0,0,,1
+C0567,6,1,82.0,1,2,I was charged twice and nobody has refunded me yet.,1
+C0568,4,1,87.31,0,0,,0
+C0569,3,10,100.11,1,1,"Driver was very friendly, thank you.",1
+C0570,3,9,61.85,0,1,,0
+C0571,5,6,92.59,0,0,,0
+C0572,1,23,50.67,0,0,Received someone else's groceries in my delivery.,0
+C0573,3,7,49.02,0,0,,0
+C0574,3,19,75.12,0,0,,0
+C0575,2,20,68.87,0,0,How do I change my delivery address?,0
+C0576,2,10,88.82,0,0,,0
+C0577,4,8,96.51,1,2,,1
+C0578,4,5,76.81,3,1,,0
+C0579,1,14,68.61,0,0,,0
+C0580,1,24,49.86,0,0,Promo code did not apply at checkout.,1
+C0581,7,2,97.28,1,0,,0
+C0582,6,4,73.13,0,0,"Love the fresh produce range, thanks!",0
+C0583,3,4,67.34,0,0,,0
+C0584,3,13,65.2,1,0,,0
+C0585,8,3,119.42,3,1,,1
+C0586,3,2,80.17,2,1,Support never replied to my earlier message.,1
+C0587,3,8,72.8,1,2,,0
+C0588,3,4,71.6,0,0,,0
+C0589,2,3,79.82,0,0,,0
+C0590,1,4,62.32,0,0,,0
+C0591,3,9,80.83,0,0,,0
+C0592,1,5,116.92,0,0,Support never replied to my earlier message.,0
+C0593,2,19,60.26,0,0,I was charged twice and nobody has refunded me yet.,0
+C0594,4,2,95.21,0,0,"Great service, delivery was early!",0
+C0595,5,2,64.37,0,0,How do I change my delivery address?,0
+C0596,5,4,78.42,0,0,,0
+C0597,3,2,127.21,1,2,I was charged twice and nobody has refunded me yet. Thanks for sorting it out.,0
+C0598,2,12,125.37,0,0,Packaging was damaged and the items were crushed. I am switching to another app if this keeps happening.,0
+C0599,1,13,49.66,0,0,I was charged twice and nobody has refunded me yet.,0
+C0600,3,3,76.69,0,0,,0
+C0601,5,4,86.92,1,1,,1
+C0602,1,18,61.06,0,0,,1
+C0603,2,16,64.19,2,0,,1
+C0604,5,5,88.47,0,0,,0
+C0605,1,14,62.36,0,0,,1
+C0606,3,12,73.2,0,0,,1
+C0607,4,15,93.94,1,1,I was charged twice and nobody has refunded me yet.,0
+C0608,1,14,67.81,0,0,,1
+C0609,3,1,72.7,0,0,,0
+C0610,4,4,71.81,1,2,,1
+C0611,8,2,84.95,1,0,,0
+C0612,2,10,101.63,1,0,"Item missing from my bag, please check.",1
+C0613,1,15,96.43,0,0,,1
+C0614,2,1,60.69,0,2,,1
+C0615,5,2,81.74,0,0,,0
+C0616,4,15,101.03,0,0,,1
+C0617,2,6,72.48,1,0,,1
+C0618,3,16,65.73,0,0,,0
+C0619,4,14,118.09,0,0,,1
+C0620,3,1,98.33,0,2,I was charged twice and nobody has refunded me yet.,1
+C0621,5,2,103.26,0,0,Support never replied to my earlier message.,0
+C0622,1,16,67.19,0,0,,0
+C0623,1,27,109.15,0,0,,1
+C0624,2,14,93.49,0,0,,0
+C0625,1,4,80.25,0,0,,0
+C0626,5,1,74.97,0,0,Support never replied to my earlier message.,0
+C0627,8,2,87.42,2,0,,0
+C0628,1,21,73.04,0,0,,0
+C0629,4,1,66.79,0,0,,1
+C0630,8,1,79.45,0,1,,0
+C0631,3,15,121.91,1,0,Support never replied to my earlier message. I am switching to another app if this keeps happening.,1
+C0632,8,7,100.89,3,4,I was charged twice and nobody has refunded me yet. Not ordering again.,1
+C0633,2,8,66.56,0,0,,0
+C0634,5,8,75.52,1,1,Vegetables arrived wilted and some fruit was spoiled. Thanks for sorting it out.,0
+C0635,3,5,77.97,1,1,Late again. This is the third time this month.,0
+C0636,4,6,78.79,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
+C0637,4,5,89.12,0,0,,0
+C0638,6,1,80.46,0,1,,0
+C0639,1,12,65.36,0,0,,1
+C0640,5,7,89.75,0,0,,0
+C0641,2,5,102.39,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
+C0642,3,22,63.98,0,1,"Driver was very friendly, thank you.",1
+C0643,2,13,116.3,0,1,I have contacted you three times and got no answer.,1
+C0644,4,21,99.21,0,1,,0
+C0645,3,5,71.5,0,0,,0
+C0646,5,1,73.01,0,1,,1
+C0647,2,18,56.83,0,0,,0
+C0648,3,8,70.28,0,0,,0
+C0649,1,15,71.69,0,0,,0
+C0650,4,13,69.94,0,0,,1
+C0651,3,13,77.81,2,3,Eggs were cracked and the milk was already near expiry. I am switching to another app if this keeps happening.,1
+C0652,6,3,79.64,0,0,,0
+C0653,1,12,67.48,0,0,Support never replied to my earlier message.,1
+C0654,4,14,80.02,1,0,"Driver was very friendly, thank you.",0
+C0655,2,4,118.46,1,0,Support never replied to my earlier message.,1
+C0656,2,7,70.61,0,0,,0
+C0657,5,1,80.83,0,1,I was charged twice and nobody has refunded me yet. Thanks for sorting it out.,0
+C0658,2,3,65.64,0,0,,0
+C0659,2,3,79.56,0,0,,0
+C0660,4,1,62.69,1,0,,0
+C0661,3,2,76.67,0,0,How do I change my delivery address?,0
+C0662,4,5,82.3,0,1,,0
+C0663,5,4,96.23,0,0,,0
+C0664,3,3,81.24,0,0,Received someone else's groceries in my delivery.,0
+C0665,1,26,94.37,0,0,,0
+C0666,4,2,86.95,0,0,Eggs were cracked and the milk was already near expiry. Thanks for sorting it out.,0
+C0667,18,2,124.92,0,0,,0
+C0668,2,15,65.12,1,0,,1
+C0669,1,21,83.25,0,0,,0
+C0670,2,2,67.17,0,1,,0
+C0671,1,22,69.49,1,1,Delivery arrived way past the slot I chose.,1
+C0672,2,11,87.3,1,0,,0
+C0673,1,3,94.31,1,0,,1
+C0674,3,3,98.51,0,1,I have contacted you three times and got no answer.,0
+C0675,1,24,90.71,0,0,,1
+C0676,2,19,77.35,0,1,,1
+C0677,4,16,65.93,2,0,Promo code did not apply at checkout.,1
+C0678,3,1,62.75,1,0,,0
+C0679,2,11,83.57,0,0,"Great service, delivery was early!",0
+C0680,2,4,88.04,1,1,Support never replied to my earlier message.,1
+C0681,4,5,101.97,1,0,"Refund took two weeks to appear, very slow. Not ordering again.",0
+C0682,3,9,70.62,1,0,Driver was 78 mins late and my frozen items were melted.,1
+C0683,1,25,50.26,0,0,Received someone else's groceries in my delivery. Not ordering again.,0
+C0684,3,2,76.31,0,2,Promo code did not apply at checkout.,0
+C0685,1,28,70.69,0,0,,1
+C0686,6,3,65.81,0,1,,0
+C0687,2,17,69.79,0,0,,1
+C0688,2,14,70.23,0,1,I have contacted you three times and got no answer.,1
+C0689,7,8,86.74,0,0,Promo code did not apply at checkout.,0
+C0690,9,4,85.93,1,0,,0
+C0691,6,4,78.81,1,1,Driver was 78 mins late and my frozen items were melted.,0
+C0692,1,6,56.1,0,0,,1
+C0693,3,4,64.38,2,0,,1
+C0694,9,2,87.06,0,0,,0
+C0695,2,7,87.34,1,0,,0
+C0696,3,2,60.48,0,0,,0
+C0697,2,2,66.96,0,0,Packaging was damaged and the items were crushed.,0
+C0698,4,8,73.3,2,1,,1
+C0699,3,1,93.81,0,0,,0
+C0700,3,19,64.19,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
+C0701,2,10,53.85,1,0,The app crashed while I was paying.,0
+C0702,3,9,88.13,0,0,,0
+C0703,2,9,80.13,0,0,,0
+C0704,2,6,75.75,0,0,,0
+C0705,2,23,117.22,1,1,,1
+C0706,4,3,78.79,1,0,,0
+C0707,4,7,77.65,1,1,,0
+C0708,6,2,91.4,2,2,,0
+C0709,2,17,102.36,0,0,Support never replied to my earlier message.,0
+C0710,3,7,77.22,0,0,Received someone else's groceries in my delivery.,0
+C0711,3,5,79.51,0,0,Please stop replacing my items without asking me first.,0
+C0712,5,7,132.99,2,1,Order came 34 minutes after the estimated time.,1
+C0713,9,5,104.92,1,0,,0
+C0714,9,1,101.56,1,1,Driver was 58 mins late and my frozen items were melted.,0
+C0715,2,6,99.05,1,0,,0
+C0716,5,2,89.55,0,0,,0
+C0717,3,7,77.75,0,0,,0
+C0718,3,10,75.81,1,0,,0
+C0719,3,4,82.73,0,0,,0
+C0720,1,10,51.39,0,0,"Driver was very friendly, thank you.",0
+C0721,4,5,108.65,1,1,Eggs were cracked and the milk was already near expiry.,0
+C0722,3,3,96.2,0,0,,0
+C0723,5,1,82.36,2,0,,0
+C0724,3,1,82.37,0,0,,0
+C0725,1,9,94.59,0,0,,0
+C0726,3,17,61.74,0,0,,0
+C0727,2,13,59.84,1,0,,1
+C0728,4,14,112.71,1,0,,0
+C0729,6,4,95.02,1,0,,0
+C0730,5,1,72.09,1,1,"Refund took two weeks to appear, very slow.",0
+C0731,7,4,70.85,1,0,Late again. This is the fourth time this month.,0
+C0732,3,1,59.75,0,0,,0
+C0733,2,20,79.33,0,0,,0
+C0734,5,2,109.11,1,0,Delivery arrived way past the slot I chose.,0
+C0735,5,15,83.16,0,0,,0
+C0736,3,5,52.08,1,0,How do I change my delivery address?,0
+C0737,2,18,75.65,1,0,Support never replied to my earlier message.,1
+C0738,3,3,85.04,1,2,Driver was 34 mins late and my frozen items were melted.,1
+C0739,3,7,134.8,0,0,,0
+C0740,3,2,77.63,1,0,,0
+C0741,3,5,94.05,1,0,,0
+C0742,2,9,70.16,1,0,Driver was 69 mins late and my frozen items were melted. Not ordering again.,0
+C0743,3,5,67.38,0,0,,0
+C0744,4,6,101.26,0,0,,0
+C0745,4,1,76.28,0,1,,0
+C0746,1,30,87.11,1,1,,1
+C0747,1,21,42.05,0,0,,0
+C0748,3,14,93.56,1,0,I was charged twice and nobody has refunded me yet.,0
+C0749,1,12,108.51,0,0,,0
+C0750,7,1,91.01,1,0,,0
+C0751,2,4,59.1,0,0,,0
+C0752,3,7,59.05,1,0,,0
+C0753,5,2,78.23,0,0,,0
+C0754,1,18,63.09,1,0,Promo code did not apply at checkout.,1
+C0755,2,1,77.98,1,0,Order came 56 minutes after the estimated time. Very disappointed.,1
+C0756,1,1,60.26,0,0,"Wrong items again, I ordered something completely different. Very disappointed.",0
+C0757,4,6,89.41,0,0,,0
+C0758,4,8,74.94,0,1,"Substitutions were terrible, I did not ask for these brands.",1
+C0759,4,9,65.85,0,0,,0
+C0760,3,16,55.79,0,0,,0
+C0761,1,6,75.91,0,0,"Item missing from my bag, please check. Very disappointed.",0
+C0762,2,5,62.49,0,1,Packaging was damaged and the items were crushed.,1
+C0763,2,7,96.59,0,0,Promo code did not apply at checkout.,0
+C0764,2,9,76.11,1,0,,0
+C0765,3,1,81.83,0,0,"Item missing from my bag, please check.",0
+C0766,9,1,84.25,0,0,"Driver was very friendly, thank you.",0
+C0767,3,17,75.41,1,0,"Great service, delivery was early!",0
+C0768,5,6,78.9,0,0,,0
+C0769,3,1,63.1,0,0,,0
+C0770,2,24,100.12,2,0,The app crashed while I was paying.,1
+C0771,2,12,92.46,1,0,,1
+C0772,1,8,67.5,0,0,,1
+C0773,4,1,100.77,1,0,,0
+C0774,3,3,82.55,2,0,Order came 83 minutes after the estimated time. I am switching to another app if this keeps happening.,1
+C0775,3,18,76.71,1,1,Packaging was damaged and the items were crushed.,1
+C0776,1,9,46.04,0,0,"Item missing from my bag, please check.",0
+C0777,3,7,56.69,0,0,,0
+C0778,4,3,137.14,1,1,Packaging was damaged and the items were crushed.,0
+C0779,1,22,59.26,0,0,Packaging was damaged and the items were crushed.,0
+C0780,3,19,52.13,0,0,,1
+C0781,7,1,82.43,1,0,"Substitutions were terrible, I did not ask for these brands.",0
+C0782,5,2,82.69,1,1,Late again. This is the third time this month.,0
+C0783,3,2,93.51,0,0,,0
+C0784,4,18,103.45,1,0,,1
+C0785,6,2,101.87,1,1,Asked for a refund last week and I am still waiting.,0
+C0786,2,8,65.55,0,0,Delivery arrived way past the slot I chose.,1
+C0787,5,8,96.67,0,0,,0
+C0788,6,5,100.29,2,0,Delivery arrived way past the slot I chose.,1
+C0789,7,3,97.66,1,0,"Love the fresh produce range, thanks!",0
+C0790,2,6,75.12,1,0,"Great service, delivery was early!",1
+C0791,3,2,85.16,1,0,"Item missing from my bag, please check.",0
+C0792,5,3,102.08,1,0,"Love the fresh produce range, thanks!",0
+C0793,3,21,88.21,0,0,,1
+C0794,1,6,78.63,0,0,,0
+C0795,5,3,104.79,0,0,"Love the fresh produce range, thanks!",0
+C0796,6,3,93.69,1,1,Delivery arrived way past the slot I chose.,0
+C0797,4,12,80.1,1,0,,0
+C0798,1,5,88.53,1,0,"Wrong items again, I ordered something completely different.",1
+C0799,3,21,69.82,0,1,,1
+C0800,2,4,94.63,1,1,"Refund took two weeks to appear, very slow.",0
+C0801,4,2,103.07,0,0,,0
+C0802,3,3,90.44,0,1,Vegetables arrived wilted and some fruit was spoiled.,0
+C0803,1,4,50.23,1,0,Late again. This is the fourth time this month.,0
+C0804,1,30,103.62,0,0,,1
+C0805,2,13,90.75,1,0,,0
+C0806,1,3,90.65,0,1,How do I change my delivery address?,0
+C0807,10,1,102.89,0,1,,0
+C0808,5,9,74.27,0,0,,0
+C0809,4,14,91.87,0,1,,1
+C0810,1,20,175.87,0,0,Please stop replacing my items without asking me first.,0
+C0811,5,2,75.14,0,1,"Refund took two weeks to appear, very slow.",0
+C0812,5,8,86.57,0,1,,0
+C0813,5,1,130.21,0,1,Driver was 85 mins late and my frozen items were melted.,0
+C0814,1,27,101.4,0,0,,0
+C0815,6,3,74.29,0,0,Eggs were cracked and the milk was already near expiry.,0
+C0816,6,6,72.88,0,1,Eggs were cracked and the milk was already near expiry.,1
+C0817,4,5,58.89,2,0,,0
+C0818,2,14,85.75,2,0,Driver was 51 mins late and my frozen items were melted.,1
+C0819,2,19,121.69,1,1,"Item missing from my bag, please check.",1
+C0820,7,4,77.41,0,1,Asked for a refund last week and I am still waiting. Thanks for sorting it out.,0
+C0821,5,5,90.07,1,2,"Refund took two weeks to appear, very slow.",0
+C0822,7,4,107.61,1,0,Late again. This is the third time this month. I am switching to another app if this keeps happening.,0
+C0823,5,4,84.39,0,0,"Love the fresh produce range, thanks!",0
+C0824,5,2,62.25,1,1,,0
+C0825,3,8,71.1,0,0,"Great service, delivery was early!",0
+C0826,3,12,71.89,1,0,"Wrong items again, I ordered something completely different.",0
+C0827,1,19,65.43,0,0,,0
+C0828,2,17,77.55,0,1,,0
+C0829,5,8,88.73,0,0,,0
+C0830,9,3,114.82,1,0,,0
+C0831,1,26,70.39,0,0,"Refund took two weeks to appear, very slow.",0
+C0832,2,18,69.79,0,0,Please stop replacing my items without asking me first.,0
+C0833,5,1,85.05,0,0,"Driver was very friendly, thank you.",0
+C0834,6,2,66.88,2,1,Driver was 45 mins late and my frozen items were melted. Thanks for sorting it out.,0
+C0835,4,1,88.3,0,0,,0
+C0836,3,13,67.4,1,0,,0
+C0837,13,1,109.92,2,0,,0
+C0838,3,13,90.86,0,0,,0
+C0839,5,16,92.4,1,3,,1
+C0840,3,10,86.46,1,0,Promo code did not apply at checkout.,1
+C0841,4,11,110.91,1,1,,1
+C0842,2,16,58.29,0,0,,0
+C0843,2,9,68.22,0,2,Packaging was damaged and the items were crushed.,1
+C0844,4,5,92.05,1,1,"Refund took two weeks to appear, very slow.",1
+C0845,4,11,77.24,1,0,,0
+C0846,3,13,55.25,0,0,,0
+C0847,1,30,79.77,1,0,Please stop replacing my items without asking me first.,1
+C0848,2,3,58.77,0,0,,0
+C0849,7,10,118.76,1,3,I was charged twice and nobody has refunded me yet.,1
+C0850,4,13,88.54,0,1,,0
+C0851,2,6,85.19,2,1,"Refund took two weeks to appear, very slow.",1
+C0852,5,1,98.71,1,0,Eggs were cracked and the milk was already near expiry. Thanks for sorting it out.,0
+C0853,2,10,83.04,0,0,How do I change my delivery address?,0
+C0854,5,7,96.59,2,1,,0
+C0855,2,10,64.4,0,0,,1
+C0856,1,6,50.66,0,0,I was charged twice and nobody has refunded me yet.,0
+C0857,3,9,96.61,0,0,How do I change my delivery address?,0
+C0858,2,23,71.79,1,0,I have contacted you three times and got no answer.,0
+C0859,7,1,94.47,0,0,,0
+C0860,4,2,120.44,1,1,I have contacted you three times and got no answer.,0
+C0861,4,11,86.77,0,0,,0
+C0862,5,5,65.99,0,0,"Driver was very friendly, thank you.",0
+C0863,2,22,80.07,1,0,Driver was 29 mins late and my frozen items were melted.,1
+C0864,3,8,86.63,0,0,,0
+C0865,9,7,108.93,0,1,,0
+C0866,3,5,106.31,1,1,"Substitutions were terrible, I did not ask for these brands.",1
+C0867,8,8,109.93,0,1,"Driver was very friendly, thank you.",0
+C0868,2,3,81.43,1,0,Please stop replacing my items without asking me first.,0
+C0869,3,1,107.45,1,0,Received someone else's groceries in my delivery.,0
+C0870,5,1,93.84,0,1,The app crashed while I was paying.,0
+C0871,2,4,83.72,0,0,,0
+C0872,2,8,90.33,1,0,"Driver was very friendly, thank you.",0
+C0873,2,14,87.74,1,0,Vegetables arrived wilted and some fruit was spoiled.,1
+C0874,7,1,87.86,1,0,,0
+C0875,2,6,87.67,0,0,,0
+C0876,1,22,73.95,0,0,,0
+C0877,1,26,113.48,0,0,,1
+C0878,3,14,66.6,0,0,Order came 56 minutes after the estimated time.,0
+C0879,3,6,69.72,0,0,,0
+C0880,1,11,68.53,0,0,"Substitutions were terrible, I did not ask for these brands.",0
+C0881,3,9,74.42,0,1,Packaging was damaged and the items were crushed.,1
+C0882,1,16,97.74,1,0,Please stop replacing my items without asking me first. Thinking of cancelling my account.,0
+C0883,2,20,89.56,0,0,,1
+C0884,1,12,37.18,0,0,,0
+C0885,4,3,94.94,0,0,,0
+C0886,2,9,92.36,0,1,"Love the fresh produce range, thanks!",1
+C0887,1,19,62.5,1,0,Order came 31 minutes after the estimated time. Very disappointed.,1
+C0888,4,3,85.74,0,0,"Love the fresh produce range, thanks!",0
+C0889,10,1,95.73,0,0,,0
+C0890,5,1,77.66,1,3,,0
+C0891,3,1,92.97,0,0,"Love the fresh produce range, thanks!",0
+C0892,6,1,98.74,0,0,,0
+C0893,5,1,79.62,1,0,,0
+C0894,2,13,76.36,1,0,,1
+C0895,1,22,113.36,0,0,,1
+C0896,1,24,73.54,0,0,The app crashed while I was paying.,1
+C0897,7,1,94.56,1,1,"Refund took two weeks to appear, very slow.",0
+C0898,1,17,91.57,0,0,,1
+C0899,2,25,62.21,0,1,Packaging was damaged and the items were crushed.,0
+C0900,2,8,108.92,0,0,,0
+C0901,6,7,69.52,1,0,Late again. This is the third time this month.,1
+C0902,5,4,113.43,1,1,Promo code did not apply at checkout.,0
+C0903,3,8,84.77,1,0,,0
+C0904,2,17,88.04,1,0,Delivery arrived way past the slot I chose.,1
+C0905,1,23,53.74,0,0,,1
+C0906,4,7,80.64,1,1,Support never replied to my earlier message. I am switching to another app if this keeps happening.,1
+C0907,3,10,66.85,0,0,"Wrong items again, I ordered something completely different.",0
+C0908,1,29,83.44,0,0,,0
+C0909,3,3,50.38,0,0,Asked for a refund last week and I am still waiting.,0
+C0910,3,8,70.36,0,0,"Driver was very friendly, thank you.",0
+C0911,2,10,75.05,0,0,,0
+C0912,5,1,97.05,1,0,Delivery arrived way past the slot I chose.,0
+C0913,1,30,67.86,0,0,How do I change my delivery address?,1
+C0914,1,12,76.97,0,0,,0
+C0915,6,7,96.91,2,1,I was charged twice and nobody has refunded me yet. Thinking of cancelling my account.,1
+C0916,5,6,74.01,1,1,,0
+C0917,1,6,87.23,0,0,,0
+C0918,1,21,60.95,0,0,,0
+C0919,2,15,82.6,1,0,Promo code did not apply at checkout.,0
+C0920,1,8,70.34,0,0,,0
+C0921,1,27,53.76,0,0,"Substitutions were terrible, I did not ask for these brands.",1
+C0922,4,3,93.8,0,0,,0
+C0923,3,10,109.1,0,0,,0
+C0924,1,9,77.13,0,0,"Substitutions were terrible, I did not ask for these brands. Thanks for sorting it out.",0
+C0925,2,3,60.39,0,0,,0
+C0926,1,28,167.04,1,0,I have contacted you three times and got no answer. Not ordering again.,1
+C0927,6,6,94.81,1,1,Asked for a refund last week and I am still waiting.,1
+C0928,1,27,69.05,0,0,,1
+C0929,5,5,67.34,0,1,,0
+C0930,5,19,90.76,1,0,Please stop replacing my items without asking me first.,0
+C0931,3,8,95.19,0,0,,0
+C0932,4,5,84.81,0,0,Promo code did not apply at checkout.,0
+C0933,2,2,73.72,0,0,Asked for a refund last week and I am still waiting. Very disappointed.,0
+C0934,2,19,82.9,1,1,"Refund took two weeks to appear, very slow.",0
+C0935,4,16,80.19,3,0,,1
+C0936,1,26,59.76,0,0,,1
+C0937,2,2,51.69,1,0,,0
+C0938,1,27,74.28,0,0,,1
+C0939,4,10,62.01,3,2,"Love the fresh produce range, thanks!",1
+C0940,2,22,75.23,1,0,,1
+C0941,1,3,81.08,1,0,,0
+C0942,2,29,94.97,0,1,Late again. This is the fourth time this month.,0
+C0943,1,21,65.43,1,0,Delivery arrived way past the slot I chose.,1
+C0944,4,3,99.12,0,0,,0
+C0945,3,20,100.02,1,0,,1
+C0946,5,3,113.26,1,0,,0
+C0947,5,3,89.05,0,1,The app crashed while I was paying.,1
+C0948,7,1,66.83,0,0,,0
+C0949,2,18,88.23,0,0,,1
+C0950,2,4,86.38,0,0,,0
+C0951,5,2,69.84,0,0,,0
+C0952,4,10,80.93,0,1,,1
+C0953,5,5,96.51,0,1,,0
+C0954,4,5,78.13,0,0,,0
+C0955,3,7,74.71,0,0,,0
+C0956,1,25,96.16,0,0,,1
+C0957,7,4,87.35,0,2,"Substitutions were terrible, I did not ask for these brands.",0
+C0958,2,11,105.21,1,0,Order came 47 minutes after the estimated time.,1
+C0959,2,10,58.67,0,1,,1
+C0960,1,21,94.92,1,1,Order came 45 minutes after the estimated time.,1
+C0961,2,9,51.53,0,0,Eggs were cracked and the milk was already near expiry.,0
+C0962,3,19,85.16,0,0,,0
+C0963,5,2,72.67,0,0,"Driver was very friendly, thank you.",0
+C0964,1,15,68.39,0,0,,0
+C0965,1,25,46.31,0,1,,1
+C0966,3,4,84.82,0,0,"Item missing from my bag, please check.",0
+C0967,1,3,61.81,0,0,,1
+C0968,4,3,103.74,0,0,"Great service, delivery was early!",0
+C0969,3,10,101.13,0,0,,1
+C0970,3,3,79.15,2,0,"Substitutions were terrible, I did not ask for these brands.",0
+C0971,3,13,76.6,2,0,,1
+C0972,2,1,60.77,0,0,,0
+C0973,2,12,107.83,0,0,,0
+C0974,3,7,81.14,1,0,Vegetables arrived wilted and some fruit was spoiled.,1
+C0975,4,1,79.25,1,1,"Love the fresh produce range, thanks!",0
+C0976,3,3,103.15,1,0,Please stop replacing my items without asking me first.,0
+C0977,1,10,61.38,0,0,,0
+C0978,5,8,67.57,0,0,,0
+C0979,3,8,72.68,0,0,,0
+C0980,1,7,82.07,0,0,Received someone else's groceries in my delivery.,0
+C0981,8,2,116.92,1,0,,0
+C0982,4,6,74.83,0,0,,0
+C0983,3,19,85.34,0,0,,0
+C0984,1,28,121.65,0,0,,1
+C0985,1,18,76.05,1,0,I have contacted you three times and got no answer.,1
+C0986,4,15,75.18,0,0,,0
+C0987,2,2,79.28,0,0,,0
+C0988,1,3,153.79,0,0,,1
+C0989,4,1,104.59,1,0,,0
+C0990,1,1,58.4,0,0,Asked for a refund last week and I am still waiting.,0
+C0991,4,17,77.83,2,0,Support never replied to my earlier message. I am switching to another app if this keeps happening.,0
+C0992,1,29,124.88,0,0,,1
+C0993,3,7,103.13,0,2,,1
+C0994,1,21,97.25,0,0,Delivery arrived way past the slot I chose.,0
+C0995,11,1,103.77,2,2,Asked for a refund last week and I am still waiting.,0
+C0996,9,1,92.13,3,1,Order came 32 minutes after the estimated time.,0
+C0997,2,5,78.23,0,0,,0
+C0998,3,3,77.71,1,0,"Substitutions were terrible, I did not ask for these brands.",0
+C0999,2,25,132.51,0,0,,1
+C1000,5,7,86.49,3,0,,1
+C1001,5,3,99.54,0,0,,0
+C1002,3,1,89.74,0,0,,0
+C1003,5,6,105.94,1,1,Late again. This is the third time this month. Thanks for sorting it out.,0
+C1004,3,8,117.0,1,0,,0
+C1005,6,1,88.73,1,0,,0
+C1006,6,9,92.94,2,2,,1
+C1007,9,3,90.17,1,0,Driver was 65 mins late and my frozen items were melted.,0
+C1008,3,1,99.95,0,1,Delivery arrived way past the slot I chose. Thanks for sorting it out.,0
+C1009,5,6,95.39,0,0,,0
+C1010,3,4,90.46,0,1,"Refund took two weeks to appear, very slow.",0
+C1011,4,4,80.66,0,1,,1
+C1012,4,17,111.79,0,0,"Love the fresh produce range, thanks!",0
+C1013,4,19,91.99,0,1,,1
+C1014,9,1,86.73,1,0,,0
+C1015,3,17,78.8,1,0,,0
+C1016,3,22,96.86,0,0,,0
+C1017,3,9,87.43,0,0,"Item missing from my bag, please check.",0
+C1018,7,1,87.8,0,0,Late again. This is the second time this month.,0
+C1019,2,9,109.53,0,0,"Substitutions were terrible, I did not ask for these brands.",0
+C1020,2,6,67.99,0,1,Eggs were cracked and the milk was already near expiry.,1
+C1021,3,8,112.15,0,1,Please stop replacing my items without asking me first.,0
+C1022,3,20,122.38,1,0,Delivery arrived way past the slot I chose.,1
+C1023,4,1,109.28,1,0,Packaging was damaged and the items were crushed.,1
+C1024,1,8,106.35,0,0,,0
+C1025,10,1,98.44,0,0,,0
+C1026,3,2,95.79,0,1,"Refund took two weeks to appear, very slow. Thanks for sorting it out.",0
+C1027,3,1,57.85,0,1,,0
+C1028,1,10,103.46,0,0,,0
+C1029,6,2,87.17,1,0,Delivery arrived way past the slot I chose.,0
+C1030,3,9,77.72,2,0,Delivery arrived way past the slot I chose. I am switching to another app if this keeps happening.,1
+C1031,4,3,92.58,1,0,,0
+C1032,5,8,75.6,1,0,Order came 72 minutes after the estimated time.,0
+C1033,3,2,69.15,0,0,Please stop replacing my items without asking me first.,0
+C1034,5,4,79.33,0,0,,0
+C1035,4,6,72.65,1,0,,0
+C1036,4,1,97.14,0,1,,1
+C1037,4,6,71.63,1,1,I was charged twice and nobody has refunded me yet.,1
+C1038,4,1,66.36,0,0,,0
+C1039,1,4,63.32,0,0,The app crashed while I was paying.,0
+C1040,3,26,81.38,0,1,,1
+C1041,8,2,94.98,2,0,"Great service, delivery was early!",1
+C1042,2,2,72.57,0,1,The app crashed while I was paying.,1
+C1043,3,3,67.11,1,0,,0
+C1044,4,4,98.38,0,1,"Love the fresh produce range, thanks!",0
+C1045,3,4,86.36,0,0,"Love the fresh produce range, thanks!",0
+C1046,4,5,93.29,0,0,,0
+C1047,3,3,106.5,0,0,,0
+C1048,6,11,71.98,0,1,,0
+C1049,1,2,50.89,0,0,"Driver was very friendly, thank you.",0
+C1050,3,3,80.49,1,0,Delivery arrived way past the slot I chose.,0
+C1051,3,2,69.07,0,0,,0
+C1052,4,1,60.48,0,0,,0
+C1053,2,17,69.71,0,0,Vegetables arrived wilted and some fruit was spoiled.,1
+C1054,2,21,59.35,0,0,Late again. This is the fourth time this month. Not ordering again.,1
+C1055,1,6,90.81,0,0,,0
+C1056,2,22,74.67,0,1,Late again. This is the second time this month. I am switching to another app if this keeps happening.,1
+C1057,1,13,65.94,0,0,,0
+C1058,3,10,117.71,0,0,Received someone else's groceries in my delivery.,1
+C1059,3,21,101.7,1,1,,1
+C1060,7,2,94.03,3,1,Asked for a refund last week and I am still waiting.,1
+C1061,3,4,110.03,1,0,,0
+C1062,3,11,75.02,1,0,,1
+C1063,5,5,70.32,1,0,Late again. This is the fourth time this month.,0
+C1064,5,7,87.65,1,1,"Substitutions were terrible, I did not ask for these brands. Not ordering again.",1
+C1065,5,1,87.12,1,0,,0
+C1066,3,20,72.5,0,0,,1
+C1067,7,5,95.06,0,0,,0
+C1068,7,5,85.64,1,1,Order came 63 minutes after the estimated time.,1
+C1069,2,4,76.86,0,0,,0
+C1070,3,6,77.04,1,0,Vegetables arrived wilted and some fruit was spoiled.,0
+C1071,11,3,103.25,2,2,"Wrong items again, I ordered something completely different.",0
+C1072,3,4,69.87,0,0,,0
+C1073,3,20,107.63,0,1,,0
+C1074,4,3,65.48,0,0,,0
+C1075,2,2,93.09,0,0,,0
+C1076,4,5,92.97,1,1,,0
+C1077,2,5,88.04,0,0,"Driver was very friendly, thank you.",0
+C1078,1,10,77.94,0,0,Received someone else's groceries in my delivery. Thinking of cancelling my account.,1
+C1079,5,1,77.53,0,0,I was charged twice and nobody has refunded me yet.,0
+C1080,1,16,56.49,0,0,Support never replied to my earlier message.,0
+C1081,2,12,81.67,0,0,,0
+C1082,6,2,104.53,0,0,Please stop replacing my items without asking me first.,0
+C1083,1,23,73.88,0,0,,0
+C1084,5,1,85.52,0,1,,0
+C1085,4,3,78.35,1,0,,0
+C1086,5,3,101.26,1,1,"Refund took two weeks to appear, very slow.",0
+C1087,2,1,69.59,1,0,,0
+C1088,12,1,103.15,0,0,"Driver was very friendly, thank you.",0
+C1089,3,16,81.15,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
+C1090,6,4,72.3,1,0,,0
+C1091,3,4,86.91,0,0,,0
+C1092,7,2,91.69,1,2,,0
+C1093,6,3,79.84,0,1,,0
+C1094,6,1,84.42,1,0,Promo code did not apply at checkout.,0
+C1095,1,4,54.94,0,0,,0
+C1096,3,26,54.14,0,0,I have contacted you three times and got no answer. Thinking of cancelling my account.,1
+C1097,3,15,117.75,0,0,,1
+C1098,3,1,101.79,1,0,,0
+C1099,3,13,42.49,1,0,Late again. This is the fourth time this month.,0
+C1100,3,1,71.69,0,0,The app crashed while I was paying.,0
+C1101,3,11,102.35,0,0,"Refund took two weeks to appear, very slow.",0
+C1102,4,7,87.96,2,0,,0
+C1103,6,3,84.02,1,1,Delivery arrived way past the slot I chose.,0
+C1104,3,3,83.6,1,0,,0
+C1105,4,1,125.51,0,0,,0
+C1106,1,1,89.96,1,0,,0
+C1107,6,2,67.41,0,0,,0
+C1108,3,1,70.76,0,1,,0
+C1109,4,10,82.63,1,0,,1
+C1110,1,29,108.61,1,0,I have contacted you three times and got no answer. Not ordering again.,1
+C1111,1,22,61.55,0,0,Delivery arrived way past the slot I chose. Thinking of cancelling my account.,1
+C1112,1,30,157.01,0,0,,1
+C1113,1,22,60.35,0,0,,0
+C1114,1,1,64.68,0,0,,0
+C1115,2,7,75.31,0,1,"Refund took two weeks to appear, very slow.",0
+C1116,3,3,90.42,0,0,,0
+C1117,3,14,77.1,0,0,,1
+C1118,3,12,63.27,1,1,,1
+C1119,3,12,91.39,0,0,Packaging was damaged and the items were crushed.,0
+C1120,6,10,97.71,1,0,"Driver was very friendly, thank you.",0
+C1121,4,10,90.09,0,1,,1
+C1122,2,3,48.42,1,0,,1
+C1123,8,2,93.59,0,0,,0
+C1124,4,1,99.28,1,0,,0
+C1125,3,3,117.26,0,0,Received someone else's groceries in my delivery.,0
+C1126,5,5,69.93,0,2,,0
+C1127,6,1,108.8,3,0,"Substitutions were terrible, I did not ask for these brands. I am switching to another app if this keeps happening.",1
+C1128,5,2,83.26,1,0,,0
+C1129,4,11,69.72,1,0,,1
+C1130,5,1,91.52,0,0,,0
+C1131,2,6,65.52,0,0,The app crashed while I was paying.,0
+C1132,2,7,64.92,1,0,,1
+C1133,3,5,90.89,0,0,,0
+C1134,5,7,94.31,3,1,Asked for a refund last week and I am still waiting. Thinking of cancelling my account.,0
+C1135,3,2,74.29,0,0,,0
+C1136,6,4,94.94,1,0,The app crashed while I was paying.,1
+C1137,3,5,90.57,1,1,Driver was 77 mins late and my frozen items were melted.,0
+C1138,1,30,66.48,0,0,,1
+C1139,9,5,87.2,0,0,,0
+C1140,2,7,78.74,0,1,,1
+C1141,4,10,83.18,1,2,,1
+C1142,4,9,72.28,0,0,,0
+C1143,2,5,90.4,0,0,,0
+C1144,2,2,52.07,0,0,,0
+C1145,3,6,82.03,0,0,,0
+C1146,2,25,83.39,0,0,,0
+C1147,3,15,132.6,0,0,,0
+C1148,4,5,78.81,0,1,I was charged twice and nobody has refunded me yet.,0
+C1149,2,8,67.77,1,0,Delivery arrived way past the slot I chose.,0
+C1150,3,2,112.46,1,0,,1
+C1151,2,3,69.9,0,1,,0
+C1152,1,9,71.64,0,0,Order came 78 minutes after the estimated time.,0
+C1153,3,22,83.39,0,0,The app crashed while I was paying.,0
+C1154,5,5,76.41,0,0,,0
+C1155,4,12,117.34,0,1,,1
+C1156,1,22,110.6,1,0,Promo code did not apply at checkout.,0
+C1157,2,26,95.22,0,0,,1
+C1158,1,29,65.9,0,0,,1
+C1159,2,3,58.53,0,0,,0
+C1160,6,1,80.19,0,0,,0
+C1161,6,4,71.96,1,0,,0
+C1162,5,3,101.94,0,0,"Love the fresh produce range, thanks!",0
+C1163,4,7,60.92,1,0,Order came 79 minutes after the estimated time.,0
+C1164,4,2,80.38,0,0,Packaging was damaged and the items were crushed.,0
+C1165,3,2,86.05,0,0,,0
+C1166,5,1,82.26,0,0,,0
+C1167,3,5,83.32,2,1,I was charged twice and nobody has refunded me yet.,1
+C1168,4,11,69.27,1,0,,1
+C1169,1,21,51.97,0,0,,0
+C1170,3,9,65.18,0,0,Promo code did not apply at checkout.,0
+C1171,9,1,93.24,1,0,"Great service, delivery was early!",0
+C1172,8,2,99.71,0,1,,0
+C1173,3,3,87.22,0,0,,0
+C1174,3,2,103.81,0,0,,0
+C1175,3,3,75.74,0,1,,0
+C1176,5,3,99.13,0,0,,0
+C1177,5,2,97.68,0,1,Asked for a refund last week and I am still waiting. Thanks for sorting it out.,0
+C1178,7,2,88.25,1,0,,0
+C1179,2,7,90.51,0,1,,1
+C1180,1,27,82.12,1,0,,0
+C1181,1,12,47.24,0,0,,0
+C1182,1,30,84.2,0,0,,1
+C1183,4,19,64.81,0,1,Promo code did not apply at checkout.,0
+C1184,4,8,87.27,0,1,"Item missing from my bag, please check.",0
+C1185,5,3,86.71,0,0,,0
+C1186,5,2,91.62,0,0,,0
+C1187,1,25,47.93,0,0,,0
+C1188,2,1,81.38,1,1,Late again. This is the third time this month.,0
+C1189,2,23,97.79,1,1,"Driver was very friendly, thank you.",1
+C1190,2,10,86.69,0,0,,0
+C1191,2,15,55.15,0,0,,1
+C1192,1,2,67.72,1,0,Order came 31 minutes after the estimated time.,0
+C1193,1,15,87.84,0,0,How do I change my delivery address?,1
+C1194,4,11,86.73,1,1,Late again. This is the third time this month.,0
+C1195,2,4,63.37,2,1,Late again. This is the fourth time this month. Very disappointed.,1
+C1196,3,6,106.78,0,1,Eggs were cracked and the milk was already near expiry.,0
+C1197,3,8,75.67,0,0,,0
+C1198,2,2,76.28,1,0,Delivery arrived way past the slot I chose.,0
+C1199,1,21,56.29,0,0,,0
+C1200,2,6,70.93,1,0,,0
+C1201,6,3,89.61,0,1,,1
+C1202,1,12,73.14,0,1,"Item missing from my bag, please check.",1
+C1203,5,4,98.06,2,1,,1
+C1204,5,5,86.61,1,1,Driver was 27 mins late and my frozen items were melted.,0
+C1205,2,6,67.53,1,0,,0
+C1206,3,3,60.8,0,0,,0
+C1207,3,3,94.86,0,0,,0
+C1208,1,8,61.54,0,0,,1
+C1209,2,11,79.58,0,1,I was charged twice and nobody has refunded me yet. Not ordering again.,1
+C1210,5,10,64.6,3,0,"Love the fresh produce range, thanks!",1
+C1211,3,18,78.5,2,1,,1
+C1212,5,6,84.13,0,0,,0
+C1213,2,16,89.29,1,1,Asked for a refund last week and I am still waiting.,1
+C1214,5,6,96.9,0,0,,0
+C1215,5,2,70.46,0,0,How do I change my delivery address?,0
+C1216,6,3,69.45,0,1,,0
+C1217,4,1,91.86,0,0,,0
+C1218,1,22,71.22,0,0,,0
+C1219,4,3,75.98,0,0,,0
+C1220,1,19,93.8,1,0,The app crashed while I was paying.,1
+C1221,1,15,133.15,0,0,,0
+C1222,4,23,97.38,2,1,,1
+C1223,3,1,62.99,0,0,The app crashed while I was paying.,0
+C1224,4,7,86.41,0,0,"Substitutions were terrible, I did not ask for these brands.",0
+C1225,3,4,66.63,0,1,,0
+C1226,2,2,96.29,1,0,Please stop replacing my items without asking me first.,1
+C1227,3,2,90.03,2,0,,1
+C1228,5,6,77.44,0,0,,0
+C1229,5,5,81.68,0,0,Please stop replacing my items without asking me first.,0
+C1230,2,5,57.66,0,0,,1
+C1231,1,24,69.62,0,0,,0
+C1232,2,15,70.55,1,0,,0
+C1233,10,1,118.52,1,1,,0
+C1234,6,9,101.63,1,1,Order came 60 minutes after the estimated time.,0
+C1235,4,8,91.63,1,0,,1
+C1236,5,3,71.72,0,0,"Great service, delivery was early!",0
+C1237,3,16,72.25,1,0,Packaging was damaged and the items were crushed.,0
+C1238,2,10,57.01,0,1,"Refund took two weeks to appear, very slow.",0
+C1239,6,7,84.06,1,1,"Love the fresh produce range, thanks!",1
+C1240,4,5,68.67,1,1,I have contacted you three times and got no answer. Not ordering again.,1
+C1241,1,15,107.89,1,0,Delivery arrived way past the slot I chose.,1
+C1242,4,4,99.55,0,0,,0
+C1243,2,14,104.07,0,0,,1
+C1244,1,6,72.41,0,0,"Substitutions were terrible, I did not ask for these brands.",0
+C1245,3,8,89.26,2,2,Late again. This is the fourth time this month.,1
+C1246,6,4,86.44,1,0,Driver was 33 mins late and my frozen items were melted.,0
+C1247,6,2,79.52,0,0,,0
+C1248,5,5,90.68,0,1,,0
+C1249,2,2,111.56,0,0,,0
+C1250,6,3,94.71,0,0,,0
+C1251,3,2,82.15,0,0,,0
+C1252,1,22,47.68,0,0,I have contacted you three times and got no answer.,1
+C1253,1,1,82.76,0,0,"Great service, delivery was early!",0
+C1254,2,9,97.99,0,0,,0
+C1255,3,15,95.21,0,0,"Great service, delivery was early!",0
+C1256,1,13,57.1,0,0,,0
+C1257,2,9,77.13,0,1,I was charged twice and nobody has refunded me yet.,0
+C1258,3,2,67.85,0,0,,0
+C1259,2,28,114.31,1,0,Late again. This is the fourth time this month. Very disappointed.,0
+C1260,7,5,82.03,1,1,,0
+C1261,1,23,77.02,1,0,,1
+C1262,3,5,81.32,0,0,,0
+C1263,3,13,68.08,1,0,"Item missing from my bag, please check.",1
+C1264,8,3,81.95,2,0,,0
+C1265,4,3,73.14,1,0,Delivery arrived way past the slot I chose.,0
+C1266,4,2,89.71,0,0,"Substitutions were terrible, I did not ask for these brands.",0
+C1267,2,2,99.71,0,0,,0
+C1268,7,2,94.09,1,0,Delivery arrived way past the slot I chose.,0
+C1269,4,3,93.09,0,0,Support never replied to my earlier message.,0
+C1270,5,8,99.25,1,1,Eggs were cracked and the milk was already near expiry.,1
+C1271,2,19,77.93,2,0,"Item missing from my bag, please check. I am switching to another app if this keeps happening.",1
+C1272,4,1,87.76,0,0,,1
+C1273,2,21,83.49,0,0,Vegetables arrived wilted and some fruit was spoiled.,0
+C1274,2,6,79.81,2,0,Delivery arrived way past the slot I chose.,1
+C1275,2,14,65.4,0,0,,1
+C1276,12,3,128.32,1,3,,0
+C1277,3,1,81.63,1,0,Delivery arrived way past the slot I chose.,1
+C1278,2,6,105.46,0,0,,0
+C1279,3,2,94.63,0,2,,1
+C1280,2,2,88.81,0,0,Please stop replacing my items without asking me first.,1
+C1281,5,6,84.69,1,1,Driver was 60 mins late and my frozen items were melted. Thinking of cancelling my account.,1
+C1282,1,26,74.26,0,0,,0
+C1283,7,2,74.1,0,1,,0
+C1284,4,1,67.64,2,1,"Refund took two weeks to appear, very slow.",0
+C1285,5,1,105.72,0,0,,0
+C1286,2,11,69.34,1,0,I was charged twice and nobody has refunded me yet.,0
+C1287,4,3,71.63,0,0,,0
+C1288,3,3,81.65,1,1,Late again. This is the third time this month.,0
+C1289,2,15,78.83,0,2,,1
+C1290,1,27,57.44,1,0,,1
+C1291,2,13,127.91,1,0,Order came 71 minutes after the estimated time.,1
+C1292,4,8,90.26,0,0,,0
+C1293,2,7,85.44,0,0,,0
+C1294,6,1,60.84,0,0,,0
+C1295,2,10,101.17,0,0,,0
+C1296,5,4,113.7,1,1,"Refund took two weeks to appear, very slow. Not ordering again.",0
+C1297,6,2,85.89,0,1,Asked for a refund last week and I am still waiting. Thanks for sorting it out.,0
+C1298,4,2,90.86,2,0,"Item missing from my bag, please check.",0
+C1299,3,6,84.36,2,0,,1
+C1300,1,8,93.27,0,0,,0
+C1301,3,3,81.12,0,0,Please stop replacing my items without asking me first.,0
+C1302,3,5,103.43,0,0,,0
+C1303,1,28,118.43,0,0,,0
+C1304,1,19,55.58,1,0,,1
+C1305,5,7,94.33,0,0,,0
+C1306,7,9,105.94,0,0,,0
+C1307,5,4,80.8,0,0,,0
+C1308,3,4,72.23,0,0,I have contacted you three times and got no answer. Very disappointed.,1
+C1309,7,2,72.73,2,0,,0
+C1310,1,5,53.4,0,0,Eggs were cracked and the milk was already near expiry.,0
+C1311,2,24,88.2,0,0,,0
+C1312,3,18,82.72,0,1,I was charged twice and nobody has refunded me yet. I am switching to another app if this keeps happening.,0
+C1313,3,2,81.85,0,0,,0
+C1314,5,9,70.46,1,1,,0
+C1315,1,24,75.08,0,0,,0
+C1316,2,5,80.74,0,0,,0
+C1317,2,1,71.46,0,0,,0
+C1318,6,3,99.92,2,1,,0
+C1319,6,5,102.85,1,0,,0
+C1320,3,1,118.94,1,0,,0
+C1321,5,1,71.44,0,0,,0
+C1322,4,5,84.02,2,0,Driver was 46 mins late and my frozen items were melted.,0
+C1323,3,1,88.59,1,1,,0
+C1324,2,5,84.61,1,0,,0
+C1325,3,11,77.36,0,0,,0
+C1326,3,9,83.17,0,2,"Wrong items again, I ordered something completely different.",0
+C1327,6,1,101.57,0,1,Asked for a refund last week and I am still waiting.,1
+C1328,8,1,112.74,1,0,,0
+C1329,1,20,56.77,0,0,,1
+C1330,5,1,149.27,0,1,"Refund took two weeks to appear, very slow.",0
+C1331,5,1,78.57,1,0,,0
+C1332,2,12,88.91,1,1,,0
+C1333,3,25,101.09,0,0,Support never replied to my earlier message. I am switching to another app if this keeps happening.,0
+C1334,5,2,90.54,1,0,,0
+C1335,4,1,115.22,1,1,Driver was 40 mins late and my frozen items were melted.,1
+C1336,3,13,91.96,0,1,Promo code did not apply at checkout.,1
+C1337,4,12,95.04,1,1,Late again. This is the third time this month.,1
+C1338,1,5,76.03,0,0,Packaging was damaged and the items were crushed.,0
+C1339,3,5,100.13,3,1,,1
+C1340,2,14,102.35,1,0,Late again. This is the fourth time this month.,0
+C1341,4,4,75.09,1,1,,0
+C1342,2,6,134.54,1,0,,0
+C1343,2,20,66.27,0,0,Late again. This is the third time this month.,0
+C1344,5,1,83.47,0,0,,0
+C1345,3,2,66.21,0,0,"Love the fresh produce range, thanks!",0
+C1346,3,11,96.69,1,0,I have contacted you three times and got no answer. Not ordering again.,0
+C1347,2,10,117.63,1,2,,0
+C1348,1,12,83.8,0,0,,0
+C1349,2,22,122.53,0,0,Delivery arrived way past the slot I chose. I am switching to another app if this keeps happening.,0
+C1350,5,3,94.83,0,1,,0
+C1351,3,2,66.76,0,0,,0
+C1352,5,5,95.82,1,0,Driver was 36 mins late and my frozen items were melted.,0
+C1353,4,2,100.64,0,0,,0
+C1354,6,1,88.76,1,1,I have contacted you three times and got no answer.,0
+C1355,1,18,99.54,1,0,How do I change my delivery address?,1
+C1356,1,24,70.92,0,0,,0
+C1357,3,4,89.02,0,0,The app crashed while I was paying.,0
+C1358,1,22,54.58,0,0,,1
+C1359,2,5,63.88,0,0,"Driver was very friendly, thank you.",0
+C1360,2,16,74.34,0,0,The app crashed while I was paying.,0
+C1361,3,4,78.77,0,1,"Refund took two weeks to appear, very slow.",0
+C1362,3,1,76.87,0,1,The app crashed while I was paying.,0
+C1363,5,2,81.03,1,0,,0
+C1364,14,1,106.49,4,1,Asked for a refund last week and I am still waiting.,0
+C1365,3,2,62.3,0,0,Promo code did not apply at checkout.,0
+C1366,3,2,63.76,1,0,Delivery arrived way past the slot I chose.,0
+C1367,7,2,98.76,1,1,"Love the fresh produce range, thanks!",0
+C1368,3,9,127.86,0,0,,0
+C1369,2,7,84.44,1,0,I have contacted you three times and got no answer.,0
+C1370,3,8,76.01,3,0,,1
+C1371,5,1,72.52,0,0,,0
+C1372,1,14,101.0,0,0,Support never replied to my earlier message. Thinking of cancelling my account.,0
+C1373,1,5,47.56,0,0,I was charged twice and nobody has refunded me yet.,1
+C1374,4,4,68.4,0,0,,0
+C1375,1,8,179.64,0,0,"Substitutions were terrible, I did not ask for these brands.",0
+C1376,2,11,53.82,0,0,"Great service, delivery was early!",0
+C1377,3,15,59.31,1,1,,1
+C1378,1,15,82.49,0,0,"Substitutions were terrible, I did not ask for these brands.",1
+C1379,2,9,77.99,0,1,Asked for a refund last week and I am still waiting.,0
+C1380,3,2,115.07,2,0,,1
+C1381,2,19,112.14,0,1,,1
+C1382,11,1,102.8,0,0,,0
+C1383,7,3,108.67,0,0,,0
+C1384,5,5,99.32,0,0,"Refund took two weeks to appear, very slow.",0
+C1385,8,3,77.78,0,0,,0
+C1386,5,9,97.63,0,1,,0
+C1387,1,13,44.73,0,0,"Wrong items again, I ordered something completely different. Very disappointed.",0
+C1388,3,5,61.97,0,1,"Love the fresh produce range, thanks!",1
+C1389,2,8,65.22,1,1,Packaging was damaged and the items were crushed.,1
+C1390,3,1,82.75,1,1,,0
+C1391,2,14,71.32,0,0,"Great service, delivery was early!",0
+C1392,4,18,66.35,0,2,Received someone else's groceries in my delivery.,0
+C1393,2,23,104.05,1,0,"Substitutions were terrible, I did not ask for these brands.",0
+C1394,2,15,112.95,0,0,,1
+C1395,5,4,67.22,0,0,,0
+C1396,1,21,63.56,0,1,,0
+C1397,1,23,75.95,0,0,,1
+C1398,5,1,102.0,0,0,,0
+C1399,2,18,94.87,0,2,Please stop replacing my items without asking me first.,1
+C1400,5,2,86.04,0,0,,0
+C1401,2,5,65.5,1,0,"Substitutions were terrible, I did not ask for these brands. I am switching to another app if this keeps happening.",0
+C1402,2,1,89.9,0,0,,0
+C1403,4,6,86.55,1,0,Support never replied to my earlier message.,1
+C1404,3,2,92.72,0,0,,0
+C1405,3,1,65.67,0,0,,0
+C1406,6,6,70.81,1,0,Late again. This is the fourth time this month.,0
+C1407,7,1,98.06,0,0,,0
+C1408,2,15,77.55,0,0,,0
+C1409,1,18,39.57,1,0,,1
+C1410,3,9,82.39,0,0,How do I change my delivery address?,0
+C1411,3,18,62.34,1,0,,1
+C1412,2,14,70.07,0,0,,1
+C1413,5,3,112.98,0,0,,0
+C1414,1,21,35.9,0,0,Received someone else's groceries in my delivery. Very disappointed.,1
+C1415,1,28,71.05,1,1,"Refund took two weeks to appear, very slow. I am switching to another app if this keeps happening.",1
+C1416,9,2,104.83,0,0,,0
+C1417,3,15,91.29,0,0,I have contacted you three times and got no answer.,0
+C1418,8,5,105.97,2,1,Asked for a refund last week and I am still waiting.,0
+C1419,2,7,80.74,0,0,,1
+C1420,5,5,111.56,1,1,Asked for a refund last week and I am still waiting.,0
+C1421,1,13,117.27,0,1,Asked for a refund last week and I am still waiting.,0
+C1422,4,4,81.56,0,0,,0
+C1423,3,14,71.24,1,0,Asked for a refund last week and I am still waiting.,0
+C1424,2,24,95.93,0,0,"Driver was very friendly, thank you.",1
+C1425,1,6,110.93,1,0,"Refund took two weeks to appear, very slow.",1
+C1426,5,6,86.96,2,0,Vegetables arrived wilted and some fruit was spoiled.,1
+C1427,6,4,96.83,2,1,I was charged twice and nobody has refunded me yet.,1
+C1428,2,1,103.9,2,0,Received someone else's groceries in my delivery. Not ordering again.,1
+C1429,2,16,68.5,1,0,,1
+C1430,2,1,97.79,0,1,,0
+C1431,2,5,62.71,0,0,"Substitutions were terrible, I did not ask for these brands.",0
+C1432,6,6,101.35,0,0,,0
+C1433,6,4,81.92,0,0,,0
+C1434,3,3,87.57,0,0,,0
+C1435,2,6,87.36,0,0,Support never replied to my earlier message.,0
+C1436,1,20,93.22,0,0,,0
+C1437,1,12,105.04,0,0,The app crashed while I was paying.,0
+C1438,13,1,97.18,0,1,"Love the fresh produce range, thanks!",0
+C1439,2,2,74.84,0,0,,0
+C1440,3,26,70.05,3,0,"Wrong items again, I ordered something completely different. Thinking of cancelling my account.",1
+C1441,4,8,119.15,0,0,,0
+C1442,2,24,86.14,0,0,"Item missing from my bag, please check.",1
+C1443,2,1,60.42,0,0,,0
+C1444,1,27,68.68,1,0,Delivery arrived way past the slot I chose. Not ordering again.,1
+C1445,6,1,82.6,0,0,Late again. This is the second time this month.,0
+C1446,3,5,97.18,1,1,Asked for a refund last week and I am still waiting.,1
+C1447,3,8,89.48,0,1,I was charged twice and nobody has refunded me yet. Very disappointed.,1
+C1448,5,3,82.66,0,0,Support never replied to my earlier message. Not ordering again.,0
+C1449,3,2,83.41,1,0,,0
+C1450,4,5,104.09,0,1,,1
+C1451,2,4,58.4,0,2,,1
+C1452,5,1,94.11,0,0,The app crashed while I was paying.,0
+C1453,5,1,63.65,2,0,Promo code did not apply at checkout.,0
+C1454,1,23,53.28,0,0,,0
+C1455,5,10,48.81,3,1,I have contacted you three times and got no answer. Not ordering again.,1
+C1456,4,9,73.36,0,0,,0
+C1457,4,11,74.39,1,2,Eggs were cracked and the milk was already near expiry. I am switching to another app if this keeps happening.,1
+C1458,2,8,73.98,0,0,,0
+C1459,1,26,109.53,1,0,Promo code did not apply at checkout.,1
+C1460,4,4,99.94,1,0,,1
+C1461,1,27,75.83,0,0,Support never replied to my earlier message. Very disappointed.,1
+C1462,3,9,111.37,0,0,,0
+C1463,2,7,81.94,0,0,"Love the fresh produce range, thanks!",1
+C1464,2,7,65.73,0,0,,0
+C1465,3,19,64.08,1,1,Eggs were cracked and the milk was already near expiry. I am switching to another app if this keeps happening.,1
+C1466,2,9,82.41,0,0,Support never replied to my earlier message.,0
+C1467,8,1,92.48,0,0,,0
+C1468,4,5,86.28,0,1,"Driver was very friendly, thank you.",0
+C1469,7,4,112.21,0,0,,0
+C1470,4,1,73.95,1,0,,0
+C1471,2,12,102.59,0,1,,0
+C1472,1,15,65.81,1,0,Driver was 46 mins late and my frozen items were melted.,0
+C1473,2,7,90.14,0,0,Please stop replacing my items without asking me first.,1
+C1474,11,2,90.25,0,1,,0
+C1475,6,2,128.48,0,0,I was charged twice and nobody has refunded me yet.,0
+C1476,3,8,72.85,1,1,Driver was 61 mins late and my frozen items were melted.,0
+C1477,1,3,61.98,1,0,,1
+C1478,2,8,92.69,0,0,"Driver was very friendly, thank you.",0
+C1479,2,15,76.11,1,0,Delivery arrived way past the slot I chose.,0
+C1480,5,10,97.41,1,0,How do I change my delivery address?,1
+C1481,6,3,79.05,1,1,I was charged twice and nobody has refunded me yet.,0
+C1482,5,10,90.91,1,0,Delivery arrived way past the slot I chose.,1
+C1483,3,3,69.27,1,0,Delivery arrived way past the slot I chose.,0
+C1484,3,17,105.98,0,0,"Wrong items again, I ordered something completely different.",1
+C1485,1,24,29.58,0,0,I have contacted you three times and got no answer.,0
+C1486,3,9,107.47,0,0,,0
+C1487,3,9,80.78,0,0,,0
+C1488,7,1,90.39,0,0,Vegetables arrived wilted and some fruit was spoiled. Thanks for sorting it out.,0
+C1489,4,11,82.17,1,1,"Love the fresh produce range, thanks!",0
+C1490,5,10,111.06,0,0,Please stop replacing my items without asking me first.,0
+C1491,7,1,110.68,2,0,,0
+C1492,11,4,111.43,2,3,Asked for a refund last week and I am still waiting.,0
+C1493,4,7,90.92,1,1,,0
+C1494,8,2,105.86,2,0,,0
+C1495,3,1,62.83,0,0,,0
+C1496,4,3,75.72,0,1,"Driver was very friendly, thank you.",0
+C1497,2,2,82.74,0,0,"Driver was very friendly, thank you.",0
+C1498,8,7,93.24,0,0,,0
+C1499,1,15,135.44,0,0,,0
+C1500,3,4,64.93,0,0,Vegetables arrived wilted and some fruit was spoiled. Thanks for sorting it out.,0

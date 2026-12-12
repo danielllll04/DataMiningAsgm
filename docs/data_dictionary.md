@@ -3,6 +3,11 @@
 File: `data/grocery_churn_data.csv`. One row per customer, 1,500 rows, 8 columns.
 Produced by `src/generate_data.py` (seed 42). All data is simulated.
 
+**Target population:** customers with at least one order in the last 30 days. Order count,
+days since the last order and average basket value are all derived from one simulated 30-day
+order history per customer, so they are consistent with each other (no customer has zero orders,
+and the last order is always inside the window).
+
 ## Message source of the committed dataset
 
 **Template messages.** The committed CSV was generated without an API key, so every
@@ -16,12 +21,12 @@ changes between the two sources; every other column, including `churn_30d`, is i
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `customer_id` | string | Unique identifier, `C0001` to `C1500`. |
-| `orders_last_30d` | integer, 0-15 | Orders placed in the last 30 days. |
-| `days_since_last_order` | integer, 1-90 | Days since the most recent order, capped at 90. |
-| `avg_basket_value` | float, 15.00-300.00 | Average basket value per order, in RM. |
+| `orders_last_30d` | integer, 1-18 | Orders placed in the last 30 days. Always at least 1. |
+| `days_since_last_order` | integer, 1-30 | Days since the most recent order. Always inside the 30-day window. |
+| `avg_basket_value` | float, 29.58-179.64 | Mean value of the customer's orders in the window, in RM (clipped to 15-300). |
 | `late_deliveries_last_30d` | integer, 0-4 | Orders delivered late in the last 30 days. Never exceeds `orders_last_30d`. |
-| `refunds_last_30d` | integer, 0-3 | Refunds issued in the last 30 days. Never exceeds `orders_last_30d`. |
-| `support_message` | string | Free-text message sent to support. Blank when the customer sent none (about 58% of rows). |
+| `refunds_last_30d` | integer, 0-5 | Refunds issued in the last 30 days. Never exceeds `orders_last_30d`. |
+| `support_message` | string | Free-text message sent to support. Blank when the customer sent none (813 rows, 54.2%). |
 | `churn_30d` | integer, 0/1 | Target. 1 means the customer does not order in the next 30 days. |
 
 ## How each column was simulated
@@ -30,16 +35,19 @@ Two hidden variables are drawn per customer from a standard normal distribution:
 `frustration` and `loyalty`. They are not saved in the CSV. They create the realistic
 correlations between columns.
 
-- `orders_last_30d`: Poisson with rate `exp(1.0 + 0.45 * loyalty - 0.25 * frustration)`, clipped to 0-15.
-  Loyal customers order more; frustrated ones order less.
+- `orders_last_30d`: `1 + Poisson(exp(0.75 + 0.45 * loyalty - 0.25 * frustration))`, clipped to 1-30,
+  so every customer has at least one order. Loyal customers order more; frustrated ones order less.
 - `late_deliveries_last_30d`: Binomial over the customer's orders with late probability
   `sigmoid(-1.9 + 0.7 * frustration)`.
 - `refunds_last_30d`: Binomial over the customer's orders with refund probability
   `sigmoid(-2.6 + 0.5 * frustration + 0.4 * (late > 0))`, so late deliveries raise refunds.
-- `days_since_last_order`: `1 + Exponential(30 / (orders + 1))` for customers with orders,
-  and `31 + Exponential(20)` for customers with none. Rounded and clipped to 1-90.
-- `avg_basket_value`: Log-normal centred on RM 80 (sigma 0.35) plus `8 * loyalty`, clipped
-  to 15-300 and rounded to 2 decimals.
+- `days_since_last_order`: the customer's order days are drawn without replacement from days 1 to 30
+  (1 = yesterday) with weights `exp(0.9 * frustration * day / 30)`, so frustrated customers tend to have
+  their orders earlier in the window. The value is the smallest drawn day, i.e. the most recent order.
+- `avg_basket_value`: each order value is log-normal around a customer base of
+  `80 * exp(0.10 * loyalty)` RM (sigma 0.30). The column is the mean of that customer's order values,
+  clipped to 15-300 and rounded to 2 decimals. Customers with more orders therefore have less
+  variable baskets.
 - `support_message`: see below.
 - `churn_30d`: see below.
 
@@ -49,7 +57,7 @@ correlations between columns.
 label is simulated, not observed. For each customer a linear score is computed:
 
 ```
-score = 0.06 * days_since_last_order - 0.30 * orders_last_30d
+score = 0.09 * days_since_last_order - 0.30 * orders_last_30d
       + 0.85 * late_deliveries_last_30d + 1.00 * refunds_last_30d
       - 0.004 * avg_basket_value + 0.70 * frustration + Normal(0, 0.9)
 ```
@@ -65,7 +73,7 @@ and basket value. The label is never influenced by `support_message`, and an LLM
 1. A customer sends a message with probability
    `sigmoid(-0.6 + 0.55 * frustration + 0.5 * (late > 0) + 0.7 * (refunds > 0))`.
    Frustrated customers, and those with late deliveries or refunds, write more often
-   (34% of messaging customers churn against 26% of the others).
+   (34.8% of messaging customers churn against 25.0% of the others; 687 customers, 45.8%, sent a message).
 2. The complaint category is chosen from the situation. Frustration below -0.7 gives
    positive feedback 60% of the time. Late deliveries boost `late_delivery`, refunds boost
    `refund_issue`, and higher frustration boosts `support_response`.
@@ -85,17 +93,16 @@ prompt, so the link to the hidden variables is the same.
 
 - Relationships are built in by construction. Model performance reflects the simulator's
   formulas and will not match real customer behaviour.
-- Template messages are repetitive: 132 distinct strings across 624 messages, with numbers
+- Template messages are repetitive: 131 distinct strings across 687 messages, with numbers
   and ordinals as the only variation. Text models can pick up the category and the
   churn-intent phrases easily, which likely overstates how much real messages help.
 - The churn-intent phrases are tied to the simulator's frustration, which also drives
   churn, so text features may look more predictive than they would in practice.
-- Columns are not fully consistent. 162 customers have zero orders but still have a basket
-  value, and 61 customers have orders in the last 30 days but a last order more than 30
-  days ago. Treat `avg_basket_value` for zero-order customers with care.
+- The data only covers customers who ordered in the last 30 days. Customers who had already lapsed
+  are not in the population, so the model answers "will an active customer order again?", not
+  "who has already left?". Recency is capped at 30 days by construction.
 - Only one snapshot per customer exists, with no time dimension, seasonality, promotions
   or delivery-area effects.
-- `days_since_last_order` is capped at 90, which creates a spike at 90 (17 customers).
 - Message timing is not modelled. A message may be about an event the numeric columns do not
   reflect.
 - LLM messages (when generated) are not reproducible by seed alone. Reproducibility comes

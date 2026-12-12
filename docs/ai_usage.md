@@ -31,8 +31,9 @@ code: restructuring `generate_data.py`, writing `genai_messages.py` with its cac
 and fallback logic, and drafting the README and these documents. It tested the fallback and
 caching behaviour with a mocked client, and confirmed that the template data reproduces
 byte for byte across runs. The starting point was a template-based generator and its output
-(seed 42, 1,500 rows) that was provided to the assistant. The simulation formulas were kept
-unchanged.
+(seed 42, 1,500 rows) that was provided to the assistant. A later revision of the simulation
+(one shared 30-day order history per customer) was supplied by the team and merged into the
+refactored script by the assistant, which confirmed the output is byte-identical to the supplied file.
 
 ## 3. Human responsibility
 

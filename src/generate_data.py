@@ -1,5 +1,9 @@
 """Simulate grocery delivery customer records for 30-day churn prediction.
 
+Target population: customers with at least one order in the last 30 days.
+Order count, days since last order and average basket value are all derived
+from one simulated 30-day order history per customer, so they stay consistent.
+
 Columns
 -------
 customer_id               Unique customer identifier
@@ -30,6 +34,7 @@ import pandas as pd
 SEED = 42
 N_CUSTOMERS = 1500
 TARGET_CHURN_RATE = 0.28
+WINDOW_DAYS = 30
 
 OUTPUT_PATH = Path(__file__).resolve().parents[1] / "data" / "grocery_churn_data.csv"
 
@@ -133,6 +138,30 @@ def calibrate_intercept(linear_part, target_rate):
     return (low + high) / 2
 
 
+def simulate_order_history(rng, orders, frustration, loyalty):
+    """Simulate each customer's orders inside the 30-day window.
+
+    Returns days_since_last_order and avg_basket_value, both derived from the
+    same set of simulated orders. Frustrated customers tend to have their
+    orders earlier in the window (more recently disengaged).
+    """
+    n = len(orders)
+    days = np.arange(1, WINDOW_DAYS + 1)
+    days_since = np.zeros(n, dtype=int)
+    avg_basket = np.zeros(n)
+    base_basket = 80.0 * np.exp(0.10 * loyalty)
+
+    for i in range(n):
+        weights = np.exp(0.9 * frustration[i] * days / WINDOW_DAYS)
+        weights = weights / weights.sum()
+        order_days = rng.choice(days, size=orders[i], replace=False, p=weights)
+        days_since[i] = order_days.min()
+        order_values = rng.lognormal(np.log(base_basket[i]), 0.30, orders[i])
+        avg_basket[i] = order_values.mean()
+
+    return days_since, np.round(np.clip(avg_basket, 15, 300), 2)
+
+
 def frustration_level(frustration):
     """Bucket hidden frustration using the thresholds that drive template tone."""
     if frustration > 0.8:
@@ -153,26 +182,17 @@ def generate(n=N_CUSTOMERS, seed=SEED):
     frustration = rng.normal(0, 1, n)
     loyalty = rng.normal(0, 1, n)
 
-    orders = rng.poisson(np.exp(1.0 + 0.45 * loyalty - 0.25 * frustration))
-    orders = np.clip(orders, 0, 15)
+    extra_orders = rng.poisson(np.exp(0.75 + 0.45 * loyalty - 0.25 * frustration))
+    orders = np.clip(1 + extra_orders, 1, WINDOW_DAYS)
+
+    days_since, basket = simulate_order_history(rng, orders, frustration, loyalty)
 
     late = rng.binomial(orders, sigmoid(-1.9 + 0.7 * frustration))
     refund_p = sigmoid(-2.6 + 0.5 * frustration + 0.4 * (late > 0))
     refunds = np.minimum(rng.binomial(orders, refund_p), orders)
 
-    recency_scale = np.where(orders > 0, 30.0 / (orders + 1.0), 20.0)
-    days_since = np.where(
-        orders > 0,
-        1 + rng.exponential(recency_scale),
-        31 + rng.exponential(recency_scale),
-    )
-    days_since = np.clip(np.round(days_since), 1, 90).astype(int)
-
-    basket = rng.lognormal(np.log(80), 0.35, n) + 8 * loyalty
-    basket = np.round(np.clip(basket, 15, 300), 2)
-
     linear = (
-        0.06 * days_since
+        0.09 * days_since
         - 0.30 * orders
         + 0.85 * late
         + 1.00 * refunds
@@ -217,6 +237,7 @@ def generate(n=N_CUSTOMERS, seed=SEED):
             "churn_30d": churn,
         }
     )
+    validate(df)
     return df, pd.DataFrame(contexts)
 
 
@@ -228,6 +249,16 @@ def apply_llm_messages(df, llm_messages):
         for customer_id, text in zip(df["customer_id"], df["support_message"])
     ]
     return df
+
+
+def validate(df):
+    """Check that the simulated records are internally consistent."""
+    assert (df["orders_last_30d"] >= 1).all(), "customer with no order in window"
+    assert df["days_since_last_order"].between(1, WINDOW_DAYS).all(), "recency outside window"
+    assert (df["late_deliveries_last_30d"] <= df["orders_last_30d"]).all()
+    assert (df["refunds_last_30d"] <= df["orders_last_30d"]).all()
+    assert (df["avg_basket_value"] > 0).all()
+    assert df["customer_id"].is_unique
 
 
 def main():
