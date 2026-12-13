@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,roc_auc
+logreg_numeric,0.7233,0.5197,0.75,0.614,0.8067
