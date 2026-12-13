@@ -1,4 +1,4 @@
-model,customer_id,actual,predicted,probability
+model,customer_id,actual_churn,predicted_churn,churn_probability
 logreg_numeric,C0002,0,0,0.247571
 logreg_numeric,C0009,0,0,0.036928
 logreg_numeric,C0014,1,1,0.797359

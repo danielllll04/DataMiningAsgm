@@ -108,7 +108,7 @@ is skipped with a printed note.
   `roc_auc`. Other models can write a file in the same format and be concatenated with it.
 - `results/test_split_ids.csv`: `customer_id` and `split` (`train` or `test`) for every customer. The 80/20 stratified
   split (seed 42) is provisional until the team agrees its evaluation protocol.
-- `results/logreg_predictions.csv`: `model`, `customer_id`, `actual`, `predicted`, `probability` for the 300 test
+- `results/logreg_predictions.csv`: `model`, `customer_id`, `actual_churn`, `predicted_churn`, `churn_probability` for the 300 test
   customers, one block of rows per model (`logreg_numeric` and `logreg_numeric_plus_ai`), so other models can be
   compared on the same held-out rows.
 
