@@ -153,16 +153,21 @@ python -m src.check_text_features data/grocery_churn_data.csv data/text_features
 - `src/text_features.py`: prompt, worked examples, output schema, validation and the extraction run.
 - `src/check_text_features.py`: scores the labels against the simulator's message templates.
 - `data/text_features.csv`: the extracted features (prompt v4).
+- `src/preprocessing.py`: shared model inputs for all five models. Joins the dataset, the official split and the text
+  features, checks them, and builds the preprocessing (one-hot text features, optional scaling).
 - `notebooks/02_text_features_rf.ipynb`: text feature analysis and validation (sections a to f), shared
-  preprocessing (g) and Random Forest (h). Sections g and h wait for the shared train/test split.
-- `figures/text_01_*.png` to `figures/text_03_*.png`: plots saved by the notebook.
+  preprocessing (g) and Random Forest (h).
+- `figures/text_01_*.png` to `figures/text_03_*.png`, `figures/rf_01_*.png` to `figures/rf_03_*.png`: plots saved by
+  the notebook.
 - `results/text_feature_accuracy.csv`: accuracy of `complaint_category` and `churn_intent` against the templates.
+- `results/random_forest_metrics.csv` and `results/random_forest_*_predictions.csv`: Random Forest test metrics and
+  predictions in the team's handoff format (`customer_id`, `actual_churn`, `predicted_churn`, `churn_probability`).
 - `docs/text_features.md`: method, validation and sample outputs.
 
 ### Running the notebook
 
-Run it from the `notebooks/` folder because its paths are relative. Section e needs `src/generate_data.py`
-(Option 2) as the answer key and prints a skip note if it is missing.
+Run it from the `notebooks/` folder because its paths are relative. Section e uses `src/generate_data.py`
+(Option 2) as the answer key. The Random Forest search takes about a minute and a half.
 
 ```bash
 cd notebooks
@@ -174,3 +179,18 @@ jupyter nbconvert --to notebook --execute --inplace 02_text_features_rf.ipynb
 Checked against the simulator's templates, which the model never sees: `complaint_category` is 99.9% correct and
 `churn_intent` 97.8% (687 messages). Customers flagged with `churn_intent = 1` churn at 58% against 28% for the rest.
 Accuracy is optimistic because the messages are templated. See `docs/text_features.md`.
+
+### Random Forest results
+
+Official split (1,200 train, 300 test), balanced class weights, depth, leaf size and features per split tuned by
+5-fold cross-validation on the training set (churn-class F1). Test metrics:
+
+| Feature set | Churn-class F1 | ROC-AUC |
+| --- | ---: | ---: |
+| Five numeric features | 0.641 | 0.816 |
+| Numeric + sentiment and complaint category (main comparison) | 0.598 | 0.816 |
+| Numeric + sentiment, complaint category and churn_intent (separate test) | 0.602 | 0.809 |
+
+The forest beats the Decision Tree baseline (F1 0.591, ROC-AUC 0.769). The text features do not improve it:
+`days_since_last_order`, late deliveries, order count and refunds drive the predictions, and in this simulated data
+the complaint categories largely repeat what the late-delivery and refund counts already show.
