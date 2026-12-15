@@ -145,3 +145,50 @@ def score_predictions(predictions: pd.DataFrame, add_baseline: bool = True) -> p
                     **metrics(actual, np.zeros_like(actual), np.full(len(actual), actual.mean()))}
         scores = pd.concat([pd.DataFrame([baseline]), scores], ignore_index=True)
     return scores
+
+
+def bootstrap_scores(predictions: pd.DataFrame, n_boot: int = 1000, seed: int = 42) -> pd.DataFrame:
+    """F1 and ROC-AUC of every model on ``n_boot`` bootstrap resamples of the test customers.
+
+    The resamples are paired: in each draw every model is scored on the same resampled customers,
+    so differences between models can be read directly from the same draw. Returns one row per
+    (draw, model) with the columns ``draw``, ``model``, ``f1`` and ``roc_auc``.
+    """
+    wide = {name: frame.set_index("customer_id").sort_index() for name, frame in predictions.groupby("model", sort=False)}
+    first = next(iter(wide.values()))
+    actual = first["actual_churn"].to_numpy()
+    rng = np.random.default_rng(seed)
+    rows = []
+    for draw in range(n_boot):
+        idx = rng.integers(0, len(actual), len(actual))
+        y = actual[idx]
+        for name, frame in wide.items():
+            rows.append({"draw": draw, "model": name,
+                         "f1": f1_score(y, frame["predicted_churn"].to_numpy()[idx], zero_division=0),
+                         "roc_auc": roc_auc_score(y, frame["churn_probability"].to_numpy()[idx])})
+    return pd.DataFrame(rows)
+
+
+def confidence_intervals(boot: pd.DataFrame, level: float = 0.95) -> pd.DataFrame:
+    """Percentile confidence interval of F1 and ROC-AUC for each model from ``bootstrap_scores``."""
+    tail = (1 - level) / 2
+    out = boot.groupby("model", sort=False)[["f1", "roc_auc"]].quantile([tail, 1 - tail]).unstack()
+    out.columns = [f"{metric}_{'low' if q == tail else 'high'}" for metric, q in out.columns]
+    return out.reset_index()
+
+
+def paired_difference(boot: pd.DataFrame, model_a: str, model_b: str, level: float = 0.95) -> dict:
+    """Bootstrap difference ``model_a - model_b`` in F1 and ROC-AUC, with its confidence interval.
+
+    If the interval contains 0, the test set cannot tell the two models apart on that metric.
+    """
+    tail = (1 - level) / 2
+    a = boot[boot["model"] == model_a].set_index("draw")
+    b = boot[boot["model"] == model_b].set_index("draw")
+    result = {"model_a": model_a, "model_b": model_b}
+    for metric in ["f1", "roc_auc"]:
+        diff = a[metric] - b[metric]
+        low, high = diff.quantile([tail, 1 - tail])
+        result |= {f"{metric}_diff": diff.mean(), f"{metric}_low": low, f"{metric}_high": high,
+                   f"{metric}_clear": not (low <= 0 <= high)}
+    return result
