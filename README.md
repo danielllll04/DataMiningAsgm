@@ -97,8 +97,9 @@ or open it in Jupyter and choose Run All. The notebook reads `data/grocery_churn
 needed. To rebuild the dataset first, use `python src/generate_data.py` (templates) or
 `python src/generate_data.py --llm` with `ANTHROPIC_API_KEY` set, as described above.
 
-Section i compares the model with and without AI features. It is skipped with a printed note until the columns
-`sentiment` and `complaint_category` are added to the data, then it runs on the same train/test split.
+Section i compares the model with and without AI features. It reads `sentiment` and `complaint_category` from
+`data/text_features.csv` (joined on `customer_id`) and runs on the same train/test split. If that file is missing it
+is skipped with a printed note.
 
 ### Where outputs are saved
 
@@ -107,8 +108,9 @@ Section i compares the model with and without AI features. It is skipped with a 
   `roc_auc`. Other models can write a file in the same format and be concatenated with it.
 - `results/test_split_ids.csv`: `customer_id` and `split` (`train` or `test`) for every customer. The 80/20 stratified
   split (seed 42) is provisional until the team agrees its evaluation protocol.
-- `results/logreg_predictions.csv`: `model`, `customer_id`, `actual`, `predicted`, `probability` for the 300 test
-  customers, so other models can be compared on the same held-out rows.
+- `results/logreg_predictions.csv`: `model`, `customer_id`, `actual_churn`, `predicted_churn`, `churn_probability` for the 300 test
+  customers, one block of rows per model (`logreg_numeric` and `logreg_numeric_plus_ai`), so other models can be
+  compared on the same held-out rows.
 
 ### Logistic Regression results
 
@@ -121,3 +123,7 @@ of 300 customers (88 churners, threshold 0.5):
 | 0.723 | 0.520 | 0.750 | 0.614 | 0.807 |
 
 The strongest drivers are the number of orders (lowers churn odds), late deliveries and refunds (raise them).
+
+With the AI features `sentiment` and `complaint_category` added (same split, same metrics), the test results are
+accuracy 0.730, precision 0.528, recall 0.739, F1 0.616 and ROC-AUC 0.811. The gain of 0.005 ROC-AUC is within
+sampling noise for 88 test churners, so there is no clear improvement over the numeric model.
