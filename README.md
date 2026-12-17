@@ -11,7 +11,7 @@
 | 1 · Daniel | Project setup, evaluation protocol and baseline | Decision Tree |
 | 2 | GenAI-assisted simulation and EDA | Logistic Regression |
 | 3 | LLM/SLM feature extraction and preprocessing | Random Forest |
-| 4 | Evaluation and model comparison | Gradient Boosting |
+| 4 · Felicia | Evaluation and model comparison | Gradient Boosting |
 | 5 | Feature importance, interpretation and business insights | k-Nearest Neighbors |
 
 Options 2–5 are pending teammate selection.
@@ -200,3 +200,80 @@ Official split (1,200 train, 300 test), balanced class weights, depth, leaf size
 The forest beats the Decision Tree baseline (F1 0.591, ROC-AUC 0.769). The text features do not improve it:
 `days_since_last_order`, late deliveries, order count and refunds drive the predictions, and in this simulated data
 the complaint categories largely repeat what the late-delivery and refund counts already show.
+
+## Gradient Boosting and model comparison (Option 4)
+
+Option 4 trains the Gradient Boosting model and compares all five team models on the same 300 test customers. The
+comparison trains nothing: it reads each owner's exported predictions, so every model is scored the same way.
+
+### Files
+
+- `notebooks/03_gradient_boosting.ipynb`: Gradient Boosting tuning (a to b), test results and permutation importance
+  (c), a version tuned for accuracy (d) and the export (e).
+- `notebooks/04_model_comparison.ipynb`: comparison table (a), charts (b), bootstrap confidence intervals (c), the
+  effect of the AI text features (d), error analysis of the best model (e) and a summary (f).
+- `src/evaluation.py`: loads every model's predictions from `results/`, renames older column names to the handoff
+  format, checks the 300 official test customers and their labels, and recalculates all metrics. It also provides
+  the paired bootstrap used for the confidence intervals.
+- `results/gradient_boosting_metrics.csv` and `results/gradient_boosting_*_predictions.csv`: Gradient Boosting test
+  metrics and predictions in the team's handoff format.
+- `results/model_comparison.csv`: every metric for every model, plus a "predict nobody churns" reference row.
+- `figures/gb_01_*.png` to `figures/gb_05_*.png` and `figures/eval_01_*.png` to `figures/eval_07_*.png`: plots saved
+  by the two notebooks.
+
+### Adding a model to the comparison
+
+`src/evaluation.py` lists the expected predictions files. A model whose file is missing is printed as "not available
+yet" and skipped. k-NN (Option 5) joins the comparison automatically once these files exist, in the handoff format:
+
+```
+results/knn_numeric_predictions.csv
+results/knn_with_text_predictions.csv
+```
+
+Then re-run `04_model_comparison.ipynb`.
+
+### Running the notebooks
+
+Run them from the `notebooks/` folder because their paths are relative. Notebook 03 takes about 40 seconds and
+notebook 04 about 15 seconds.
+
+```bash
+cd notebooks
+jupyter nbconvert --to notebook --execute --inplace 03_gradient_boosting.ipynb
+jupyter nbconvert --to notebook --execute --inplace 04_model_comparison.ipynb
+```
+
+### Gradient Boosting results
+
+Official split, balanced sample weights (the model has no `class_weight` option), number of trees, learning rate,
+depth, subsampling and leaf size tuned by 5-fold cross-validation on the training set (churn-class F1). Test metrics:
+
+| Feature set | Churn-class F1 | ROC-AUC | Accuracy |
+| --- | ---: | ---: | ---: |
+| Five numeric features | 0.632 | 0.816 | 0.743 |
+| Numeric + sentiment and complaint category (main comparison) | 0.606 | 0.813 | 0.727 |
+| Numeric, tuned for accuracy instead of F1 (separate test) | 0.539 | 0.808 | 0.767 |
+
+The accuracy-tuned version has the highest accuracy of any team model but catches only 41 of the 88 churners
+against 66, so the F1-tuned version is used in the comparison. Recency, late deliveries, order count and refunds drive
+the predictions, the same as for the Random Forest.
+
+### Model comparison results
+
+Numeric versions on the 300 test customers (88 churners), with 95% bootstrap intervals in the notebook:
+
+| Model | Churn-class F1 | ROC-AUC | Accuracy |
+| --- | ---: | ---: | ---: |
+| Predict nobody churns (reference) | 0.000 | 0.500 | 0.707 |
+| Decision Tree (baseline) | 0.591 | 0.769 | 0.677 |
+| Logistic Regression | 0.614 | 0.807 | 0.723 |
+| Random Forest | 0.641 | 0.816 | 0.750 |
+| Gradient Boosting | 0.632 | 0.816 | 0.743 |
+
+- Random Forest and Gradient Boosting clearly rank churners better than the Decision Tree baseline (ROC-AUC +0.046,
+  intervals above 0). The test set cannot separate Random Forest, Gradient Boosting and Logistic Regression.
+- The AI text features improve no model, and they clearly lower the Random Forest's F1 (−0.043).
+- False alarms are customers whose order history looks like churn but who stayed. Missed churners are still ordering
+  but complained: 67% of them sent a support message and 52% wrote negatively. All models make mostly the same
+  mistakes, because part of churn in this simulated data is random.
