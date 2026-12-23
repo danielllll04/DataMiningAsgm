@@ -1,0 +1,38 @@
+,value
+test customers,300.0
+test churners,88.0
+test churn rate,0.29333333333333333
+Random Forest test F1 (numeric),0.6411483253588517
+Random Forest test F1 (with text features),0.5981308411214953
+Random Forest test ROC-AUC,0.8155017152658662
+customers flagged at 0.5,121.0
+churners caught at 0.5,67.0
+false alarms at 0.5,54.0
+churners among the 30 highest-risk customers,21.0
+missed churners: mean days since last order,6.142857142857143
+missed churners: mean orders in last 30 days,3.2857142857142856
+missed churners: share who sent a support message,0.6666666666666666
+missed churners: share with negative sentiment,0.5238095238095238
+permutation ROC-AUC drop: days_since_last_order,0.15103987993138948
+permutation ROC-AUC drop: late_deliveries_last_30d,0.08687196255002871
+permutation ROC-AUC drop: orders_last_30d,0.04628537735849069
+permutation ROC-AUC drop: refunds_last_30d,0.03713461263579198
+permutation ROC-AUC drop: avg_basket_value,-0.001462442824471033
+train churn rate: days_since_last_order = 1-3,0.13766233766233765
+train churn rate: days_since_last_order = 4-7,0.23843416370106763
+train churn rate: days_since_last_order = 8-14,0.33858267716535434
+train churn rate: days_since_last_order = 15-30,0.5285714285714286
+train churn rate: late_deliveries_last_30d = 0,0.23289473684210527
+train churn rate: late_deliveries_last_30d = 1,0.3409090909090909
+train churn rate: late_deliveries_last_30d = 2+,0.6477272727272727
+train churn rate: orders_last_30d = 1,0.4484536082474227
+train churn rate: orders_last_30d = 2,0.3767605633802817
+train churn rate: orders_last_30d = 3-4,0.28337236533957844
+train churn rate: orders_last_30d = 5+,0.13220338983050847
+train churn rate: refunds_last_30d = 0,0.2409502262443439
+train churn rate: refunds_last_30d = 1,0.4148148148148148
+train churn rate: refunds_last_30d = 2+,0.6304347826086957
+train churn rate: avg_basket_value = <60,0.3793103448275862
+train churn rate: avg_basket_value = 60-80,0.3002309468822171
+train churn rate: avg_basket_value = 80-100,0.2540045766590389
+train churn rate: avg_basket_value = 100+,0.32242990654205606

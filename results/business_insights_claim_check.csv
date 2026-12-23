@@ -1,0 +1,26 @@
+point,claim,stated,recomputed,matches
+1,"Churn rate, last order 15-30 days ago",0.53,0.5285714285714286,True
+1,"Churn rate, last order 1-3 days ago",0.14,0.13766233766233765,True
+1,Ratio of the two ('about four times'),4.0,3.8396226415094343,True
+1,"Churn rate, 2+ late deliveries",0.65,0.6477272727272727,True
+1,"Churn rate, 2+ refunds",0.63,0.6304347826086957,True
+1,"Churn rate, no late deliveries ('roughly 24%')",0.24,0.23289473684210527,True
+1,"Churn rate, no refunds ('roughly 24%')",0.24,0.2409502262443439,True
+1,"Churn rate, 5+ orders",0.13,0.13220338983050847,True
+1,Basket value adds nothing (ROC-AUC drop about 0),0.0,-0.001462442824471033,True
+2,Test ROC-AUC,0.82,0.8155017152658662,True
+2,Churners among the 30 highest-risk customers,21.0,21.0,True
+2,Hit rate among the top 30,0.7,0.7,True
+2,Hit rate of a random pick (test churn rate),0.29,0.29333333333333333,True
+2,Customers flagged at the default cut-off,121.0,121.0,True
+2,Churners caught,67.0,67.0,True
+2,Test churners,88.0,88.0,True
+2,False alarms,54.0,54.0,True
+3,Missed churners,21.0,21.0,True
+3,Missed churners: days since last order ('about 6'),6.0,6.142857142857143,True
+3,Missed churners: mean orders,3.3,3.2857142857142856,True
+3,Missed churners: share who contacted support,0.67,0.6666666666666666,True
+3,Missed churners: share with negative sentiment,0.52,0.5238095238095238,True
+4,"Random Forest F1, numeric",0.64,0.6411483253588517,True
+4,"Random Forest F1, with text features",0.6,0.5981308411214953,True
+5,Test churners ('only 88'),88.0,88.0,True
