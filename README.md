@@ -223,15 +223,10 @@ comparison trains nothing: it reads each owner's exported predictions, so every 
 
 ### Adding a model to the comparison
 
-`src/evaluation.py` lists the expected predictions files. A model whose file is missing is printed as "not available
-yet" and skipped. k-NN (Option 5) joins the comparison automatically once these files exist, in the handoff format:
-
-```
-results/knn_numeric_predictions.csv
-results/knn_with_text_predictions.csv
-```
-
-Then re-run `04_model_comparison.ipynb`.
+All five team models are in the comparison. `src/evaluation.py` lists the predictions files it reads in `SOURCES`; a
+model whose file is missing is printed as "not available yet" and skipped. To compare another model or variant, export
+its 300 test predictions in the handoff format (`customer_id`, `actual_churn`, `predicted_churn`, `churn_probability`),
+add the file to `SOURCES` and re-run `04_model_comparison.ipynb`.
 
 ### Running the notebooks
 
@@ -270,10 +265,16 @@ Numeric versions on the 300 test customers (88 churners), with 95% bootstrap int
 | Logistic Regression | 0.614 | 0.807 | 0.723 |
 | Random Forest | 0.641 | 0.816 | 0.750 |
 | Gradient Boosting | 0.632 | 0.816 | 0.743 |
+| k-Nearest Neighbors | 0.528 | 0.782 | 0.750 |
 
 - Random Forest and Gradient Boosting clearly rank churners better than the Decision Tree baseline (ROC-AUC +0.046,
   intervals above 0). The test set cannot separate Random Forest, Gradient Boosting and Logistic Regression.
-- The AI text features improve no model, and they clearly lower the Random Forest's F1 (−0.043).
+- k-NN has the lowest F1 and is the only model the Random Forest clearly beats on F1 (+0.111). It is the only model
+  without class weights, so it flags few customers and misses 46 of the 88 churners, even though its accuracy ties the
+  best (0.750). With 29% churners, accuracy is a misleading way to rank these models.
+- The AI text features improve no model. They clearly lower the Random Forest's F1 (−0.043) and k-NN's ROC-AUC
+  (−0.063).
 - False alarms are customers whose order history looks like churn but who stayed. Missed churners are still ordering
-  but complained: 67% of them sent a support message and 52% wrote negatively. All models make mostly the same
-  mistakes, because part of churn in this simulated data is random.
+  but complained: 67% of them sent a support message and 52% wrote negatively. The four class-weighted models make
+  mostly the same mistakes, while k-NN trades false alarms for missed churners. 28 customers are misclassified by all
+  five models, because part of churn in this simulated data is random.
